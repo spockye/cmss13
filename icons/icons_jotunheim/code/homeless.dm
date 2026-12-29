@@ -159,76 +159,8 @@
 /obj/structure/prop/hanging_trash/tree/three
 	icon_state = "branch_bags_3"
 
-// Folding cots made from the in-game bed sprites (chairs.dmi 'bed' and 'bed_dingy'):
-// same mattress and pillow, thinner, on a thin rail with folding X legs.
-// dir: SOUTH/EAST = pillow on the right, NORTH/WEST = pillow on the left (like bed_dingy).
-
-/obj/structure/bed/folding_cot
-	name = "folding cot"
-	desc = "A thin mattress on a folding frame. Better than the floor."
-	icon = 'icons/icons_jotunheim/jotunheim_homeless.dmi'
-	icon_state = "cot_white"
-	buckling_y = 3
-	foldabletype = null
-
-/obj/structure/bed/folding_cot/dingy
-	desc = "A thin, stained mattress on a folding frame. It's been slept on by a lot of people."
-	icon_state = "cot_dingy"
-
-// Homeless shelter props, v2: matched to the in-game beds (chairs.dmi bed_dingy / bunk beds), the evac sign
-// and the Hybrisa trash decals.
+// Homeless shelter props, matched to the evac sign and the Hybrisa trash decals.
 // Notice board: use the existing /obj/structure/noticeboard with its notices overlays.
-
-// ---------------------------------------------------------------- folding cots
-// Side-on like the in-game beds. dir: SOUTH/EAST = pillow on the right, NORTH/WEST = pillow on the left.
-/obj/structure/bed/hybrisa_cot
-	name = "folding cot"
-	desc = "A canvas camp cot on an aluminium frame. Better than the floor."
-	icon = 'icons/icons_jotunheim/jotunheim_homeless.dmi'
-	icon_state = "cot"
-	buckling_y = 4
-	foldabletype = null
-
-/obj/structure/bed/hybrisa_cot/blanket
-	desc = "A camp cot made up with a folded wool blanket, waiting for tonight's guest."
-	icon_state = "cot_blanket"
-
-/obj/structure/bed/hybrisa_cot/messy
-	desc = "A camp cot with a blanket kicked half onto the floor."
-	icon_state = "cot_messy"
-
-/obj/structure/bed/hybrisa_cot/occupied
-	desc = "A camp cot claimed for the long term: a sleeping bag, a beanie on the pillow, a box and a bin bag of belongings underneath."
-	icon_state = "cot_occupied"
-
-// ---------------------------------------------------------------- floor mattresses (same dir rule)
-/obj/structure/bed/hybrisa_floor_mattress
-	name = "mattress"
-	desc = "A thin, stained mattress laid straight on the floor."
-	icon = 'icons/icons_jotunheim/jotunheim_homeless.dmi'
-	icon_state = "floor_mattress"
-	buckling_y = 0
-	foldabletype = null
-
-/obj/structure/bed/hybrisa_floor_mattress/blanket
-	icon_state = "floor_mattress_blanket"
-
-// ---------------------------------------------------------------- donations
-/obj/structure/prop/hybrisa/misc/donation_bin
-	name = "clothing donation bin"
-	desc = "Drop off clothes for those in need. Padlocked, tagged, and a sleeve is poking out of the side seam."
-	icon = 'icons/icons_jotunheim/jotunheim_homeless.dmi'
-	icon_state = "donation_bin"
-	density = TRUE
-	anchored = TRUE
-
-/obj/structure/prop/hybrisa/misc/donation_boxes
-	name = "donation boxes"
-	desc = "Damp cardboard boxes of donated clothes, overflowing."
-	icon = 'icons/icons_jotunheim/jotunheim_homeless.dmi'
-	icon_state = "donation_boxes"
-	density = TRUE
-	anchored = TRUE
 
 // ---------------------------------------------------------------- shelter sign, 2 tiles wide (wall). Place on the left wall tile.
 /obj/structure/prop/hybrisa/misc/shelter_sign
