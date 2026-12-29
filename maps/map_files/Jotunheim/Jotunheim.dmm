@@ -14965,12 +14965,6 @@
 /obj/structure/bed/sofa/hybrisa/misc/bench/park,
 /turf/open/gm/grass/grass1,
 /area/space)
-"aMU" = (
-/obj/structure/platform/metal/hybrisa/metalplatform4/west,
-/obj/structure/platform/metal/hybrisa/metalplatform4/north,
-/obj/effect/decal/strata_decals/trawler/frost_3_0,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
 "aMV" = (
 /obj/structure/platform/metal/hybrisa/metalplatform4/west,
 /obj/effect/decal/strata_decals/trawler/frost_3_3,
@@ -15009,10 +15003,6 @@
 /area/space)
 "aNb" = (
 /turf/closed/wall/prison,
-/area/space)
-"aNc" = (
-/obj/structure/window/framed/almayer/white,
-/turf/open/floor/plating,
 /area/space)
 "aNd" = (
 /obj/effect/decal/strata_decals/trawler/frost_3_3,
@@ -15265,18 +15255,8 @@
 /obj/structure/flora/tree/dead/tree_1,
 /turf/open/gm/grass/grass1,
 /area/space)
-"aNK" = (
-/obj/structure/platform/metal/hybrisa/metalplatform4/north,
-/obj/effect/decal/strata_decals/trawler/frost_0_0,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
 "aNL" = (
 /obj/effect/decal/strata_decals/trawler/frost_0_3,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aNM" = (
-/obj/structure/prop/trawler/gantry_leg,
-/obj/effect/decal/strata_decals/trawler/frost_0_2,
 /turf/open/floor/hybrisa/wood/greywood,
 /area/space)
 "aNN" = (
@@ -15285,11 +15265,6 @@
 /area/space)
 "aNO" = (
 /obj/effect/decal/strata_decals/trawler/frost_0_0,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aNP" = (
-/obj/structure/prop/trawler/net_pile,
-/obj/effect/decal/strata_decals/trawler/frost_0_3,
 /turf/open/floor/hybrisa/wood/greywood,
 /area/space)
 "aNQ" = (
@@ -15306,10 +15281,6 @@
 /turf/closed/wall/almayer/white{
 	color = "#c4bcab"
 	},
-/area/space)
-"aNT" = (
-/obj/structure/prop/trawler/fish_box/stack,
-/turf/open/floor/prison/sterile_white,
 /area/space)
 "aNU" = (
 /turf/open/floor/prison/sterile_white,
@@ -15493,12 +15464,6 @@
 /obj/structure/surface/rack,
 /turf/open/floor/hybrisa/tile/lightbeige_bigtile,
 /area/space)
-"aOs" = (
-/obj/structure/platform/metal/hybrisa/metalplatform4/north,
-/obj/structure/prop/trawler/gantry_beam,
-/obj/effect/decal/strata_decals/trawler/frost_1_0,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
 "aOt" = (
 /obj/effect/decal/strata_decals/trawler/frost_1_3,
 /turf/open/floor/hybrisa/wood/greywood,
@@ -15515,22 +15480,10 @@
 /obj/effect/decal/strata_decals/trawler/frost_1_0,
 /turf/open/floor/hybrisa/wood/greywood,
 /area/space)
-"aOx" = (
-/obj/structure/prop/trawler/net_pile/small,
-/obj/effect/decal/strata_decals/trawler/frost_1_1,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
 "aOy" = (
 /obj/effect/decal/strata_decals/trawler/frost_1_0,
 /obj/effect/decal/strata_decals/trawler/frost_s,
 /turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aOz" = (
-/obj/structure/surface/table/reinforced/prison,
-/obj/item/reagent_container/food/snacks/fishable/fish/salmon{
-	pixel_y = 5
-	},
-/turf/open/floor/prison/sterile_white,
 /area/space)
 "aOA" = (
 /obj/structure/closet/cabinet/hybrisa/metal/alt,
@@ -15572,10 +15525,6 @@
 	bound_width = 64;
 	density = 1
 	},
-/turf/open/floor/plating/plating_catwalk/prison,
-/area/space)
-"aOG" = (
-/obj/structure/largecrate/random/barrel/red,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/space)
 "aOH" = (
@@ -15736,12 +15685,6 @@
 	},
 /turf/open/floor/prison/floor_plate/southwest,
 /area/space)
-"aPc" = (
-/obj/structure/platform/metal/hybrisa/metalplatform4/north,
-/obj/structure/prop/trawler/gantry_beam,
-/obj/effect/decal/strata_decals/trawler/frost_2_0,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
 "aPd" = (
 /obj/effect/decal/strata_decals/trawler/frost_2_3,
 /turf/open/floor/hybrisa/wood/greywood,
@@ -15765,36 +15708,6 @@
 "aPh" = (
 /obj/effect/decal/strata_decals/trawler/frost_2_1,
 /turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aPi" = (
-/obj/structure/prop/tyrargo/boards{
-	layer = 2.9
-	},
-/obj/effect/decal/strata_decals/trawler/frost_2_0,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aPj" = (
-/obj/structure/prop/trawler/fish_box,
-/turf/open/floor/prison/sterile_white,
-/area/space)
-"aPk" = (
-/obj/structure/surface/table/reinforced/prison,
-/obj/item/reagent_container/food/snacks/fishable/fish/white_perch{
-	pixel_x = -4;
-	pixel_y = 7
-	},
-/obj/item/tool/kitchen/knife/butcher{
-	pixel_x = 9
-	},
-/turf/open/floor/prison/sterile_white,
-/area/space)
-"aPl" = (
-/obj/effect/decal/cleanable/blood{
-	color = "#8a5a52";
-	pixel_x = 1;
-	pixel_y = 4
-	},
-/turf/open/floor/prison/sterile_white,
 /area/space)
 "aPm" = (
 /obj/structure/bed/hybrisa/bunkbed2,
@@ -15826,10 +15739,6 @@
 "aPq" = (
 /obj/effect/decal/strata_decals/trawler/frost_2_2,
 /turf/open/floor/hybrisa/wood/darkerwood,
-/area/space)
-"aPr" = (
-/obj/structure/largecrate/random/case/small,
-/turf/open/floor/plating/plating_catwalk/prison,
 /area/space)
 "aPs" = (
 /obj/effect/decal/strata_decals/trawler/frost_2_0,
@@ -15952,13 +15861,6 @@
 /obj/effect/decal/strata_decals/trawler/frost_s,
 /turf/open/floor/hybrisa/wood/greywood,
 /area/space)
-"aPP" = (
-/obj/structure/surface/table/reinforced/prison,
-/obj/item/reagent_container/food/snacks/fishable/fish/bass{
-	pixel_y = 3
-	},
-/turf/open/floor/prison/sterile_white,
-/area/space)
 "aPQ" = (
 /obj/structure/bed/hybrisa/bunkbed2,
 /obj/effect/decal/strata_decals/trawler/frost_3_2,
@@ -15994,11 +15896,6 @@
 "aPW" = (
 /obj/effect/decal/strata_decals/trawler/frost_3_0,
 /obj/effect/decal/strata_decals/trawler/frost_n,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aPX" = (
-/obj/structure/prop/trawler/hatch,
-/obj/effect/decal/strata_decals/trawler/frost_3_2,
 /turf/open/floor/hybrisa/wood/greywood,
 /area/space)
 "aPY" = (
@@ -16191,10 +16088,6 @@
 /obj/structure/flora/bush/ausbushes/lavendergrass,
 /turf/open/gm/grass/grass1,
 /area/space)
-"aQB" = (
-/obj/effect/decal/strata_decals/trawler/net/sunken/end,
-/turf/open/gm/river/ocean/deep_ocean,
-/area/space)
 "aQC" = (
 /obj/effect/decal/strata_decals/trawler/net/sunken/left,
 /turf/open/gm/river/ocean/deep_ocean,
@@ -16240,12 +16133,6 @@
 /obj/effect/decal/strata_decals/trawler/frost_s,
 /turf/open/floor/hybrisa/wood/greywood,
 /area/space)
-"aQL" = (
-/obj/item/tool/mop{
-	pixel_x = 5
-	},
-/turf/open/floor/prison/sterile_white,
-/area/space)
 "aQM" = (
 /obj/structure/machinery/door/airlock/almayer/maint/autoname{
 	dir = 4
@@ -16267,11 +16154,6 @@
 "aQP" = (
 /obj/effect/decal/strata_decals/trawler/frost_0_0,
 /obj/effect/decal/strata_decals/trawler/frost_n,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aQQ" = (
-/obj/structure/prop/trawler/windlass,
-/obj/effect/decal/strata_decals/trawler/frost_0_0,
 /turf/open/floor/hybrisa/wood/greywood,
 /area/space)
 "aQR" = (
@@ -16481,43 +16363,6 @@
 "aRA" = (
 /obj/effect/decal/strata_decals/trawler/net,
 /obj/effect/decal/strata_decals/trawler/frost_1_3,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aRB" = (
-/obj/structure/machinery/door/airlock/almayer/maint/autoname,
-/turf/open/floor/plating,
-/area/space)
-"aRC" = (
-/obj/effect/landmark/survivor_spawner/clf{
-	intro_text = list("<h2>You are stranded aboard the trawler Skuld!</h2>","<span class='notice'>You are NOT aware of the xenomorph threat.</span>","<span class='danger'>Your primary objective is to survive. If you want to assault the hive - adminhelp.</span>");
-	story_text = "You are a fighter in this cell. The trawler Skuld was meant to put you ashore on Jotunheim, hidden behind forty boxes of perch. Then the ice closed. The crew walked out across it three nights ago with a drill and a sled, and they have not come back. The radio is dead, the engine is cold, and none of you want to be the one who goes to look. The colony lights are to the north. The tracks go out through the bow."
-	},
-/turf/open/floor/prison/sterile_white,
-/area/space)
-"aRD" = (
-/obj/item/tool/shovel/snow{
-	pixel_x = -8
-	},
-/turf/open/floor/hybrisa/wood/darkerwood,
-/area/space)
-"aRE" = (
-/obj/effect/landmark/survivor_spawner/clf{
-	intro_text = list("<h2>You are stranded aboard the trawler Skuld!</h2>","<span class='notice'>You are NOT aware of the xenomorph threat.</span>","<span class='danger'>Your primary objective is to survive. If you want to assault the hive - adminhelp.</span>");
-	story_text = "You are a fighter in this cell. The trawler Skuld was meant to put you ashore on Jotunheim, hidden behind forty boxes of perch. Then the ice closed. The crew walked out across it three nights ago with a drill and a sled, and they have not come back. The radio is dead, the engine is cold, and none of you want to be the one who goes to look. The colony lights are to the north. The tracks go out through the bow."
-	},
-/turf/open/floor/hybrisa/wood/darkerwood,
-/area/space)
-"aRF" = (
-/obj/structure/prop/trawler/chain,
-/obj/effect/decal/strata_decals/trawler/frost_1_3,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aRG" = (
-/obj/structure/prop/trawler/anchor,
-/obj/effect/decal/strata_decals/trawler/frost_1_2,
-/obj/effect/decal/strata_decals/trawler/frost_s,
-/obj/effect/decal/strata_decals/trawler/frost_w,
-/obj/effect/decal/strata_decals/trawler/frost_e,
 /turf/open/floor/hybrisa/wood/greywood,
 /area/space)
 "aRH" = (
@@ -16754,17 +16599,6 @@
 /obj/structure/closet/toolcloset,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/space)
-"aSs" = (
-/obj/effect/landmark/survivor_spawner/clf_engi{
-	intro_text = list("<h2>You are stranded aboard the trawler Skuld!</h2>","<span class='notice'>You are NOT aware of the xenomorph threat.</span>","<span class='danger'>Your primary objective is to survive. If you want to assault the hive - adminhelp.</span>");
-	story_text = "You are the cell engineer. The trawler Skuld was meant to put you ashore on Jotunheim, hidden behind forty boxes of perch. Then the ice closed. The crew walked out across it three nights ago with a drill and a sled, and they have not come back. The radio is dead, the engine is cold, and none of you want to be the one who goes to look. The colony lights are to the north. The tracks go out through the bow."
-	},
-/turf/open/floor/plating/plating_catwalk/prison,
-/area/space)
-"aSt" = (
-/obj/structure/prop/trawler/name,
-/turf/closed/wall/prison,
-/area/space)
 "aSu" = (
 /obj/effect/decal/strata_decals/trawler/frost_2_3,
 /obj/effect/decal/strata_decals/trawler/frost_s,
@@ -16859,40 +16693,11 @@
 /obj/effect/decal/strata_decals/trawler/frost_3_3,
 /turf/open/floor/hybrisa/wood/greywood,
 /area/space)
-"aSK" = (
-/obj/effect/decal/cleanable/blood{
-	color = "#8a5a52";
-	pixel_x = 2;
-	pixel_y = -5
-	},
-/turf/open/floor/prison/sterile_white,
-/area/space)
-"aSL" = (
-/obj/structure/surface/table/reinforced/prison,
-/obj/item/reagent_container/food/snacks/fishable/crab{
-	pixel_y = 6
-	},
-/turf/open/floor/prison/sterile_white,
-/area/space)
-"aSM" = (
-/obj/structure/prop/trawler/main_engine,
-/turf/open/floor/plating/plating_catwalk/prison,
-/area/space)
-"aSN" = (
-/obj/item/storage/toolbox/mechanical,
-/turf/open/floor/plating/plating_catwalk/prison,
-/area/space)
 "aSO" = (
 /obj/effect/decal/strata_decals/trawler/frost_3_0,
 /obj/effect/decal/strata_decals/trawler/frost_s,
 /obj/effect/decal/strata_decals/trawler/frost_e,
 /turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aSP" = (
-/obj/effect/decal/strata_decals/trawler/frost_3_1,
-/obj/effect/decal/strata_decals/trawler/frost_n,
-/obj/effect/decal/strata_decals/trawler/crack/crack_6,
-/turf/open/ice,
 /area/space)
 "aSQ" = (
 /obj/structure/prop/hybrisa/cavedecor/stalagmite4{
@@ -17195,17 +17000,6 @@
 	},
 /turf/open/hybrisa/street/asphalt,
 /area/space)
-"aTC" = (
-/obj/structure/platform/metal/hybrisa/metalplatform4/north,
-/obj/structure/prop/trawler/gantry_beam,
-/obj/effect/decal/strata_decals/trawler/frost_0_0,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aTD" = (
-/obj/structure/prop/trawler/net_pile/orange,
-/obj/effect/decal/strata_decals/trawler/frost_0_0,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
 "aTE" = (
 /obj/item/reagent_container/food/snacks/fishable/fish/white_perch{
 	pixel_x = 3;
@@ -17213,26 +17007,6 @@
 	},
 /obj/effect/decal/strata_decals/trawler/frost_0_3,
 /turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aTF" = (
-/obj/structure/prop/trawler/fish_box/empty,
-/obj/effect/decal/strata_decals/trawler/frost_0_1,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aTG" = (
-/obj/structure/prop/trawler/fish_box/empty,
-/turf/open/floor/prison/sterile_white,
-/area/space)
-"aTH" = (
-/obj/structure/surface/table/reinforced/prison,
-/obj/item/reagent_container/food/snacks/fishable/fish/catfish{
-	pixel_y = 5
-	},
-/obj/item/tool/kitchen/knife{
-	pixel_x = 9;
-	pixel_y = -2
-	},
-/turf/open/floor/prison/sterile_white,
 /area/space)
 "aTI" = (
 /obj/structure/closet/crate/freezer/cooler,
@@ -17244,26 +17018,9 @@
 	},
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/space)
-"aTK" = (
-/obj/structure/bed/chair/wood/normal{
-	dir = 4
-	},
-/obj/effect/landmark/survivor_spawner/clf_medic{
-	intro_text = list("<h2>You are stranded aboard the trawler Skuld!</h2>","<span class='notice'>You are NOT aware of the xenomorph threat.</span>","<span class='danger'>Your primary objective is to survive. If you want to assault the hive - adminhelp.</span>");
-	story_text = "You are the cell medic. The trawler Skuld was meant to put you ashore on Jotunheim, hidden behind forty boxes of perch. Then the ice closed. The crew walked out across it three nights ago with a drill and a sled, and they have not come back. The radio is dead, the engine is cold, and none of you want to be the one who goes to look. The colony lights are to the north. The tracks go out through the bow."
-	},
-/turf/open/floor/hybrisa/wood/darkerwood,
-/area/space)
 "aTL" = (
 /obj/structure/bed/chair/wood/normal{
 	dir = 4
-	},
-/turf/open/floor/hybrisa/wood/darkerwood,
-/area/space)
-"aTM" = (
-/obj/item/device/radio{
-	pixel_x = -5;
-	pixel_y = 3
 	},
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/space)
@@ -17554,11 +17311,6 @@
 /obj/structure/machinery/computer/emails,
 /turf/open/floor/hybrisa/tile/darkgrey_bigtile,
 /area/space)
-"aUB" = (
-/obj/structure/prop/trawler/fish_box/stack,
-/obj/effect/decal/strata_decals/trawler/frost_1_2,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
 "aUC" = (
 /obj/item/reagent_container/food/snacks/fishable/fish/white_perch{
 	pixel_x = -1;
@@ -17566,22 +17318,6 @@
 	},
 /obj/effect/decal/strata_decals/trawler/frost_1_1,
 /turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aUD" = (
-/obj/structure/surface/table/reinforced/prison,
-/obj/item/reagent_container/food/snacks/fishable/quadtopus{
-	pixel_x = 3;
-	pixel_y = 6
-	},
-/turf/open/floor/prison/sterile_white,
-/area/space)
-"aUE" = (
-/obj/item/reagent_container/glass/bucket,
-/turf/open/floor/prison/sterile_white,
-/area/space)
-"aUF" = (
-/obj/structure/prop/trawler/stove,
-/turf/open/floor/hybrisa/wood/darkerwood,
 /area/space)
 "aUG" = (
 /obj/structure/bed/chair/wood/normal,
@@ -17609,10 +17345,6 @@
 	pixel_x = 3;
 	pixel_y = 4
 	},
-/turf/open/floor/hybrisa/wood/darkerwood,
-/area/space)
-"aUJ" = (
-/obj/structure/bed/bedroll,
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/space)
 "aUK" = (
@@ -17863,36 +17595,10 @@
 	},
 /turf/open/hybrisa/street/asphalt,
 /area/space)
-"aVp" = (
-/obj/structure/platform/metal/hybrisa/metalplatform4/north,
-/obj/effect/decal/strata_decals/trawler/frost_2_0,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aVq" = (
-/obj/structure/prop/trawler/gantry_leg,
-/obj/effect/decal/strata_decals/trawler/frost_2_2,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aVr" = (
-/obj/structure/prop/trawler/fish_box/stack,
-/obj/effect/decal/strata_decals/trawler/frost_2_3,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aVs" = (
-/obj/structure/prop/trawler/fish_box,
-/obj/effect/decal/strata_decals/trawler/frost_2_2,
-/turf/open/floor/hybrisa/wood/greywood,
-/area/space)
 "aVt" = (
 /obj/structure/closet/firecloset,
 /obj/effect/decal/strata_decals/trawler/frost_2_0,
 /turf/open/floor/hybrisa/wood/greywood,
-/area/space)
-"aVu" = (
-/obj/structure/sink{
-	dir = 1
-	},
-/turf/open/floor/prison/sterile_white,
 /area/space)
 "aVv" = (
 /obj/structure/surface/table/almayer,
@@ -17914,18 +17620,6 @@
 /obj/item/device/flashlight/lantern{
 	pixel_x = -15;
 	pixel_y = -8
-	},
-/turf/open/floor/hybrisa/wood/darkerwood,
-/area/space)
-"aVx" = (
-/obj/structure/surface/table/woodentable/poor,
-/obj/item/trash/ceramic_plate{
-	pixel_x = 0;
-	pixel_y = 2
-	},
-/obj/item/tool/kitchen/utensil/fork{
-	pixel_x = 10;
-	pixel_y = 2
 	},
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/space)
@@ -18058,12 +17752,6 @@
 	icon_state = "stop_decal2"
 	},
 /turf/open/hybrisa/street/asphalt,
-/area/space)
-"aVU" = (
-/obj/structure/platform/metal/hybrisa/metalplatform4/east,
-/obj/structure/platform/metal/hybrisa/metalplatform4/north,
-/obj/effect/decal/strata_decals/trawler/frost_3_0,
-/turf/open/floor/hybrisa/wood/greywood,
 /area/space)
 "aVV" = (
 /obj/structure/platform/metal/hybrisa/metalplatform4/east,
@@ -18339,14 +18027,6 @@
 /obj/effect/decal/strata_decals/trawler/frost_0_2,
 /obj/effect/decal/strata_decals/trawler/frost_w,
 /obj/effect/decal/strata_decals/trawler/crack/crack_5,
-/turf/open/ice,
-/area/space)
-"aWH" = (
-/obj/structure/prop/tyrargo/boards/boards_2{
-	desc = "Some planks laid out to the ice.";
-	layer = 2.9;
-	name = "gangway"
-	},
 /turf/open/ice,
 /area/space)
 "aWI" = (
@@ -22317,10 +21997,6 @@
 	pixel_x = -1;
 	pixel_y = 2
 	},
-/turf/open/ice,
-/area/space)
-"bgO" = (
-/obj/structure/prop/trawler/ice_blocks,
 /turf/open/ice,
 /area/space)
 "bgP" = (
@@ -27674,12 +27350,6 @@
 	},
 /turf/open/floor/plating/bare_catwalk,
 /area/space)
-"buy" = (
-/obj/structure/platform/metal/hybrisa/metalplatform4/west,
-/obj/structure/platform/metal/hybrisa/metalplatform4/north,
-/obj/effect/decal/strata_decals/trawler/frost_3_3,
-/turf/open/slippery/roof,
-/area/space)
 "buz" = (
 /obj/structure/platform/metal/hybrisa/metalplatform4/west,
 /obj/effect/decal/strata_decals/trawler/frost_3_2,
@@ -27706,11 +27376,6 @@
 /obj/effect/decal/strata_decals/trawler/frost_3_1,
 /turf/open/slippery/roof,
 /area/space)
-"buE" = (
-/obj/structure/platform/metal/hybrisa/metalplatform4/north,
-/obj/effect/decal/strata_decals/trawler/frost_0_3,
-/turf/open/slippery/roof,
-/area/space)
 "buF" = (
 /obj/effect/decal/strata_decals/trawler/frost_0_2,
 /turf/open/slippery/roof,
@@ -27732,11 +27397,6 @@
 /obj/effect/decal/strata_decals/trawler/frost_0_1,
 /turf/open/slippery/roof,
 /area/space)
-"buK" = (
-/obj/structure/platform/metal/hybrisa/metalplatform4/north,
-/obj/effect/decal/strata_decals/trawler/frost_1_3,
-/turf/open/slippery/roof,
-/area/space)
 "buL" = (
 /obj/effect/decal/strata_decals/trawler/frost_1_2,
 /turf/open/slippery/roof,
@@ -27749,19 +27409,9 @@
 /obj/effect/decal/strata_decals/trawler/frost_1_0,
 /turf/open/slippery/roof,
 /area/space)
-"buO" = (
-/obj/structure/prop/trawler/funnel,
-/obj/effect/decal/strata_decals/trawler/frost_1_3,
-/turf/open/slippery/roof,
-/area/space)
 "buP" = (
 /obj/structure/platform/metal/hybrisa/metalplatform4,
 /obj/effect/decal/strata_decals/trawler/frost_1_1,
-/turf/open/slippery/roof,
-/area/space)
-"buQ" = (
-/obj/structure/platform/metal/hybrisa/metalplatform4/north,
-/obj/effect/decal/strata_decals/trawler/frost_2_3,
 /turf/open/slippery/roof,
 /area/space)
 "buR" = (
@@ -27784,29 +27434,12 @@
 /obj/structure/closet/cabinet,
 /turf/open/floor/hybrisa/wood/redwood,
 /area/space)
-"buW" = (
-/obj/structure/surface/table/woodentable/poor,
-/obj/item/map/current_map{
-	pixel_x = 4;
-	pixel_y = 5
-	},
-/obj/item/device/binoculars{
-	pixel_x = -7;
-	pixel_y = 2
-	},
-/turf/open/floor/hybrisa/wood/redwood,
-/area/space)
 "buX" = (
 /turf/open/floor/hybrisa/wood/redwood,
 /area/space)
 "buY" = (
 /obj/structure/platform/metal/hybrisa/metalplatform4,
 /obj/effect/decal/strata_decals/trawler/frost_2_1,
-/turf/open/slippery/roof,
-/area/space)
-"buZ" = (
-/obj/structure/platform/metal/hybrisa/metalplatform4/north,
-/obj/effect/decal/strata_decals/trawler/frost_3_3,
 /turf/open/slippery/roof,
 /area/space)
 "bva" = (
@@ -27831,100 +27464,23 @@
 	},
 /turf/open/floor/hybrisa/wood/redwood,
 /area/space)
-"bvf" = (
-/obj/structure/surface/table/woodentable/poor,
-/obj/item/paper{
-	info = "<b>M/T SKULD - deck log</b><hr>14th: Ice closed behind us in the night. Engine is fine. Propeller is not.<br><br>15th: Radio picks up nothing. Told our passengers the hold stays shut until we are in port.<br><br>16th: Sounder shows bottom at nine metres. The chart says two hundred. Sent Arne out through the bow with the drill to see what we are sitting on.<br><br>17th: It is not the bottom.<br><br>18th: Arne, Liv and the boys have gone back out to it. They left the table laid. I can hear the drill from here, but the drill is off.";
-	name = "deck log";
-	pixel_y = 5
-	},
-/obj/item/ashtray/bronze{
-	pixel_x = 10;
-	pixel_y = 9
-	},
-/obj/item/device/flashlight/lamp/green{
-	pixel_x = -9;
-	pixel_y = 12
-	},
-/turf/open/floor/hybrisa/wood/redwood,
-/area/space)
-"bvg" = (
-/obj/structure/machinery/big_computers/computerbrown/computer3,
-/turf/open/floor/hybrisa/wood/redwood,
-/area/space)
 "bvh" = (
 /obj/structure/platform/metal/hybrisa/metalplatform4,
 /obj/effect/decal/strata_decals/trawler/frost_3_1,
 /turf/open/slippery/roof,
 /area/space)
-"bvi" = (
-/obj/structure/prop/trawler/mast,
-/obj/effect/decal/strata_decals/trawler/frost_0_0,
-/turf/open/slippery/roof,
-/area/space)
-"bvj" = (
-/obj/structure/prop/trawler/sounder,
-/turf/open/floor/hybrisa/wood/redwood,
-/area/space)
 "bvk" = (
 /obj/effect/decal/strata_decals/trawler/frost_1_3,
 /turf/open/slippery/roof,
 /area/space)
-"bvl" = (
-/obj/item/trash/cigbutt{
-	pixel_x = -7
-	},
-/turf/open/floor/hybrisa/wood/redwood,
-/area/space)
 "bvm" = (
 /obj/structure/bed/chair/comfy/hybrisa/brown,
-/turf/open/floor/hybrisa/wood/redwood,
-/area/space)
-"bvn" = (
-/obj/structure/prop/trawler/helm,
 /turf/open/floor/hybrisa/wood/redwood,
 /area/space)
 "bvo" = (
 /obj/structure/ladder{
 	height = 1;
 	id = "skuld_wheelhouse"
-	},
-/turf/open/floor/hybrisa/wood/redwood,
-/area/space)
-"bvp" = (
-/obj/structure/prop/ice_colony/hula_girl{
-	pixel_y = 8
-	},
-/turf/open/floor/hybrisa/wood/redwood,
-/area/space)
-"bvq" = (
-/obj/item/device/flashlight/lantern{
-	pixel_x = 9
-	},
-/turf/open/floor/hybrisa/wood/redwood,
-/area/space)
-"bvr" = (
-/obj/effect/landmark/survivor_spawner/clf_lead{
-	intro_text = list("<h2>You are stranded aboard the trawler Skuld!</h2>","<span class='notice'>You are NOT aware of the xenomorph threat.</span>","<span class='danger'>Your primary objective is to survive. If you want to assault the hive - adminhelp.</span>");
-	story_text = "You lead this cell. The trawler Skuld was meant to put you ashore on Jotunheim, hidden behind forty boxes of perch. Then the ice closed. The crew walked out across it three nights ago with a drill and a sled, and they have not come back. The radio is dead, the engine is cold, and none of you want to be the one who goes to look. The colony lights are to the north. The tracks go out through the bow."
-	},
-/turf/open/floor/hybrisa/wood/redwood,
-/area/space)
-"bvs" = (
-/obj/structure/machinery/big_computers/computerbrown/computer1,
-/turf/open/floor/hybrisa/wood/redwood,
-/area/space)
-"bvt" = (
-/obj/item/flag/plantable/clf,
-/turf/open/floor/hybrisa/wood/redwood,
-/area/space)
-"bvu" = (
-/obj/structure/bed/bedroll,
-/turf/open/floor/hybrisa/wood/redwood,
-/area/space)
-"bvv" = (
-/obj/item/device/radio{
-	pixel_y = 6
 	},
 /turf/open/floor/hybrisa/wood/redwood,
 /area/space)
@@ -27977,12 +27533,6 @@
 	pixel_y = 16
 	},
 /turf/open/floor/prison/ramptop/east,
-/area/space)
-"bvB" = (
-/obj/structure/platform/metal/hybrisa/metalplatform4/east,
-/obj/structure/platform/metal/hybrisa/metalplatform4/north,
-/obj/effect/decal/strata_decals/trawler/frost_3_3,
-/turf/open/slippery/roof,
 /area/space)
 "bvC" = (
 /obj/structure/platform/metal/hybrisa/metalplatform4/east,
