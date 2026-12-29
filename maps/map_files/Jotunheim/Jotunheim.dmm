@@ -14337,12 +14337,8 @@
 /turf/open/floor/hybrisa/tile/tilegreen,
 /area/space)
 "aLg" = (
-/obj/structure/bed/hybrisa_cot/blanket,
-/turf/open/floor/hybrisa/tile/cementflat,
-/area/space)
-"aLh" = (
-/obj/structure/bed/hybrisa_floor_mattress/blanket,
-/turf/open/floor/hybrisa/tile/cementflat,
+/obj/structure/surface/table/reinforced/black,
+/turf/open/floor/hybrisa/tile/lightbeige_bigtile,
 /area/space)
 "aLi" = (
 /obj/structure/flora/tree/dead/tree_3,
@@ -14464,10 +14460,6 @@
 "aLy" = (
 /obj/structure/machinery/vending/cigarette,
 /turf/open/floor/hybrisa/tile/lightbeige_bigtile,
-/area/space)
-"aLz" = (
-/obj/structure/bed/hybrisa_cot/messy,
-/turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
 "aLA" = (
 /obj/structure/machinery/door/airlock/hybrisa/generic{
@@ -15805,12 +15797,12 @@
 /area/space)
 "aPC" = (
 /obj/structure/closet/secure_closet/fridge/organic,
-/turf/open/floor/hybrisa/tile/tileblack,
+/turf/open/floor/hybrisa/tile/lightbeige_bigtile,
 /area/space)
 "aPD" = (
 /obj/structure/surface/table/reinforced/black,
 /obj/structure/machinery/microwave,
-/turf/open/floor/hybrisa/tile/tileblack,
+/turf/open/floor/hybrisa/tile/lightbeige_bigtile,
 /area/space)
 "aPE" = (
 /obj/structure/surface/table/reinforced/black,
@@ -16075,7 +16067,7 @@
 /area/space)
 "aQx" = (
 /obj/structure/machinery/processor,
-/turf/open/floor/hybrisa/tile/tileblack,
+/turf/open/floor/hybrisa/tile/lightbeige_bigtile,
 /area/space)
 "aQy" = (
 /turf/open/floor/hybrisa/tile/tileblack,
@@ -16995,6 +16987,9 @@
 /turf/open/floor/hybrisa/tile/tilewhite,
 /area/space)
 "aTB" = (
+/obj/structure/stairs/car_park_ramp/dark/row_2/middle{
+	dir = 1
+	},
 /obj/structure/stairs/car_park_ramp/dark/row_2/middle{
 	dir = 1
 	},
@@ -21842,7 +21837,8 @@
 /area/space)
 "bgt" = (
 /obj/structure/prop/tyrargo/large_tents/tarp_small/green{
-	pixel_x = 0
+	pixel_x = 0;
+	layer = 4
 	},
 /turf/open/hybrisa/street/cement1,
 /area/space)
@@ -26215,11 +26211,6 @@
 	},
 /turf/open/hybrisa/street/asphalt,
 /area/space)
-"brH" = (
-/obj/structure/window/framed/hybrisa/colony,
-/obj/structure/prop/hybrisa/misc/shelter_sign,
-/turf/open/floor/hybrisa/tile/cementflat,
-/area/space)
 "brI" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/hybrisa/tile/darkgrey_bigtile,
@@ -26245,14 +26236,6 @@
 /obj/effect/decal/hybrisa/tarp/blue/scrap,
 /turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
-"brO" = (
-/obj/structure/bed/hybrisa_cot,
-/turf/open/floor/hybrisa/tile/cementflat,
-/area/space)
-"brP" = (
-/obj/structure/bed/hybrisa_cot/occupied,
-/turf/open/floor/hybrisa/tile/cementflat,
-/area/space)
 "brQ" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/hybrisa/tile/cementflat,
@@ -26272,8 +26255,8 @@
 /turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "brU" = (
-/obj/structure/filingcabinet/documentation,
-/turf/open/floor/hybrisa/carpet/carpet_colorable/blue_grey,
+/obj/structure/flora/tree/tyrargo,
+/turf/closed/wall/hybrisa/colony,
 /area/space)
 "brV" = (
 /obj/structure/reagent_dispensers/water_cooler,
@@ -26338,10 +26321,16 @@
 /obj/structure/stairs/car_park_ramp/dark/row_3/middle{
 	dir = 1
 	},
+/obj/structure/stairs/car_park_ramp/dark/row_2/middle{
+	dir = 1
+	},
 /turf/open/hybrisa/street/asphalt,
 /area/space)
 "bsi" = (
 /obj/structure/stairs/car_park_ramp/dark/row_4/middle{
+	dir = 1
+	},
+/obj/structure/stairs/car_park_ramp/dark/row_2/middle{
 	dir = 1
 	},
 /turf/open/hybrisa/street/asphalt,
@@ -189537,7 +189526,7 @@ aah
 (31,1,2) = {"
 aae
 aae
-aae
+aaw
 aae
 aae
 aae
@@ -189937,7 +189926,7 @@ aah
 (32,1,2) = {"
 aae
 aae
-aae
+aaw
 aae
 aae
 aae
@@ -191540,7 +191529,7 @@ aae
 aaw
 aaw
 aba
-aae
+aaw
 aae
 aae
 aae
@@ -200747,7 +200736,7 @@ acb
 aak
 aak
 aaw
-aae
+aaw
 aak
 aaw
 aaj
@@ -226372,7 +226361,7 @@ aae
 aae
 aae
 aae
-aae
+aaw
 aae
 afy
 aae
@@ -226772,7 +226761,7 @@ abf
 aae
 aae
 aae
-aae
+aaw
 aae
 aae
 aae
@@ -231154,8 +231143,8 @@ aak
 aak
 aak
 aaw
-aae
-aae
+aaw
+aaw
 aaw
 aaw
 aak
@@ -234750,7 +234739,7 @@ aak
 aak
 aae
 aae
-aae
+aaw
 abW
 aae
 aae
@@ -238761,7 +238750,7 @@ aae
 aaw
 aaw
 aaw
-aae
+aaw
 aak
 aak
 aac
@@ -239559,7 +239548,7 @@ aak
 aak
 abc
 aak
-aae
+aaw
 aaw
 aaw
 aae
@@ -274454,23 +274443,23 @@ aLf
 aKu
 aKv
 aKx
-aKy
-aKx
-aLg
+afx
+afx
 aef
-aLg
 aef
-aLh
 aef
-aLh
 aef
-aLg
 aef
-aLg
 aef
-aLh
 aef
-aLg
+aef
+aef
+aef
+aef
+aef
+aef
+afx
+aef
 aef
 aKx
 aKx
@@ -274853,26 +274842,26 @@ brT
 abb
 abb
 aKx
-aKx
-aLg
+afx
+afx
+afx
 aef
-aLz
 aef
-aLg
 aef
-brO
 aef
-aLg
 aef
-aLh
 aef
-brP
 aef
-aLg
 aef
-aLh
 aef
-aLW
+aef
+aef
+aef
+aef
+afx
+aef
+aef
+abg
 abg
 aKx
 aKx
@@ -275253,6 +275242,9 @@ abb
 abb
 aKx
 aKx
+afx
+afx
+afx
 aef
 aef
 aef
@@ -275266,17 +275258,14 @@ aef
 aef
 aef
 aef
-aef
-aef
-aef
-aef
+afx
 brN
-afx
-afx
+aef
+abg
 brL
 brK
 aKx
-aKy
+aKx
 abb
 aIf
 bsd
@@ -275650,34 +275639,34 @@ brW
 abb
 abb
 abb
-aKy
+aKx
 afx
 afx
-aef
-brP
-aef
-aLg
-aef
-aLg
-aef
-aLh
-aef
-brO
-aef
-brP
-aef
-brP
-aef
-aLh
-aef
-brO
 afx
 afx
+afx
+aef
+aef
+aef
+aef
+aef
+aef
+aef
+aef
+aef
+aef
+aef
+aef
+aef
+afx
+aef
 abg
 abg
 abg
 abg
-brH
+abg
+aKx
+abb
 abb
 abb
 abb
@@ -276049,37 +276038,37 @@ aFq
 brW
 abb
 abb
-aKy
-brS
+aKx
+aKx
 brR
 afx
 afx
-brO
+afx
+afx
 aef
-aLh
 aYN
-brO
 aef
-aLh
 aef
-aLg
 aef
-brP
 aef
-aLh
 aef
-brP
+aef
+aef
+aef
+aef
+aef
 aef
 afx
-afx
+abg
+abg
 brM
 abg
 brJ
 abg
-brJ
-abg
-aLA
-abb
+aKx
+aef
+aef
+aKx
 abb
 abb
 aMT
@@ -276449,13 +276438,13 @@ abb
 abb
 abb
 aKx
-brU
+aKx
 aLw
 aLw
 brS
 afx
 afx
-aef
+afx
 aef
 aef
 aef
@@ -276469,9 +276458,9 @@ aef
 aef
 aef
 aef
-aef
 afx
-afx
+abg
+abg
 brK
 abg
 abg
@@ -276479,7 +276468,7 @@ abg
 abg
 brI
 abg
-aKy
+aef
 abb
 abb
 abb
@@ -276856,31 +276845,31 @@ aLw
 brR
 afx
 afx
-aLg
 aef
-brO
 aef
-aLh
 aef
-aLg
 aef
-aLg
 aef
-brO
 aef
-brO
+aef
+aef
+aef
+aef
+aef
+aef
+aef
 afx
-afx
-afx
+abg
+abg
 brK
 abg
 abg
 abg
 abg
-brJ
 abg
-aKx
-aKx
+abg
+aef
+abb
 abb
 abb
 aax
@@ -277248,7 +277237,7 @@ abb
 aKx
 aKx
 aKx
-brU
+aLw
 aLw
 aLw
 aLw
@@ -277256,19 +277245,19 @@ aLw
 afx
 afx
 afx
-brP
+afx
 aef
-aLg
 aef
-aLh
 aef
-aLg
 aef
-aLh
+aef
+aef
+aef
+aef
 aYN
-aLg
 aef
-aLz
+aef
+aef
 afx
 afx
 afx
@@ -277276,10 +277265,10 @@ afx
 brK
 brL
 abg
-brJ
 abg
 abg
 abg
+aKx
 aKx
 aKx
 aKx
@@ -277646,7 +277635,7 @@ abY
 abb
 abb
 aKx
-aKy
+aLw
 brV
 aLw
 aLw
@@ -278046,7 +278035,7 @@ abY
 abb
 abb
 aKx
-aKx
+aLw
 aLw
 aLw
 aLw
@@ -278058,11 +278047,11 @@ aEo
 aLy
 afx
 afx
-aLz
+aef
 aef
 afx
 afx
-aLA
+afx
 afx
 afx
 afx
@@ -280464,8 +280453,8 @@ aEo
 aEo
 aEo
 aEo
-aLX
-aLX
+aEo
+aEo
 aEo
 aLY
 aEo
@@ -280865,7 +280854,7 @@ aEo
 aEo
 aPC
 aPD
-aPE
+aEo
 aLX
 aEo
 aEo
@@ -281264,8 +281253,8 @@ aEo
 aEo
 aQw
 aQx
-aQy
-aPE
+aEo
+aEo
 aLX
 aEo
 aEo
@@ -281663,9 +281652,9 @@ aEo
 aEo
 aEo
 aEo
-aPE
-aQy
-aPE
+aLg
+aEo
+aEo
 aLX
 aEo
 aEo
@@ -282063,9 +282052,9 @@ aLX
 aEo
 aEo
 aEo
-aQy
-aQy
-aPE
+aEo
+aEo
+aEo
 aLX
 aEo
 aEo
@@ -284077,8 +284066,8 @@ afx
 afx
 afx
 afx
-aEo
-aEo
+afx
+afx
 aKx
 aKx
 aKx
@@ -286079,7 +286068,7 @@ aef
 aef
 aef
 aef
-aKx
+aef
 aKx
 abb
 abb
@@ -286477,10 +286466,10 @@ aef
 aef
 aYN
 aef
-aef
-aef
 aKx
-abb
+aKx
+aKx
+aKx
 abb
 abb
 abb
@@ -286877,8 +286866,8 @@ aef
 aef
 aef
 aef
-aef
-aKy
+aKx
+abb
 abb
 abb
 aZe
@@ -287277,7 +287266,7 @@ aef
 aef
 aYx
 aYx
-aLA
+aKx
 abb
 aFY
 aKR
@@ -287677,7 +287666,7 @@ aef
 aYx
 aKx
 aKx
-abb
+aKx
 aIf
 bsl
 abb
@@ -308453,7 +308442,7 @@ aak
 aax
 aak
 aak
-aaC
+brU
 aak
 aak
 aak
@@ -312399,7 +312388,7 @@ bpc
 aaw
 aaw
 aaw
-aae
+aaw
 aak
 aak
 aak
@@ -312799,7 +312788,7 @@ aae
 aaw
 aaw
 aaw
-aae
+aaw
 aak
 aak
 aaj
@@ -316818,7 +316807,7 @@ aac
 aaD
 aae
 aae
-aae
+aaw
 aae
 aae
 aae
@@ -317218,7 +317207,7 @@ aaD
 aae
 aae
 aae
-aae
+aaw
 aae
 aae
 aae
@@ -320017,7 +320006,7 @@ aae
 aae
 aaw
 aaw
-aae
+aaw
 aak
 aaw
 aaw
@@ -322396,8 +322385,8 @@ aae
 aae
 aae
 aak
-aae
-aae
+aaw
+aaw
 aae
 aae
 aae
@@ -323552,7 +323541,7 @@ aae
 acl
 aak
 aak
-aae
+aaw
 aae
 bqS
 aak
@@ -323953,7 +323942,7 @@ aak
 aak
 aaw
 aae
-aae
+aaw
 aaw
 aak
 aae
@@ -323980,8 +323969,8 @@ aak
 aaw
 aaw
 bqX
-aae
-aak
+aaw
+aaw
 aae
 aaw
 bqY
@@ -324013,7 +324002,7 @@ aak
 aac
 aak
 aak
-aae
+aaw
 aaw
 aak
 aae
@@ -324379,9 +324368,9 @@ aak
 aak
 aak
 aaw
-aae
-aak
-aae
+aaw
+aaw
+aaw
 brb
 aaw
 aaw
@@ -324412,7 +324401,7 @@ aak
 aac
 aac
 aak
-aae
+aaw
 aaw
 aaw
 aae
@@ -324812,7 +324801,7 @@ bqP
 aak
 aak
 aak
-aae
+aaw
 aaw
 aae
 aak
@@ -325213,7 +325202,7 @@ aae
 aae
 aae
 aaw
-aae
+aaw
 aae
 aak
 aak
@@ -325555,7 +325544,7 @@ aak
 aak
 aak
 aak
-aae
+aaw
 aaw
 aak
 aak
@@ -325606,13 +325595,13 @@ aaj
 aaw
 aaw
 brm
-aae
+aaw
 brn
 bro
 bqY
 aaw
 aaw
-aae
+aaw
 brp
 aak
 aak
@@ -325773,7 +325762,7 @@ aak
 aak
 aaw
 aaw
-aae
+aaw
 aak
 aak
 aac
@@ -326006,12 +325995,12 @@ aab
 aak
 aaw
 aak
-aae
+aaw
 brr
 aaw
 aaw
 aaw
-aae
+aaw
 aak
 aak
 aak
@@ -326174,7 +326163,7 @@ aak
 aaw
 aaw
 brt
-aae
+aaw
 acl
 aak
 aac
