@@ -1,0 +1,126 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"a" = (
+/turf/open/void/vehicle,
+/area/space)
+"b" = (
+/obj/structure/prop/vehicle/taxi{
+	pixel_x = 6;
+	pixel_y = 2
+	},
+/turf/open/void/vehicle,
+/area/space)
+"c" = (
+/obj/structure/bed/chair/comfy/taxi{
+	dir = 4
+	},
+/obj/effect/landmark/interior/spawn/entrance{
+	dir = 1;
+	exit_type = /obj/structure/interior_exit/vehicle/taxi/back_left;
+	name = "taxi rear left door";
+	pixel_y = 28;
+	tag = "back_left"
+	},
+/obj/effect/landmark/interior/spawn/interior_viewport/simple/taxi{
+	icon_state = "window_far_rear";
+	pixel_y = 28
+	},
+/turf/open/shuttle/vehicle,
+/area/interior/vehicle/taxi)
+"d" = (
+/obj/structure/bed/chair/comfy/taxi{
+	dir = 4
+	},
+/obj/effect/landmark/interior/spawn/entrance{
+	alpha = 90;
+	exit_type = /obj/structure/interior_exit/vehicle/taxi/back_right;
+	name = "taxi rear right door";
+	pixel_y = -15;
+	tag = "back_right"
+	},
+/turf/open/shuttle/vehicle,
+/area/interior/vehicle/taxi)
+"e" = (
+/obj/structure/interior_wall/taxi_divider{
+	icon_state = "divider_top";
+	pixel_x = -18
+	},
+/obj/effect/landmark/interior/spawn/vehicle_driver_seat{
+	dir = 4;
+	icon = 'icons/obj/vehicles/interiors/taxi.dmi';
+	icon_state = "taxi_seat"
+	},
+/obj/effect/landmark/interior/spawn/entrance{
+	dir = 1;
+	exit_type = /obj/structure/interior_exit/vehicle/taxi/left;
+	name = "taxi front left door";
+	pixel_x = 1;
+	pixel_y = 28;
+	tag = "left"
+	},
+/obj/effect/landmark/interior/spawn/interior_viewport/simple/taxi{
+	icon_state = "window_far_front";
+	pixel_x = 1;
+	pixel_y = 28
+	},
+/turf/open/shuttle/vehicle,
+/area/interior/vehicle/taxi)
+"f" = (
+/obj/structure/interior_wall/taxi_divider{
+	icon_state = "divider_bottom";
+	pixel_x = -18
+	},
+/obj/structure/bed/chair/comfy/taxi{
+	dir = 4
+	},
+/obj/effect/landmark/interior/spawn/entrance{
+	alpha = 90;
+	exit_type = /obj/structure/interior_exit/vehicle/taxi/right;
+	name = "taxi front right door";
+	pixel_y = -15;
+	tag = "right"
+	},
+/turf/open/shuttle/vehicle,
+/area/interior/vehicle/taxi)
+"g" = (
+/obj/effect/landmark/interior/spawn/interior_viewport/simple/taxi{
+	icon_state = "windshield_top"
+	},
+/turf/open/void/vehicle,
+/area/space)
+"h" = (
+/obj/effect/landmark/interior/spawn/interior_viewport/simple/taxi{
+	icon_state = "windshield_bottom"
+	},
+/turf/open/void/vehicle,
+/area/space)
+
+(1,1,1) = {"
+a
+a
+a
+b
+"}
+(2,1,1) = {"
+a
+c
+d
+a
+"}
+(3,1,1) = {"
+a
+e
+f
+a
+"}
+(4,1,1) = {"
+a
+g
+h
+a
+"}
+(5,1,1) = {"
+a
+a
+a
+a
+"}
