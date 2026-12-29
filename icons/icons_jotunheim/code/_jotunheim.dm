@@ -17,6 +17,7 @@
 #include "hybrisa_company_walls.dm"
 #include "hybrisa_pale_grimy_walls.dm"
 #include "makeshift_walls.dm"
+#include "megabuilding_lift.dm"
 #include "meridian_car.dm"
 #include "meridian_limo.dm"
 #include "snow_lining_decals.dm"
