@@ -19,17 +19,11 @@
 	/// TRUE while the lift is on its way
 	var/moving = FALSE
 
-/obj/structure/megabuilding_lift/garage
-	floor_name = "Car park"
-
 /obj/structure/megabuilding_lift/second
 	floor_name = "Second floor"
 
 /obj/structure/megabuilding_lift/third
 	floor_name = "Third floor"
-
-/obj/structure/megabuilding_lift/fourth
-	floor_name = "Fourth floor"
 
 /// Every panel in the shaft, top floor first, as floor name = panel
 /obj/structure/megabuilding_lift/proc/get_panels()
