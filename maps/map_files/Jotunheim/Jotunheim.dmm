@@ -1110,8 +1110,8 @@
 /turf/open/floor/hybrisa/tile/tilewhite,
 /area/space)
 "adZ" = (
-/obj/structure/machinery/door/poddoor/hybrisa/open_shutters,
-/turf/open/hybrisa/street/asphalt,
+/obj/structure/platform/metal/hybrisa/metalplatform1/north,
+/turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "aea" = (
 /obj/effect/decal/hybrisa/wy_huge_logo{
@@ -3326,9 +3326,9 @@
 /turf/open/hybrisa/street/underground_unweedable,
 /area/space)
 "akr" = (
-/obj/structure/prop/hybrisa/vehicles/Meridian/Taxi{
-	icon_state = "meridian_taxi_damage_2";
-	pixel_y = -12
+/obj/effect/vehicle_spawner/box_van/taxi/decrepit{
+	dir = 8;
+	pixel_y = -4
 	},
 /turf/open/hybrisa/street/underground_unweedable,
 /area/space)
@@ -6717,6 +6717,11 @@
 	icon_state = "E"
 	},
 /obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/twe/desk_flag{
+	pixel_x = -12;
+	layer = 3;
+	pixel_y = 10
+	},
 /turf/open/floor/prison/red/west,
 /area/space)
 "asP" = (
@@ -12396,7 +12401,8 @@
 /turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "aFY" = (
-/obj/structure/bed/stool,
+/obj/structure/platform/metal/hybrisa/metalplatform1/north,
+/obj/structure/platform/metal/hybrisa/metalplatform1/east,
 /turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "aFZ" = (
@@ -12639,7 +12645,10 @@
 /area/space)
 "aGG" = (
 /obj/structure/roof/hybrisa/signs/miscvert3sign,
-/turf/open/floor/hybrisa/tile/lightbeige_bigtile,
+/obj/structure/stairs/perspective/concrete{
+	dir = 1
+	},
+/turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "aGI" = (
 /obj/structure/flora/tree/dead/tree_2,
@@ -12848,8 +12857,10 @@
 /turf/open/floor/hybrisa/tile/tileblue,
 /area/space)
 "aHh" = (
-/obj/structure/roof/hybrisa/signs/barsign,
-/turf/open/hybrisa/street/sidewalkfull,
+/obj/structure/prop/hybrisa/misc/buildinggreebliessmall{
+	pixel_y = 20
+	},
+/turf/open/floor/plating/plating_catwalk/aicore/white,
 /area/space)
 "aHj" = (
 /obj/structure/bed/sofa/hybrisa/misc/bench,
@@ -13074,8 +13085,12 @@
 /turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "aHK" = (
-/obj/structure/bed/sofa/hybrisa/misc/bench/park/dirty,
-/turf/open/hybrisa/street/cement1,
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti5{
+	pixel_x = -9;
+	pixel_y = -16
+	},
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5/east,
+/turf/open/floor/hybrisa/tile/tilegrey,
 /area/space)
 "aHL" = (
 /obj/structure/prop/colorable_rock/colorable{
@@ -13233,6 +13248,10 @@
 "aIc" = (
 /obj/structure/surface/table/almayer,
 /obj/item/trash/wy_chips_pepper,
+/obj/structure/prop/twe/desk_flag/pair{
+	pixel_y = 9;
+	pixel_x = -4
+	},
 /turf/open/floor/hybrisa/tile/tilered,
 /area/space)
 "aId" = (
@@ -13240,8 +13259,11 @@
 /turf/open/hybrisa/street/sidewalk/east,
 /area/space)
 "aIe" = (
-/obj/structure/bed/sofa/hybrisa/misc/bench/park/flat/trash,
-/turf/open/hybrisa/street/sidewalkfull,
+/obj/structure/closet/crate{
+	pixel_y = 20;
+	opened = 1
+	},
+/turf/open/floor/hybrisa/wood/darkerwood,
 /area/space)
 "aIf" = (
 /obj/item/trash/cigbutt,
@@ -13500,12 +13522,21 @@
 /turf/open/hybrisa/street/sidewalk/northwest,
 /area/space)
 "aIL" = (
-/obj/structure/prop/hybrisa/misc/fire/firebarrel,
-/turf/open/hybrisa/street/sidewalkfull,
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_y = 1;
+	pixel_x = 1
+	},
+/turf/open/hybrisa/street/cement1,
 /area/space)
 "aIM" = (
-/obj/structure/prop/hybrisa/misc/concretestatue,
-/turf/open/hybrisa/street/cement1,
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco6/east,
+/obj/structure/prop/invuln/lattice_prop{
+	dir = 8;
+	icon_state = "lattice-simple";
+	pixel_x = -12
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
 "aIN" = (
 /obj/structure/flora/tree/dead/tree_5,
@@ -13644,8 +13675,8 @@
 /turf/open/floor/almayer/plating,
 /area/space)
 "aJe" = (
-/obj/structure/prop/tyrargo/large_tents/tarp_small/grey,
-/turf/open/gm/dirt/dark_brown/variant_1,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilered,
 /area/space)
 "aJf" = (
 /obj/structure/flora/bush/ausbushes/grassybush,
@@ -13788,20 +13819,37 @@
 /turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "aJA" = (
-/obj/structure/flora/tree/dead/tree_1,
-/turf/open/gm/dirt/dark_brown/variant_1,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt{
+	icon_state = "thermite";
+	name = "impact"
+	},
+/turf/open/floor/prison/ramptop,
 /area/space)
 "aJB" = (
 /obj/structure/flora/bush/ausbushes/var3/sparsegrass,
 /turf/open/gm/grass/grass1,
 /area/space)
 "aJC" = (
-/obj/structure/prop/tyrargo/large_tents/tarp_small/green,
-/turf/open/gm/grass/grass1,
+/turf/closed/wall/hybrisa/colony/company,
 /area/space)
 "aJD" = (
-/obj/structure/flora/bush/ausbushes/reedbush,
-/turf/open/gm/grass/grass1,
+/obj/structure/reagent_dispensers/beerkeg/alt{
+	pixel_y = 16;
+	pixel_x = -8;
+	layer = 3.1
+	},
+/obj/structure/reagent_dispensers/beerkeg/alt{
+	pixel_y = 11;
+	pixel_x = 4;
+	layer = 3.1
+	},
+/obj/structure/reagent_dispensers/beerkeg/alt{
+	pixel_y = 2;
+	pixel_x = -5;
+	layer = 3.1
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
 /area/space)
 "aJE" = (
 /obj/structure/prop/colorable_rock/colorable{
@@ -13938,8 +13986,11 @@
 /turf/open/hybrisa/street/sidewalk/west,
 /area/space)
 "aJY" = (
-/obj/structure/prop/tyrargo/large_tents/tarp_small/grey,
-/turf/open/hybrisa/street/sidewalkfull,
+/obj/structure/barricade/handrail/hybrisa/road/wood{
+	layer = 3.3;
+	pixel_y = 17
+	},
+/turf/open/hybrisa/street/sidewalk/south,
 /area/space)
 "aJZ" = (
 /obj/structure/cargo_container/arious/leftmid,
@@ -14089,12 +14140,16 @@
 /turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
 "aKz" = (
-/obj/structure/flora/tree/dead/tree_2,
-/turf/open/hybrisa/street/sidewalkfull,
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 1
+	},
+/obj/effect/hybrisa/misc/fake/pipes/pipe2,
+/turf/open/floor/plating,
 /area/space)
 "aKA" = (
-/obj/structure/bed/sofa/hybrisa/misc/bench/park/flat/trash,
-/turf/open/gm/grass/grass1,
+/obj/structure/roof/hybrisa/lattice_prop/lattice_3,
+/turf/open/hybrisa/street/sidewalk/north,
 /area/space)
 "aKB" = (
 /obj/structure/cargo_container/canc/left,
@@ -14267,8 +14322,11 @@
 /turf/open/floor/hybrisa/tile/lightbeige_bigtile,
 /area/space)
 "aKW" = (
-/obj/structure/prop/tyrargo/large_tents/tarp_small/blue,
-/turf/open/gm/grass/grass1,
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/turf/open/hybrisa/street/sidewalk,
 /area/space)
 "aKX" = (
 /obj/structure/prop/colorable_rock/colorable{
@@ -14336,7 +14394,8 @@
 	dir = 8
 	},
 /obj/structure/barricade/handrail{
-	dir = 1
+	dir = 1;
+	pixel_y = 15
 	},
 /turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
@@ -14466,7 +14525,15 @@
 /obj/structure/stairs{
 	dir = 4
 	},
-/turf/open/hybrisa/street/asphalt,
+/obj/structure/stairs{
+	dir = 8;
+	icon_state = "ramptop"
+	},
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	pixel_y = -3
+	},
+/turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "aLy" = (
 /obj/structure/machinery/vending/cigarette,
@@ -14483,8 +14550,8 @@
 /turf/open/floor/hybrisa/tile/darkgrey_bigtile,
 /area/space)
 "aLB" = (
-/obj/structure/machinery/washing_machine,
-/turf/open/floor/hybrisa/tile/tilewhite,
+/obj/structure/platform/metal/hybrisa/metalplatform6/east,
+/turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
 "aLC" = (
 /obj/structure/bed,
@@ -14492,8 +14559,8 @@
 /turf/open/floor/hybrisa/wood/greywood,
 /area/space)
 "aLD" = (
-/obj/structure/prop/hanging_trash/two_tile,
-/turf/open/gm/dirt/dark_brown/variant_1,
+/obj/structure/flora/grass/desert/heavygrass_4,
+/turf/open/beach/sand/gravel,
 /area/space)
 "aLE" = (
 /obj/item/trash/cigbutt,
@@ -14650,8 +14717,11 @@
 /turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "aLV" = (
-/obj/effect/decal/hybrisa/trash,
-/turf/open/floor/hybrisa/carpet/carpet_colorable/blue_grey,
+/obj/structure/barricade/handrail{
+	dir = 1;
+	pixel_y = 17
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
 "aLW" = (
 /obj/structure/machinery/door/airlock/hybrisa/generic{
@@ -14661,7 +14731,7 @@
 /area/space)
 "aLX" = (
 /obj/structure/stairs,
-/turf/open/hybrisa/street/asphalt,
+/turf/open/hybrisa/street/cement1,
 /area/space)
 "aLY" = (
 /obj/effect/decal/cleanable/dirt,
@@ -14784,16 +14854,34 @@
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/space)
 "aMs" = (
-/obj/structure/stairs/multiz/down{
-	dir = 2
+/obj/structure/platform/metal/hybrisa/metalplatform6/west,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	dir = 8;
+	pixel_x = -2
 	},
-/turf/open/floor/hybrisa/tile/darkgrey_bigtile,
+/turf/open/beach/sand/gravel,
 /area/space)
 "aMt" = (
-/obj/structure/stairs/multiz/down{
-	dir = 4
+/obj/structure/largecrate/random/secure{
+	pixel_y = 11;
+	pixel_x = 19
 	},
-/turf/open/floor/hybrisa/tile/cementflat,
+/obj/structure/largecrate/random/secure{
+	pixel_y = -5;
+	pixel_x = 5;
+	layer = 3.1
+	},
+/obj/structure/largecrate/random/secure{
+	pixel_y = 26;
+	pixel_x = 4;
+	layer = 3.1
+	},
+/obj/structure/largecrate/random/secure{
+	pixel_y = 11;
+	pixel_x = -4
+	},
+/turf/open/floor/hybrisa/tile/tilered,
 /area/space)
 "aMu" = (
 /obj/structure/machinery/computer/cameras/wooden_tv,
@@ -15265,7 +15353,8 @@
 	dir = 8
 	},
 /obj/structure/barricade/handrail{
-	dir = 1
+	dir = 1;
+	pixel_y = 15
 	},
 /turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
@@ -15885,8 +15974,9 @@
 /turf/open/floor/strata/multi_tiles/west,
 /area/space)
 "aPA" = (
-/obj/structure/machinery/door/poddoor/hybrisa/open_shutters,
-/turf/open/floor/hybrisa/tile/lightbeige_bigtile,
+/obj/structure/largecrate/random/barrel,
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti6,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
 /area/space)
 "aPB" = (
 /obj/structure/prop/hanging_trash/two_tile,
@@ -16430,8 +16520,13 @@
 /turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "aRs" = (
-/obj/structure/bed/bedroll,
-/turf/open/hybrisa/street/asphalt,
+/obj/structure/platform/metal/hybrisa/metalplatform6/west,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	dir = 8;
+	pixel_x = -2
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
 "aRt" = (
 /obj/structure/flora/tree/dead/tree_3,
@@ -16619,7 +16714,7 @@
 /area/space)
 "aRY" = (
 /obj/effect/decal/hybrisa/dirt,
-/turf/closed/wall/hybrisa/colony,
+/turf/closed/wall/hybrisa/colony/engineering,
 /area/space)
 "aRZ" = (
 /obj/structure/roof/hybrisa/lattice_prop/lattice_6{
@@ -16627,7 +16722,7 @@
 	layer = 6
 	},
 /obj/effect/decal/hybrisa/dirt,
-/turf/open/hybrisa/street/cement2,
+/turf/closed/wall/hybrisa/colony/engineering,
 /area/space)
 "aSa" = (
 /obj/structure/prop/hybrisa/misc/buildinggreeblies/greeble11{
@@ -16821,10 +16916,19 @@
 /turf/open/hybrisa/street/asphalt,
 /area/space)
 "aSI" = (
-/obj/structure/stairs/multiz/down{
+/obj/structure/largecrate/random/barrel{
+	pixel_y = -3;
+	pixel_x = 14
+	},
+/obj/structure/largecrate/random/barrel{
+	pixel_y = 8;
+	pixel_x = -7
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
 	dir = 8
 	},
-/turf/open/floor/hybrisa/tile/cementflat,
+/turf/open/floor/plating,
 /area/space)
 "aSJ" = (
 /obj/item/reagent_container/food/snacks/fishable/fish/bluegill{
@@ -17486,6 +17590,26 @@
 	pixel_x = 13;
 	pixel_y = -1
 	},
+/obj/item/stack/cable_coil{
+	pixel_x = 10;
+	pixel_y = -4
+	},
+/obj/item/stack/cable_coil{
+	pixel_x = 10;
+	pixel_y = -4
+	},
+/obj/item/stack/cable_coil{
+	pixel_x = 10;
+	pixel_y = -4
+	},
+/obj/item/stack/cable_coil{
+	pixel_x = 10;
+	pixel_y = -4
+	},
+/obj/item/stack/cable_coil{
+	pixel_x = 10;
+	pixel_y = -4
+	},
 /turf/open/floor/prison,
 /area/space)
 "aUw" = (
@@ -17804,8 +17928,8 @@
 /turf/open/hybrisa/street/cement2,
 /area/space)
 "aVm" = (
-/obj/structure/surface/rack,
-/turf/open/floor/hybrisa/tile/darkgrey_bigtile,
+/obj/structure/prop/tyrargo/boards/boards_2,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
 /area/space)
 "aVn" = (
 /obj/structure/bed/chair/office,
@@ -17991,8 +18115,10 @@
 /turf/open/floor/prison/darkyellow2/east,
 /area/space)
 "aVS" = (
-/obj/structure/closet/cabinet,
-/turf/open/floor/hybrisa/tile/darkgrey_bigtile,
+/obj/structure/stairs/perspective/concrete{
+	dir = 4
+	},
+/turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "aVT" = (
 /obj/effect/decal/hybrisa/road/lines1,
@@ -18272,7 +18398,11 @@
 /obj/structure/stairs{
 	dir = 4
 	},
-/turf/open/hybrisa/street/asphalt,
+/obj/structure/stairs{
+	dir = 8;
+	icon_state = "ramptop"
+	},
+/turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "aWF" = (
 /obj/effect/decal/strata_decals/trawler/frost_0_3,
@@ -18430,6 +18560,15 @@
 "aXc" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/closet/secure_closet/engineering_personal,
+/obj/item/storage/toolbox,
+/obj/item/storage/belt/utility/full,
+/obj/item/clothing/suit/storage/hazardvest,
+/obj/item/clothing/suit/storage/hazardvest/yellow,
+/obj/item/clothing/under/rank/engineer,
+/obj/item/clothing/suit/hybrisa/engineering_utility_oversuit,
+/obj/item/clothing/suit/hybrisa/engineering_utility_oversuit/alt,
+/obj/item/storage/backpack/marine/engineerpack/ert,
+/obj/item/clothing/head/hardhat,
 /turf/open/floor/interior/wood/damage_3,
 /area/space)
 "aXd" = (
@@ -18507,18 +18646,17 @@
 /turf/open/hybrisa/street/asphalt,
 /area/space)
 "aXm" = (
-/obj/structure/roof/hybrisa/signs/hotelsign,
-/turf/open/hybrisa/street/sidewalkfull,
+/obj/structure/platform/metal/hybrisa/metalplatform5/north,
+/turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
 "aXn" = (
 /obj/structure/machinery/computer/cameras/wooden_tv,
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/space)
 "aXo" = (
-/obj/structure/stairs/multiz/down{
-	dir = 8
-	},
-/turf/open/floor/hybrisa/tile/darkgrey_bigtile,
+/obj/structure/platform/metal/hybrisa/metalplatform5,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilegrey,
 /area/space)
 "aXq" = (
 /obj/effect/decal/strata_decals/trawler/frost_1_0,
@@ -18647,6 +18785,15 @@
 "aXF" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/closet/secure_closet/engineering_personal,
+/obj/item/storage/toolbox,
+/obj/item/storage/belt/utility/full,
+/obj/item/clothing/suit/storage/hazardvest,
+/obj/item/clothing/suit/storage/hazardvest/yellow,
+/obj/item/clothing/under/rank/engineer,
+/obj/item/clothing/suit/hybrisa/engineering_utility_oversuit,
+/obj/item/clothing/suit/hybrisa/engineering_utility_oversuit/alt,
+/obj/item/storage/backpack/marine/engineerpack/ert,
+/obj/item/clothing/head/hardhat,
 /turf/open/floor/interior/wood/alt2,
 /area/space)
 "aXG" = (
@@ -18770,6 +18917,18 @@
 "aXX" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/closet/secure_closet/engineering_chief,
+/obj/item/storage/toolbox,
+/obj/item/storage/belt/utility/full,
+/obj/item/clothing/suit/storage/hazardvest,
+/obj/item/clothing/suit/storage/hazardvest/yellow,
+/obj/item/clothing/under/rank/engineer,
+/obj/item/clothing/suit/hybrisa/engineering_utility_oversuit,
+/obj/item/clothing/suit/hybrisa/engineering_utility_oversuit/alt,
+/obj/item/storage/backpack/marine/engineerpack/ert,
+/obj/item/clothing/head/hardhat,
+/obj/item/tool/weldingtool/largetank{
+	pixel_x = 13
+	},
 /turf/open/floor/interior/wood/alt2,
 /area/space)
 "aXY" = (
@@ -19035,6 +19194,9 @@
 	},
 /obj/structure/sign/goldenplaque{
 	pixel_x = 32
+	},
+/obj/structure/prop/twe/desk_flag/pair{
+	pixel_y = 9
 	},
 /turf/open/floor/hybrisa/tile/tileblue,
 /area/space)
@@ -19329,7 +19491,6 @@
 /obj/structure/platform/metal/almayer/west,
 /obj/structure/platform/metal/almayer/east,
 /obj/structure/prop/hybrisa/misc/fake/heavydutywire/heavy2,
-/obj/structure/prop/hybrisa/misc/floorprops/grate,
 /turf/open/hybrisa/street/underground_unweedable,
 /area/space)
 "aZp" = (
@@ -19550,8 +19711,39 @@
 /turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
 "bac" = (
-/obj/effect/decal/hybrisa/trash,
-/turf/open/floor/hybrisa/tile/tileblack,
+/obj/structure/sink/kitchen{
+	pixel_x = 13;
+	pixel_y = 18
+	},
+/obj/structure/sign/poster/ad{
+	pixel_y = 37;
+	pixel_x = -6
+	},
+/obj/structure/sign/poster/ad{
+	pixel_y = 40;
+	pixel_x = 2
+	},
+/obj/structure/sign/poster/ad{
+	pixel_y = 34;
+	pixel_x = -3
+	},
+/obj/item/tool/wet_sign{
+	layer = 4;
+	pixel_x = -9;
+	pixel_y = 17
+	},
+/obj/item/tool/wet_sign{
+	layer = 4;
+	pixel_x = -9;
+	pixel_y = 12
+	},
+/obj/item/tool/wet_sign{
+	layer = 4;
+	pixel_x = -9;
+	pixel_y = 6
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilewhite,
 /area/space)
 "bad" = (
 /obj/structure/prop/grocery/rack_soda,
@@ -19652,11 +19844,12 @@
 /turf/open/floor/corsat/box,
 /area/space)
 "bas" = (
-/obj/structure/prop/hybrisa/fakeplatforms/platform4/deco{
-	dir = 8
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/hybrisa/misc/fake/wire/blue{
+	pixel_x = -4
 	},
-/obj/structure/prop/hybrisa/misc/stoneplanterseats/empty,
-/turf/open/hybrisa/street/sidewalk/south,
+/turf/open/floor/plating,
 /area/space)
 "bat" = (
 /obj/structure/platform/stone/tyrargo,
@@ -19671,8 +19864,18 @@
 /turf/open/gm/grass/grass1,
 /area/space)
 "baw" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/effect/decal/cleanable/dirt,
+/obj/structure/platform/metal/hybrisa/metalplatform6/west,
+/obj/structure/platform/metal/hybrisa/metalplatform6,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1
+	},
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	dir = 8
+	},
+/obj/structure/prop/hybrisa/misc/trash{
+	pixel_y = 4
+	},
 /turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
 "bax" = (
@@ -20101,8 +20304,8 @@
 /turf/open/hybrisa/street/sidewalk/east,
 /area/space)
 "bbO" = (
-/obj/structure/prop/hybrisa/misc/stoneplanterseats/empty,
-/turf/open/hybrisa/street/sidewalk/east,
+/obj/effect/decal/hybrisa/trash,
+/turf/open/floor/plating,
 /area/space)
 "bbP" = (
 /obj/structure/prop/colorable_rock/colorable{
@@ -20174,6 +20377,9 @@
 	color = "#a6aeab"
 	},
 /obj/effect/decal/cleanable/dirt,
+/obj/item/stack/sheet/metal{
+	amount = 10
+	},
 /turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "bbW" = (
@@ -20206,7 +20412,6 @@
 /obj/structure/prop/hybrisa/fakeplatforms/platform4/deco{
 	dir = 4
 	},
-/obj/structure/prop/hybrisa/misc/stoneplanterseats,
 /turf/open/hybrisa/street/sidewalk/south,
 /area/space)
 "bbZ" = (
@@ -20325,6 +20530,13 @@
 /area/space)
 "bcr" = (
 /obj/structure/closet/secure_closet/engineering_personal,
+/obj/item/stack/cable_coil{
+	pixel_x = 10;
+	pixel_y = -4
+	},
+/obj/item/tool/pickaxe,
+/obj/item/clothing/gloves/marine/insulated,
+/obj/item/clothing/mask/breath,
 /turf/open/floor/hybrisa/metal/darkblackmetal2,
 /area/space)
 "bcs" = (
@@ -20672,6 +20884,13 @@
 "bdi" = (
 /obj/effect/decal/strata_decals/catwalk/prison,
 /obj/structure/surface/rack,
+/obj/item/storage/pouch/engikit{
+	pixel_x = 1;
+	pixel_y = 9
+	},
+/obj/item/storage/pouch/engikit{
+	pixel_x = 1
+	},
 /turf/open/floor/podhatchfloor,
 /area/space)
 "bdj" = (
@@ -20680,6 +20899,7 @@
 	pixel_y = 11;
 	pixel_x = 2
 	},
+/obj/structure/prop/hybrisa/misc/trash,
 /turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "bdk" = (
@@ -21295,7 +21515,7 @@
 /area/space)
 "beN" = (
 /obj/structure/prop/body_bag_pile,
-/turf/open/hybrisa/street/sidewalkfull,
+/turf/open/hybrisa/street/sidewalk/north,
 /area/space)
 "beO" = (
 /obj/structure/surface/table/reinforced,
@@ -22007,6 +22227,9 @@
 /area/space)
 "bgo" = (
 /obj/effect/decal/cleanable/dirt,
+/obj/item/prop/colony/game{
+	pixel_y = 4
+	},
 /turf/open/floor/interior/wood/damage_4,
 /area/space)
 "bgp" = (
@@ -26445,16 +26668,22 @@
 /turf/open/floor/hybrisa/tile/darkgrey_bigtile,
 /area/space)
 "brJ" = (
-/obj/structure/surface/table/reinforced/prison,
-/turf/open/floor/hybrisa/tile/darkgrey_bigtile,
+/obj/effect/decal/hybrisa/TWE_logo_large/directional_1{
+	dir = 9
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
 /area/space)
 "brL" = (
 /obj/effect/decal/hybrisa/trash,
 /turf/open/floor/hybrisa/tile/darkgrey_bigtile,
 /area/space)
 "brN" = (
-/obj/effect/decal/hybrisa/tarp/blue/scrap,
-/turf/open/floor/hybrisa/tile/cementflat,
+/obj/structure/roof/hybrisa/lattice_prop/lattice_6,
+/obj/structure/roof/hybrisa/billboardsandsigns/billboardsmedium/billboard5{
+	pixel_y = 5;
+	layer = 4.13
+	},
+/turf/open/hybrisa/street/sidewalk/west,
 /area/space)
 "brO" = (
 /obj/effect/decal/hybrisa/trash,
@@ -26484,9 +26713,14 @@
 /turf/open/floor/hybrisa/carpet/carpet_colorable/blue_grey,
 /area/space)
 "brT" = (
-/obj/structure/bed/stool,
-/obj/item/trash/cigbutt,
-/turf/open/hybrisa/street/sidewalkfull,
+/obj/structure/machinery/washing_machine{
+	pixel_y = -2
+	},
+/obj/structure/machinery/washing_machine{
+	pixel_y = 14;
+	layer = 3.1
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
 /area/space)
 "brU" = (
 /obj/structure/flora/tree/tyrargo,
@@ -26498,7 +26732,7 @@
 /area/space)
 "brW" = (
 /obj/structure/stairs/multiz/up,
-/turf/open/hybrisa/street/asphalt,
+/turf/open/hybrisa/street/cement1,
 /area/space)
 "brX" = (
 /obj/structure/barricade/handrail{
@@ -26535,8 +26769,10 @@
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/space)
 "bsd" = (
-/obj/structure/flora/tree/dead/tree_4,
-/turf/open/hybrisa/street/sidewalkfull,
+/obj/structure/prop/hybrisa/misc/machinery/screens/telescreen{
+	pixel_y = -30
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
 "bsg" = (
 /obj/structure/barricade/handrail{
@@ -28643,6 +28879,17 @@
 "bxV" = (
 /turf/open/floor/hybrisa/carpet/carpet_colorable/dark,
 /area/space)
+"bxW" = (
+/obj/structure/prop/tyrargo/boards/boards_2{
+	pixel_y = -16
+	},
+/obj/structure/prop/tyrargo/boards/boards_2{
+	layer = 2.1;
+	pixel_x = -20;
+	pixel_y = 15
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
 "bxX" = (
 /obj/structure/platform_decoration/stone/tyrargo/north,
 /turf/open/hybrisa/street/sidewalkfull,
@@ -28900,7 +29147,7 @@
 /area/space)
 "bAo" = (
 /obj/structure/roof/hybrisa/signs/miscvert2sign,
-/turf/open/floor/hybrisa/tile/lightbeige_bigtile,
+/turf/open/hybrisa/street/sidewalk/west,
 /area/space)
 "bAt" = (
 /obj/structure/bed/stool,
@@ -28995,12 +29242,16 @@
 /turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
 "bAQ" = (
-/obj/structure/closet/crate/trashcart,
-/turf/open/hybrisa/street/asphalt,
+/obj/structure/stairs/perspective/concrete{
+	dir = 1
+	},
+/turf/open/hybrisa/street/sidewalkfull,
 /area/space)
 "bAT" = (
-/obj/structure/largecrate,
-/turf/open/hybrisa/street/asphalt,
+/obj/structure/machinery/door/airlock/multi_tile/glass/colony{
+	dir = 2
+	},
+/turf/open/floor/plating,
 /area/space)
 "bAU" = (
 /obj/structure/stairs/multiz/up{
@@ -29009,12 +29260,15 @@
 /turf/open/floor/hybrisa/tile/cementflat,
 /area/space)
 "bAV" = (
-/obj/structure/largecrate/random,
-/turf/open/hybrisa/street/asphalt,
+/obj/effect/decal/cleanable/blood/oil{
+	icon_state = "mfloor4";
+	pixel_y = 10;
+	pixel_x = -13
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
 /area/space)
 "bAX" = (
-/obj/structure/prop/gas_station/bollards,
-/turf/open/hybrisa/street/asphalt,
+/turf/closed/wall/hybrisa/colony/light,
 /area/space)
 "bAZ" = (
 /obj/structure/largecrate/random/barrel/yellow,
@@ -29573,6 +29827,4295 @@
 	pixel_y = 30
 	},
 /turf/open/shuttle/elevator/grating,
+/area/space)
+"bEM" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5/west,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"bFG" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco1/north,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"bHL" = (
+/obj/item/stool{
+	pixel_x = -10;
+	pixel_y = 22
+	},
+/obj/item/stool{
+	pixel_x = -10;
+	pixel_y = 12
+	},
+/obj/item/stool{
+	pixel_x = -10;
+	pixel_y = 2
+	},
+/obj/item/reagent_container/glass/rag{
+	desc = "A towel for drying yourself.";
+	icon = 'icons/obj/items/hunter/pred_gear.dmi';
+	icon_state = "polishing_rag";
+	name = "towel";
+	pixel_x = -10
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"bJe" = (
+/obj/structure/cargo_container/grant/left{
+	desc = "A huge industrial shipping container. Seems to have been vandalized.";
+	icon = 'icons/obj/structures/props/containers/containersextended.dmi';
+	icon_state = "grafcontain2_rm";
+	name = "Vandalized Cargo Container"
+	},
+/turf/open/floor/plating,
+/area/space)
+"bJk" = (
+/obj/structure/barricade/handrail,
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"bLo" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony/autoname,
+/turf/open/floor/plating,
+/area/space)
+"bNK" = (
+/obj/structure/flora/grass/desert/lightgrass_12{
+	pixel_x = 4;
+	pixel_y = -2
+	},
+/obj/structure/flora/wood/stick3,
+/turf/open/beach/sand/gravel,
+/area/space)
+"bSt" = (
+/obj/structure/bed/sofa/hybrisa/sofa/black{
+	icon_state = "couch_hori1_black";
+	pixel_y = 12
+	},
+/turf/open/floor/hybrisa/tile/tilegrey,
+/area/space)
+"bSN" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5,
+/turf/open/hybrisa/street/sidewalk/south,
+/area/space)
+"bUU" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/warning/redandwhite_NEcorner,
+/obj/effect/decal/hybrisa/warning/redandwhite_NWcorner,
+/obj/structure/roof/hybrisa/lattice_prop/lattice_1,
+/turf/open/floor/prison/southwest,
+/area/space)
+"bYa" = (
+/obj/structure/bed/bedroll{
+	pixel_x = 6;
+	pixel_y = 13
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/blood{
+	dir = 8;
+	icon_state = "gib6";
+	layer = 4;
+	pixel_x = 12;
+	pixel_y = 12
+	},
+/turf/open/floor/plating,
+/area/space)
+"cdt" = (
+/obj/structure/prop/twe/banner/scarlet,
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"cdH" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/turf/open/hybrisa/street/cement1,
+/area/space)
+"ceO" = (
+/obj/structure/prop/hybrisa/misc/machinery/screens/telescreenbrokespark{
+	pixel_y = 32
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"ciL" = (
+/obj/structure/prop/construction_site/concrete_pipes,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilered,
+/area/space)
+"ciT" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt/alt_dirt,
+/turf/open/hybrisa/street/sidewalkcorner{
+	dir = 1
+	},
+/area/space)
+"cnD" = (
+/obj/structure/roof/hybrisa/lattice_prop/lattice_3,
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti1,
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"cvY" = (
+/obj/structure/surface/rack,
+/obj/item/toy/deck{
+	pixel_x = -2;
+	pixel_y = -2
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"cwk" = (
+/obj/structure/roof/hybrisa/signs/barsign{
+	pixel_y = 32
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"cFw" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco6/north,
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"cFJ" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/item/ashtray/bronze{
+	pixel_x = 8;
+	pixel_y = 11
+	},
+/obj/item/newspaper{
+	pixel_x = -5;
+	pixel_y = 7
+	},
+/turf/open/floor/prison/ramptop/east,
+/area/space)
+"cGi" = (
+/obj/structure/surface/table/almayer,
+/obj/item/device/flashlight{
+	pixel_y = 13
+	},
+/obj/item/device/flashlight{
+	pixel_y = 3
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"cGW" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	color = "#7e7d72"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"cHy" = (
+/obj/structure/prop/tyrargo/boards/boards_2{
+	dir = 1;
+	pixel_x = 7;
+	pixel_y = 7
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 8
+	},
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"cIv" = (
+/obj/structure/barricade/handrail{
+	layer = 4.2;
+	dir = 4
+	},
+/obj/structure/prop/hybrisa/misc/buildinggreebliessmall{
+	pixel_x = -2;
+	pixel_y = 26
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"cKe" = (
+/obj/structure/cargo_container/hybrisa/containersextended/tanwywingsright,
+/turf/open/floor/station/metal/floor/northeast,
+/area/space)
+"cUn" = (
+/obj/structure/stairs{
+	dir = 4
+	},
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	pixel_y = -3
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"cVI" = (
+/turf/open/floor/station/metal/alt_floor,
+/area/space)
+"cZK" = (
+/obj/structure/sink{
+	pixel_y = 18;
+	pixel_x = 1
+	},
+/obj/structure/sink{
+	pixel_y = 18;
+	pixel_x = 21
+	},
+/obj/structure/mirror{
+	desc = "Do you remember who you are?";
+	icon_state = "mirror_broke";
+	name = "broken mirror";
+	pixel_y = 31;
+	pixel_x = -13
+	},
+/obj/structure/mirror{
+	pixel_y = 31;
+	pixel_x = 15
+	},
+/obj/structure/mirror{
+	pixel_y = 31
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"daT" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	color = "#7e7d72"
+	},
+/turf/open/hybrisa/street/sidewalk/east,
+/area/space)
+"dcY" = (
+/obj/structure/prop/hybrisa/misc/stanchion/v/end_n{
+	pixel_y = 17;
+	pixel_x = -17
+	},
+/obj/structure/prop/hybrisa/misc/stanchion/v{
+	pixel_y = -14;
+	pixel_x = -17
+	},
+/turf/open/floor/hybrisa/tile/tilered,
+/area/space)
+"ddn" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 4;
+	layer = 5;
+	pixel_y = 10
+	},
+/turf/open/floor/plating,
+/area/space)
+"deL" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5/north,
+/turf/open/hybrisa/street/sidewalk/south,
+/area/space)
+"deP" = (
+/obj/effect/decal/cleanable/generic{
+	color = "#5d524b";
+	alpha = 155
+	},
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"dfr" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/door/airlock/almayer/generic/autoname{
+	dir = 1
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"dfU" = (
+/obj/structure/machinery/door/airlock/almayer/generic/autoname/rusted{
+	dir = 1
+	},
+/turf/open/floor/hybrisa/wood/darkerwood,
+/area/space)
+"diE" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	color = "#7e7d72"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalk/east,
+/area/space)
+"djl" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilered,
+/area/space)
+"dmd" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 1
+	},
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"dmA" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalk/northeast,
+/area/space)
+"dot" = (
+/obj/structure/prop/tyrargo/boards/boards_2{
+	pixel_y = -9;
+	pixel_x = 11
+	},
+/obj/structure/prop/tyrargo/boards/boards_2{
+	desc = "Some planks laid out to the ice.";
+	layer = 2.9;
+	name = "gangway";
+	pixel_y = -17;
+	pixel_x = -11
+	},
+/obj/structure/prop/hybrisa/signs/high_voltage{
+	pixel_y = 33
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"dtw" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#6b675e"
+	},
+/obj/item/storage/beer_pack{
+	pixel_y = 11
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"dug" = (
+/obj/structure/toilet{
+	dir = 1;
+	pixel_x = 1
+	},
+/obj/structure/sign/poster/pimp{
+	pixel_x = 30;
+	pixel_y = 4
+	},
+/obj/structure/sign/poster/pinup{
+	pixel_x = 26;
+	pixel_y = 9
+	},
+/obj/structure/sign/poster/music{
+	pixel_x = 37
+	},
+/turf/open/floor/plating/plating_catwalk/aicore/white,
+/area/space)
+"dwE" = (
+/obj/structure/cargo_container/hybrisa/containersextended/kelland_right,
+/turf/open/floor/station/metal/floor/southeast,
+/area/space)
+"dyq" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/hybrisa/colony/engineering,
+/area/space)
+"dAk" = (
+/obj/structure/barricade/handrail/hybrisa/road{
+	pixel_y = 24;
+	pixel_x = -8
+	},
+/obj/structure/barricade/handrail/hybrisa/road{
+	pixel_y = 14
+	},
+/obj/structure/barricade/handrail/hybrisa/road{
+	pixel_y = 3;
+	pixel_x = -5
+	},
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"dAA" = (
+/obj/structure/barricade/wooden,
+/obj/structure/window_frame/hybrisa/colony,
+/obj/effect/hybrisa/misc/fake/wire/blue{
+	dir = 4;
+	pixel_y = 6
+	},
+/turf/open/floor/plating,
+/area/space)
+"dDu" = (
+/obj/structure/flora/grass/desert/lightgrass_3,
+/obj/structure/flora/wood/stick1,
+/turf/open/beach/sand/gravel,
+/area/space)
+"dDW" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 4;
+	layer = 5;
+	pixel_y = 10
+	},
+/obj/structure/prop/invuln/pipe_water,
+/turf/open/floor/plating,
+/area/space)
+"dHg" = (
+/obj/structure/platform/metal/hybrisa/metalplatform1,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	pixel_y = -3
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"dPu" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 8
+	},
+/obj/structure/prop/invuln/pipe_water{
+	pixel_y = -11
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilered,
+/area/space)
+"dQr" = (
+/obj/structure/stairs/perspective/concrete{
+	dir = 1
+	},
+/obj/structure/platform/metal/hybrisa/metalplatform6/east,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"dSZ" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	dir = 8;
+	color = "#7e7d72"
+	},
+/turf/open/hybrisa/street/sidewalk/southwest,
+/area/space)
+"dTH" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/station/metal/alt_floor,
+/area/space)
+"dUl" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/obj/structure/prop/souto_land/streamer{
+	dir = 1;
+	pixel_y = 32;
+	color = "#98a3ab"
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"dUp" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_S,
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out"
+	},
+/obj/structure/prop/hybrisa/airport/deadpilot1{
+	pixel_x = -8
+	},
+/obj/item/clothing/accessory/clf_cape{
+	pixel_y = -5;
+	pixel_x = -5
+	},
+/turf/open/floor/prison/southwest,
+/area/space)
+"dVw" = (
+/obj/effect/decal/hybrisa/trash,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"dWe" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	layer = 3.3
+	},
+/obj/structure/bed/chair/office{
+	pixel_y = 12;
+	dir = 8;
+	pixel_x = 7
+	},
+/turf/open/floor/prison/red/north,
+/area/space)
+"dZq" = (
+/obj/effect/decal/hybrisa/tarp/big/blue_nw,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"ebY" = (
+/obj/structure/sign/nosmoking_1{
+	pixel_y = 28
+	},
+/turf/open/floor/hybrisa/tile/darkgrey_bigtile,
+/area/space)
+"ecU" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"eee" = (
+/obj/structure/bed/bedroll{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"efQ" = (
+/turf/open/floor/plating/platingdmg2,
+/area/space)
+"efR" = (
+/obj/structure/barricade/handrail/hybrisa/road/concrete_hazard{
+	dir = 4;
+	pixel_x = -24
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"egU" = (
+/obj/structure/bed/sofa/hybrisa/misc/bench{
+	dir = 1;
+	layer = 3.1
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"ekM" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5/east,
+/obj/structure/prop/hybrisa/misc/graffiti{
+	pixel_x = 10
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"enc" = (
+/obj/structure/prop/homeless_concrete_pipe_rubbish,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"epA" = (
+/obj/structure/prop/construction_site/scaffold_planks,
+/turf/open/floor/plating,
+/area/space)
+"erm" = (
+/obj/structure/prop/twe/plaque,
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"erD" = (
+/obj/structure/platform/metal/hybrisa/metalplatform5/north,
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"ewp" = (
+/obj/structure/largecrate{
+	pixel_y = 16;
+	layer = 3.1;
+	pixel_x = -4
+	},
+/obj/structure/largecrate{
+	pixel_y = 3;
+	layer = 3.1;
+	pixel_x = 10
+	},
+/obj/structure/largecrate/random/mini{
+	layer = 3.1;
+	pixel_y = 29
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/device/flashlight/lantern/on{
+	layer = 3.12;
+	pixel_x = 15;
+	pixel_y = 16
+	},
+/obj/effect/hybrisa/misc/fake/wire/blue{
+	pixel_x = -4
+	},
+/turf/open/floor/plating,
+/area/space)
+"exT" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco6/north,
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"eyK" = (
+/obj/structure/barricade/deployable{
+	damage_state = 2;
+	health = 140;
+	icon_state = "folding_2"
+	},
+/obj/structure/barricade/deployable{
+	damage_state = 2;
+	dir = 4;
+	health = 140;
+	icon_state = "folding_2"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/space)
+"ezw" = (
+/obj/structure/prop/hybrisa/misc/buildinggreeblies/greeble9{
+	pixel_y = 7
+	},
+/turf/open/floor/prison/ramptop/east,
+/area/space)
+"eAb" = (
+/obj/structure/prop/souto_land/streamer{
+	dir = 1;
+	pixel_y = 32;
+	color = "#98a3ab"
+	},
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"ePH" = (
+/obj/effect/hybrisa/misc/fake/wire/blue{
+	pixel_x = -4
+	},
+/turf/open/floor/plating/burnt_platingdmg3,
+/area/space)
+"eQt" = (
+/obj/structure/machinery/vending/cola,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"eVh" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_S,
+/obj/structure/prop/vehicles/tank/arc/destroyed{
+	dir = 8;
+	pixel_x = -29;
+	layer = 3.2;
+	pixel_y = -33
+	},
+/turf/open/floor/hybrisa/metal/grated/east,
+/area/space)
+"eWb" = (
+/obj/structure/stairs{
+	dir = 4
+	},
+/obj/structure/platform/metal/stair_cut/hybrisa_metal_right{
+	color = "#FFEFDD"
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"fbL" = (
+/obj/structure/bed/bedroll{
+	dir = 1;
+	layer = 6;
+	pixel_y = 7
+	},
+/obj/item/mre_food_packet/clf{
+	pixel_y = -9;
+	pixel_x = 12
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/plating_catwalk/aicore/white,
+/area/space)
+"fcj" = (
+/obj/structure/prop/tyrargo/gen,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"fdt" = (
+/obj/structure/window/framed/hybrisa/colony,
+/obj/structure/barricade/wooden,
+/turf/open/floor/plating,
+/area/space)
+"feq" = (
+/obj/structure/largecrate/random/secure{
+	pixel_y = 12;
+	layer = 4.2
+	},
+/turf/open/hybrisa/street/sidewalk/east,
+/area/space)
+"fjh" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/hybrisa/misc/floorprops/grate,
+/turf/open/floor/plating,
+/area/space)
+"fkJ" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/item/reagent_container/food/drinks/bottle/beer/craft{
+	pixel_x = -6;
+	pixel_y = 9
+	},
+/obj/structure/prop/cash_register{
+	pixel_y = 19
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"flj" = (
+/obj/structure/curtain/shower{
+	pixel_x = -1
+	},
+/turf/open/floor/plating/plating_catwalk/aicore/white,
+/area/space)
+"fln" = (
+/obj/item/storage/toolbox/mechanical/green{
+	opened = 1
+	},
+/obj/item/tool/wrench{
+	pixel_y = -13;
+	pixel_x = 10
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"flt" = (
+/obj/structure/machinery/door/airlock/multi_tile/glass/colony,
+/turf/open/floor/plating,
+/area/space)
+"fme" = (
+/obj/structure/stairs/perspective/concrete{
+	dir = 4
+	},
+/obj/structure/platform/metal/stair_cut/hybrisa_metal_left{
+	color = "#FFEFDD"
+	},
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti6,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"fpr" = (
+/obj/effect/decal/hybrisa/trash,
+/obj/structure/roof/hybrisa/lattice_prop/lattice_3,
+/turf/open/beach/sand/gravel,
+/area/space)
+"fqO" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/item/device/flashlight/lamp/on{
+	pixel_x = 5
+	},
+/obj/item/reagent_container/food/drinks/coffee{
+	pixel_x = -7;
+	pixel_y = -1
+	},
+/obj/structure/noticeboard{
+	pixel_y = -22
+	},
+/obj/structure/noticeboard{
+	pixel_y = -21;
+	icon_state = "notices_4";
+	desc = null;
+	name = "sticky notes";
+	pixel_x = -2
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"fty" = (
+/obj/item/reagent_container/glass/bucket{
+	pixel_x = 3;
+	pixel_y = 9
+	},
+/obj/effect/decal/cleanable/vomit{
+	pixel_y = 5;
+	pixel_x = -5
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"fuQ" = (
+/obj/structure/prop/hybrisa/misc/buildinggreeblies/greeble9{
+	pixel_x = -20;
+	pixel_y = 3
+	},
+/turf/open/floor/station/metal/floor,
+/area/space)
+"fwS" = (
+/obj/structure/prop/invuln/joey,
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 1
+	},
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"fxc" = (
+/obj/structure/prop/twe/banner/scarlet,
+/turf/closed/wall/hybrisa/spaceport,
+/area/space)
+"fFo" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_N,
+/turf/open/floor/hybrisa/metal/grated/east,
+/area/space)
+"fFW" = (
+/obj/structure/prop/hybrisa/misc/urinal/dark{
+	pixel_y = 28
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"fKv" = (
+/obj/effect/spawner/random/pills/lowchance,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/plating_catwalk/aicore/white,
+/area/space)
+"fKV" = (
+/obj/structure/stairs/perspective/concrete{
+	dir = 1
+	},
+/obj/structure/platform/metal/hybrisa/metalplatform6/west,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	dir = 8;
+	pixel_x = -2
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"fOp" = (
+/obj/effect/decal/hybrisa/trash,
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"fQK" = (
+/obj/structure/barricade/handrail/hybrisa/road/concrete_hazard{
+	pixel_y = -6
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"fWh" = (
+/obj/structure/flora/jungle/thickbush/large_jungle_bush{
+	pixel_x = -11;
+	pixel_y = 2;
+	color = "#854E27"
+	},
+/obj/structure/flora/wood/trunk2{
+	pixel_x = 2;
+	pixel_y = -9
+	},
+/obj/structure/flora/grass/desert/heavygrass_5{
+	pixel_y = -2
+	},
+/turf/open/beach/sand/gravel,
+/area/space)
+"fYJ" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco6,
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"gcN" = (
+/obj/structure/prop/hybrisa/misc/buildinggreeblies/greeble12{
+	pixel_y = 6
+	},
+/obj/structure/platform/metal/hybrisa/metalplatform5,
+/obj/structure/prop/hybrisa/misc/floorprops/grate,
+/turf/open/floor/plating/burnt_platingdmg3,
+/area/space)
+"giv" = (
+/obj/structure/girder/reinforced,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"gnU" = (
+/obj/item/stack/rods{
+	pixel_y = -4
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"gpn" = (
+/obj/structure/roof/hybrisa/lattice_prop/lattice_6,
+/obj/structure/roof/hybrisa/billboardsandsigns/billboardsmedium/billboard3{
+	pixel_y = 5;
+	pixel_x = -18;
+	layer = 4.13
+	},
+/turf/open/hybrisa/street/sidewalk/east,
+/area/space)
+"gqf" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/generic{
+	color = "#5d524b";
+	alpha = 155
+	},
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"gqO" = (
+/obj/structure/roof/hybrisa/lattice_prop/lattice_6,
+/turf/open/hybrisa/street/sidewalk/east,
+/area/space)
+"grh" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/structure/machinery/computer/cameras/wooden_tv{
+	desc = "An old TV hooked up to a video cassette recorder, you can even use it to time shift WOW.";
+	dir = 4;
+	layer = 3.2;
+	name = "Television set";
+	network = null;
+	pixel_y = 4
+	},
+/turf/open/floor/prison/ramptop,
+/area/space)
+"guf" = (
+/obj/structure/roof/hybrisa/lattice_prop/lattice_3,
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"gyz" = (
+/obj/effect/vehicle_spawner/box_van/taxi/fixed{
+	dir = 4
+	},
+/turf/open/hybrisa/street/asphalt,
+/area/space)
+"gzJ" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_S,
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/blood/oil{
+	icon_state = "mfloor4";
+	pixel_y = 19
+	},
+/turf/open/floor/prison/southwest,
+/area/space)
+"gAA" = (
+/obj/structure/machinery/door/airlock/almayer/generic/autoname{
+	dir = 8
+	},
+/turf/open/floor/hybrisa/wood/darkerwood,
+/area/space)
+"gCh" = (
+/obj/structure/platform/metal/hybrisa/metalplatform5,
+/turf/open_space,
+/area/space)
+"gDv" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 10
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 6;
+	layer = 5.12;
+	pixel_y = 10
+	},
+/turf/open/floor/hybrisa/tile/tilered,
+/area/space)
+"gGf" = (
+/obj/structure/closet/crate{
+	pixel_y = 20;
+	opened = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/wood/darkerwood,
+/area/space)
+"gGj" = (
+/obj/structure/cargo_container/canc/left,
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out"
+	},
+/turf/open/hybrisa/street/cement3,
+/area/space)
+"gGO" = (
+/obj/structure/roof/hybrisa/lattice_prop/lattice_3,
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"gIt" = (
+/obj/structure/reagent_dispensers/beerkeg/alt{
+	pixel_y = 15;
+	pixel_x = -6;
+	layer = 3.1
+	},
+/obj/structure/reagent_dispensers/beerkeg/alt{
+	pixel_y = 3;
+	pixel_x = -7;
+	layer = 3.1
+	},
+/obj/structure/reagent_dispensers/beerkeg/alt{
+	pixel_y = 8;
+	pixel_x = 6;
+	layer = 3.1
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"gIC" = (
+/obj/structure/prop/souto_land/streamer{
+	dir = 9;
+	pixel_y = 21
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"gKE" = (
+/obj/structure/machinery/door/airlock/hybrisa/personal_solid/autoname,
+/turf/open/floor/prison/ramptop,
+/area/space)
+"gPU" = (
+/obj/effect/hybrisa/misc/fake/pipes/pipe4,
+/turf/open/floor/plating,
+/area/space)
+"gTS" = (
+/obj/structure/pipes/vents/pump_hybrisa,
+/turf/open/floor/hybrisa/tile/tilegrey,
+/area/space)
+"gWL" = (
+/obj/structure/cargo_container/hybrisa/containersextended/kelland_left,
+/turf/open/floor/station/metal/floor/southwest,
+/area/space)
+"haw" = (
+/obj/effect/decal/hybrisa/trash,
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/structure/prop/twe/bunting{
+	pixel_y = -4;
+	pixel_x = 2
+	},
+/obj/item/reagent_container/food/drinks/coffeecup/twe{
+	pixel_x = -5
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"hdV" = (
+/obj/structure/bed/chair/comfy/beige{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/ramptop,
+/area/space)
+"heh" = (
+/obj/structure/prop/hybrisa/misc/elevator_door,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"hjt" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_17";
+	pixel_x = 8;
+	pixel_y = 20;
+	layer = 3.2
+	},
+/turf/open/floor/prison/southwest,
+/area/space)
+"hjX" = (
+/obj/structure/prop/twe/plaque/broken,
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"hkJ" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt{
+	icon_state = "thermite";
+	name = "impact"
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"hmx" = (
+/obj/structure/prop/grocery/rack_beer,
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"hnb" = (
+/obj/structure/roof/hybrisa/lattice_prop,
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"hpf" = (
+/obj/structure/stairs/perspective/concrete,
+/obj/structure/platform/metal/hybrisa/metalplatform5/west,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"hsu" = (
+/obj/structure/prop/hybrisa/misc/phonebox/broken{
+	pixel_x = 10
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"hyt" = (
+/obj/structure/surface/table/almayer,
+/obj/item/storage/toolbox/emergency{
+	pixel_x = 4;
+	pixel_y = 11
+	},
+/obj/item/storage/toolbox/emergency{
+	pixel_x = -1;
+	pixel_y = 3
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"hAj" = (
+/obj/structure/largecrate/random/secure,
+/turf/open/floor/station/metal/floor,
+/area/space)
+"hCM" = (
+/obj/structure/prop/hybrisa/misc/urinal/dark{
+	pixel_y = 28
+	},
+/obj/structure/prop/hybrisa/misc/urinal/dark{
+	pixel_y = 28;
+	pixel_x = -16
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"hDE" = (
+/obj/structure/prop/twe/plaque,
+/turf/closed/wall/hybrisa/spaceport,
+/area/space)
+"hDQ" = (
+/obj/structure/restock_cart,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"hEy" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/obj/structure/machinery/door_control/brbutton/alt{
+	id = "hybrisaLZ2_2";
+	name = "north - door-control";
+	needs_power = 0;
+	pixel_x = -5
+	},
+/obj/item/book/manual/security_space_law{
+	pixel_x = 7;
+	pixel_y = 4
+	},
+/turf/open/floor/prison/red/west,
+/area/space)
+"hEL" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	color = "#7e7d72"
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"hFx" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	color = "#7e7d72"
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"hMg" = (
+/obj/structure/largecrate/random{
+	layer = 3.1;
+	pixel_y = 8;
+	pixel_x = -20
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"hYb" = (
+/obj/structure/prop/twe/bunting{
+	pixel_y = 3
+	},
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"icq" = (
+/obj/structure/closet{
+	layer = 3.1;
+	pixel_y = 8;
+	pixel_x = -7
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"iex" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5/north,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"ieC" = (
+/obj/structure/pipes/vents/pump_hybrisa,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"ifb" = (
+/obj/structure/bed/bedroll{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt/alt_dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 4;
+	layer = 5;
+	pixel_y = 10
+	},
+/obj/effect/decal/hybrisa/tarp/blue/ripped{
+	pixel_x = -5;
+	pixel_y = -8
+	},
+/obj/effect/decal/hybrisa/tarp/blue/shreds{
+	pixel_x = 7;
+	pixel_y = 6
+	},
+/turf/open/floor/hybrisa/tile/tilered,
+/area/space)
+"ipt" = (
+/obj/structure/cargo_container/hybrisa/containersextended/medicalright,
+/turf/open/floor/station/metal/floor/northeast,
+/area/space)
+"irr" = (
+/obj/effect/decal/cleanable/dirt{
+	icon_state = "thermite";
+	name = "impact";
+	pixel_x = -20
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"irS" = (
+/obj/structure/girder,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/space)
+"itK" = (
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti6,
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"itP" = (
+/obj/structure/prop/hybrisa/misc/trash/green,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"ius" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_S,
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/structure/closet/crate/weapon{
+	pixel_y = 17
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/southwest,
+/area/space)
+"iuQ" = (
+/obj/effect/decal/hybrisa/trash,
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5/north,
+/turf/open/floor/plating,
+/area/space)
+"iuR" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_SEcorner,
+/obj/effect/decal/hybrisa/warning/redandwhite_SWcorner,
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/space)
+"iuZ" = (
+/obj/item/tool/warning_cone{
+	pixel_x = -13;
+	pixel_y = 19
+	},
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"ixz" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_E,
+/obj/effect/decal/hybrisa/warning/redandwhite_W,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/southwest,
+/area/space)
+"iCx" = (
+/obj/effect/decal/hybrisa/tarp/big/blue_sw,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"iCV" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	layer = 3.3
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/red/north,
+/area/space)
+"iDY" = (
+/obj/structure/machinery/door/airlock/almayer/generic/autoname/rusted_wite{
+	dir = 1
+	},
+/turf/open/floor/plating/plating_catwalk/aicore/white,
+/area/space)
+"iMR" = (
+/obj/structure/platform/metal/hybrisa/metalplatform1/east,
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"iMZ" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 8;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/turf/open/floor/prison/southwest,
+/area/space)
+"iOm" = (
+/obj/item/storage/fancy/cigarettes{
+	pixel_y = 12;
+	pixel_x = -8
+	},
+/obj/item/storage/fancy/cigarettes{
+	pixel_y = 4;
+	pixel_x = -8
+	},
+/obj/item/storage/fancy/cigarettes{
+	pixel_y = 18;
+	pixel_x = 7
+	},
+/obj/item/storage/fancy/cigarettes{
+	pixel_y = 11;
+	pixel_x = 7
+	},
+/obj/structure/prop/hybrisa/supermart/rack/longrackempty{
+	pixel_y = 5
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"iOr" = (
+/turf/open/beach/sand/gravel,
+/area/space)
+"iPB" = (
+/obj/structure/closet/secure_closet/security,
+/obj/item/clothing/under/marine/veteran/freelancer,
+/obj/item/clothing/under/marine/veteran/mercenary,
+/obj/item/clothing/suit/storage/hazardvest/yellow,
+/obj/item/clothing/suit/armor/vest/hybrisa/civilian_vest{
+	pixel_x = 6;
+	pixel_y = -6
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/turf/open/floor/prison/red/southwest,
+/area/space)
+"iQI" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/lattice_prop{
+	dir = 1;
+	icon_state = "lattice-simple";
+	pixel_x = 16;
+	pixel_y = -15
+	},
+/turf/open/floor/plating,
+/area/space)
+"iRL" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 1;
+	pixel_y = 7
+	},
+/obj/structure/prop/tyrargo/boards{
+	pixel_x = -4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/southwest,
+/area/space)
+"iTh" = (
+/obj/structure/prop/hybrisa/misc/graffiti{
+	pixel_x = 10
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 8;
+	pixel_y = 10
+	},
+/obj/structure/sign/catclock{
+	pixel_x = -7;
+	pixel_y = 30
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"iVd" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco6/north,
+/obj/structure/flora/bush/ausbushes/var3/fullgrass,
+/turf/open/beach/sand/gravel,
+/area/space)
+"iXI" = (
+/obj/structure/prop/twe/floor_flag/burnt{
+	pixel_y = 3
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"iXP" = (
+/obj/structure/prop/souto_land/streamer{
+	dir = 9;
+	pixel_y = 21;
+	pixel_x = -29
+	},
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/item/reagent_container/food/snacks/mre_food/uscm/entree/noodlesoup{
+	pixel_x = 7;
+	pixel_y = 12
+	},
+/obj/item/reagent_container/food/snacks/mre_food/uscm/entree/noodlesoup{
+	pixel_x = -8;
+	pixel_y = 12
+	},
+/obj/item/reagent_container/food/snacks/mre_food/uscm/entree/noodlesoup{
+	pixel_x = -8;
+	pixel_y = 4
+	},
+/obj/item/tool/kitchen/utensil/knife/plastic{
+	pixel_x = 17
+	},
+/obj/effect/decal/cleanable/cobweb,
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"iYA" = (
+/obj/structure/barricade/handrail/wire,
+/turf/open_space,
+/area/space)
+"jbG" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_8";
+	pixel_y = 12
+	},
+/turf/open/floor/plating,
+/area/space)
+"jgk" = (
+/obj/structure/prop/souto_land/streamer{
+	dir = 1;
+	pixel_y = 24
+	},
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/obj/item/stool{
+	pixel_y = 12
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"jhy" = (
+/obj/structure/prop/hybrisa/misc/buildinggreeblies/greeble7,
+/turf/open/floor/station/metal/floor/north,
+/area/space)
+"jhX" = (
+/obj/structure/prop/turbine{
+	pixel_x = -5
+	},
+/obj/structure/shuttle/engine/heater{
+	dir = 4
+	},
+/turf/open/floor/station/metal/alt_floor,
+/area/space)
+"jmu" = (
+/obj/structure/roof/hybrisa/lattice_prop/lattice_2,
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"jnK" = (
+/obj/structure/prop/hybrisa/misc/buildinggreeblies/greeble3{
+	pixel_x = -10
+	},
+/obj/effect/decal/cleanable/blood/oil{
+	icon_state = "gibdown1_flesh";
+	pixel_y = -14
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"jqz" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	dir = 8;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"jqR" = (
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti6,
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti3,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"juk" = (
+/obj/structure/prop/hybrisa/misc/floorprops/grate,
+/obj/structure/prop/hybrisa/misc/fake/heavydutywire/heavy2{
+	dir = 4
+	},
+/turf/open/floor/plating/burnt_platingdmg3,
+/area/space)
+"juD" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 8;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/southwest,
+/area/space)
+"jBN" = (
+/obj/structure/prop/hybrisa/misc/buildinggreeblies/greeble9{
+	pixel_x = -9;
+	pixel_y = 4
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"jCz" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out"
+	},
+/turf/open/hybrisa/street/cement1,
+/area/space)
+"jFn" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco6,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalkcorner{
+	dir = 4
+	},
+/area/space)
+"jLJ" = (
+/obj/structure/platform/metal/hybrisa/metalplatform5,
+/obj/structure/platform/metal/hybrisa/metalplatform5/east,
+/obj/structure/prop/hybrisa/misc/floorprops/grate,
+/obj/structure/prop/hybrisa/misc/fake/heavydutywire/heavy2,
+/turf/open/floor/plating/burnt_platingdmg3,
+/area/space)
+"jLZ" = (
+/obj/structure/cargo_container/wy/right,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"jSx" = (
+/obj/structure/prop/hybrisa/misc/stoneplanterseats{
+	dir = 4;
+	pixel_x = -25
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"jUn" = (
+/obj/structure/roof/hybrisa/lattice_prop/lattice_6,
+/obj/structure/machinery/vending/cigarette/koorlander,
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"jWK" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 4;
+	layer = 5;
+	pixel_y = 10
+	},
+/obj/effect/decal/cleanable/generic{
+	color = "#5d524b";
+	alpha = 155
+	},
+/turf/open/floor/hybrisa/tile/tilered,
+/area/space)
+"jWV" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco1/west,
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"jXu" = (
+/obj/structure/prop/twe/bunting/torn{
+	pixel_y = -25
+	},
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"jYH" = (
+/obj/structure/roof/hybrisa/lattice_prop/lattice_3,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"jYS" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/metal/grated/north,
+/area/space)
+"kbb" = (
+/obj/structure/platform/metal/hybrisa/metalplatform5,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	pixel_y = -2
+	},
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti6,
+/obj/structure/prop/hybrisa/misc/buildinggreebliessmall{
+	pixel_y = 20
+	},
+/obj/effect/decal/cleanable/cobweb,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"khN" = (
+/obj/structure/cargo_container/grant/left{
+	desc = "A huge industrial shipping container. Seems to have been vandalized.";
+	icon = 'icons/obj/structures/props/containers/containersextended.dmi';
+	icon_state = "grafcontain2_r";
+	name = "Vandalized Cargo Container"
+	},
+/turf/open/floor/plating,
+/area/space)
+"klv" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/generic{
+	color = "#5d524b";
+	alpha = 155
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"kma" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/item/reagent_container/food/snacks/meat/fish,
+/obj/structure/prop/twe/bunting{
+	pixel_y = 3;
+	pixel_x = 2
+	},
+/obj/item/reagent_container/food/drinks/coffeecup/twe/stained{
+	pixel_x = -6;
+	pixel_y = -1
+	},
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"kmM" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/turf/open/floor/prison/southwest,
+/area/space)
+"kne" = (
+/obj/structure/curtain/leather/alt_1,
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"krJ" = (
+/obj/item/stack/sheet/wood{
+	pixel_x = 7;
+	pixel_y = -8
+	},
+/obj/structure/bed/bedroll{
+	dir = 8;
+	pixel_x = -9;
+	pixel_y = 6
+	},
+/obj/structure/prop/tyrargo/boards/boards_2{
+	desc = "Some planks.";
+	layer = 2.9;
+	name = "planks";
+	pixel_x = -11;
+	pixel_y = -7
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"ksi" = (
+/obj/structure/prop/souto_land/pole{
+	dir = 4;
+	pixel_y = 32;
+	color = "#98a3ab"
+	},
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/obj/item/stool{
+	pixel_y = 12
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"ktY" = (
+/obj/structure/flora/grass/desert/lightgrass_1,
+/turf/open/beach/sand/gravel,
+/area/space)
+"kzK" = (
+/obj/structure/cargo_container/hybrisa/containersextended/redwywingsleft{
+	layer = 4.2
+	},
+/turf/open/floor/station/metal/floor/southwest,
+/area/space)
+"kBp" = (
+/obj/structure/girder,
+/turf/open/floor/prison/southwest,
+/area/space)
+"kDu" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/obj/structure/reagent_dispensers/tank/fuel,
+/turf/open/floor/prison/southwest,
+/area/space)
+"kEL" = (
+/obj/structure/bed/chair{
+	pixel_x = -10;
+	pixel_y = 16
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"kFz" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	color = "#7e7d72"
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt/alt_dirt,
+/turf/open/hybrisa/street/sidewalk/northwest,
+/area/space)
+"kJW" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/filingcabinet/chestdrawer{
+	pixel_y = 20;
+	pixel_x = -6
+	},
+/obj/structure/filingcabinet/chestdrawer{
+	pixel_y = 20;
+	pixel_x = 13
+	},
+/obj/item/device/flashlight{
+	pixel_y = -9
+	},
+/obj/item/device/flashlight,
+/obj/structure/prop/hybrisa/misc/machinery/screens/multimonitorbig_on{
+	pixel_y = 31;
+	layer = 2.3
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"kKn" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/turf/open/floor/hybrisa/tile/darkgrey_bigtile,
+/area/space)
+"kOH" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/sink/kitchen{
+	pixel_y = 14
+	},
+/obj/item/reagent_container/food/drinks/coffeecup{
+	pixel_x = -6
+	},
+/obj/structure/prop/hybrisa/misc/machinery/screens/entertainment{
+	pixel_y = 31
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"kOT" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/structure/prop/souto_land/streamer{
+	dir = 9;
+	pixel_y = 21;
+	pixel_x = -29
+	},
+/obj/item/trash/plate{
+	pixel_x = 2
+	},
+/obj/item/reagent_container/food/snacks/mre_food/twe/entree/ricenoodles{
+	pixel_x = 1;
+	pixel_y = 1
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"kRM" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out"
+	},
+/obj/structure/prop/invuln/pipe_water{
+	pixel_x = 4
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 1;
+	pixel_y = 7
+	},
+/obj/structure/prop/tyrargo/boards{
+	dir = 4;
+	pixel_x = -5;
+	pixel_y = -6
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/southwest,
+/area/space)
+"kTV" = (
+/obj/structure/prop/souto_land/pole{
+	dir = 8;
+	pixel_y = 24
+	},
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"kVd" = (
+/obj/structure/bed/sofa/hybrisa/misc/bench{
+	pixel_x = -2;
+	dir = 4
+	},
+/obj/item/newspaper{
+	pixel_x = 6;
+	pixel_y = -5
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"kYr" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco6/west,
+/obj/structure/prop/invuln/lattice_prop{
+	dir = 8;
+	icon_state = "lattice-simple";
+	pixel_x = -12
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"lcN" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	dir = 1;
+	color = "#7e7d72";
+	pixel_x = 26;
+	pixel_y = 25
+	},
+/turf/open/hybrisa/street/sidewalk/northeast,
+/area/space)
+"ldr" = (
+/obj/structure/prop/souto_land/pole{
+	dir = 8;
+	pixel_y = 32;
+	color = "#98a3ab"
+	},
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/obj/item/stool{
+	pixel_y = 12
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"ldv" = (
+/obj/structure/flora/jungle/thickbush/large_jungle_bush{
+	pixel_x = -11;
+	pixel_y = -5;
+	color = "#854E27"
+	},
+/obj/structure/flora/wood/stick4{
+	pixel_x = 3;
+	pixel_y = 4
+	},
+/obj/structure/flora/wood/stick2,
+/obj/structure/flora/grass/desert/lightgrass_1,
+/obj/structure/flora/grass/desert/lightgrass_12{
+	pixel_x = 4;
+	pixel_y = -7
+	},
+/obj/structure/window{
+	layer = 4.2;
+	pixel_y = -8
+	},
+/obj/structure/window{
+	dir = 4;
+	pixel_y = -8
+	},
+/obj/structure/window{
+	dir = 1
+	},
+/obj/structure/window{
+	dir = 8;
+	pixel_y = -7
+	},
+/turf/open/auto_turf/lv_grass_weedable/layer0_mud,
+/area/space)
+"leh" = (
+/obj/structure/largecrate/empty/case/double{
+	layer = 4.2;
+	pixel_y = 11
+	},
+/turf/open/floor/station/metal/floor/north,
+/area/space)
+"lkZ" = (
+/obj/structure/shuttle/engine/heater{
+	dir = 4
+	},
+/turf/open/floor/station/metal/alt_floor,
+/area/space)
+"loc" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/turf/open/hybrisa/street/sidewalk/east,
+/area/space)
+"loq" = (
+/obj/structure/bed/bedroll{
+	dir = 5
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"lpb" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/structure/machinery/computer/card{
+	pixel_y = 8;
+	pixel_x = -4
+	},
+/obj/structure/machinery/computer/cameras{
+	pixel_y = 8;
+	layer = 2.99;
+	pixel_x = 13
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out"
+	},
+/obj/structure/prop/twe/desk_flag{
+	pixel_x = -12;
+	layer = 3
+	},
+/turf/open/floor/prison/red/northwest,
+/area/space)
+"lpI" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 1
+	},
+/obj/effect/hybrisa/misc/fake/pipes,
+/turf/open/floor/plating,
+/area/space)
+"ltN" = (
+/obj/structure/machinery/vending/walkman,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"luu" = (
+/obj/effect/decal/cleanable/dirt/greenglow{
+	pixel_y = -20;
+	pixel_x = 10
+	},
+/turf/open/floor/hybrisa/tile/tilered,
+/area/space)
+"luX" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 8;
+	color = "#7e7d72"
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"lwA" = (
+/obj/item/stool{
+	pixel_y = 6;
+	pixel_x = 7
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"lyM" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 1;
+	pixel_y = 7
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/landmark/survivor_spawner/clf,
+/turf/open/floor/prison/southwest,
+/area/space)
+"lzT" = (
+/obj/structure/barricade/wooden{
+	dir = 4;
+	layer = 3.7
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/hybrisa/misc/fake/wire/blue{
+	dir = 4;
+	pixel_y = 6
+	},
+/turf/open/floor/plating,
+/area/space)
+"lBx" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"lEg" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_E,
+/turf/open/floor/prison/southwest,
+/area/space)
+"lMZ" = (
+/obj/structure/roof/hybrisa/lattice_prop/lattice_6,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"lND" = (
+/obj/structure/flora/grass/desert/heavygrass_3,
+/obj/structure/flora/wood/stick2,
+/turf/open/beach/sand/gravel,
+/area/space)
+"lOp" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/hybrisa/misc/fake/wire/blue{
+	dir = 4;
+	pixel_y = 6
+	},
+/turf/open/floor/plating/platingdmg3/west,
+/area/space)
+"lOM" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/platingdmg1,
+/area/space)
+"lWQ" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony/autoname{
+	welded = 1
+	},
+/turf/open/floor/plating,
+/area/space)
+"lXD" = (
+/obj/structure/surface/rack,
+/obj/item/storage/toolbox/mechanical{
+	pixel_y = 12
+	},
+/obj/structure/prop/hybrisa/signs/high_voltage{
+	pixel_y = 33
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"lXE" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/structure/prop/twe/desk_flag{
+	pixel_x = -10;
+	pixel_y = 14
+	},
+/obj/item/fishing_pole{
+	pixel_x = -2;
+	pixel_y = 6
+	},
+/obj/item/fish_bait{
+	pixel_x = 7
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"maM" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco6/north,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"mcj" = (
+/obj/structure/prop/gas_station/cigarettes,
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"meR" = (
+/obj/structure/stairs/perspective/concrete{
+	dir = 4
+	},
+/obj/structure/platform/metal/hybrisa/metalplatform6,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	pixel_y = -2
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"mia" = (
+/obj/structure/surface/table/almayer,
+/obj/item/mre_food_packet/clf,
+/obj/structure/prop/hybrisa/misc/machinery/screens/multimonitorbig_on{
+	pixel_y = 31
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"mpX" = (
+/obj/structure/surface/table/reinforced/toc/west,
+/obj/structure/machinery/computer/cameras{
+	pixel_y = 7;
+	pixel_x = 7
+	},
+/turf/open/floor/plating/plating_catwalk/aicore/white,
+/area/space)
+"mqS" = (
+/obj/structure/platform/metal/hybrisa/metalplatform1/east,
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"muh" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	color = "#7e7d72"
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"mvB" = (
+/obj/structure/window/framed/hybrisa/colony,
+/obj/structure/barricade/wooden{
+	pixel_y = 11
+	},
+/turf/open/floor/plating,
+/area/space)
+"mwY" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	layer = 3.3
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/computer/emails{
+	pixel_x = 1;
+	pixel_y = 12
+	},
+/obj/effect/decal/hybrisa/trash,
+/obj/item/paper/crumpled{
+	pixel_x = 10
+	},
+/turf/open/floor/prison/red/north,
+/area/space)
+"mxu" = (
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti2,
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti1{
+	pixel_x = 11;
+	pixel_y = -16
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"myc" = (
+/obj/structure/surface/table/reinforced/toc/east,
+/obj/structure/machinery/prop/almayer/computer/PC{
+	pixel_y = 11;
+	pixel_x = -2
+	},
+/turf/open/floor/plating/plating_catwalk/aicore/white,
+/area/space)
+"myi" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/structure/machinery/microwave{
+	pixel_y = 16;
+	pixel_x = 1
+	},
+/obj/structure/machinery/hybrisa/coffee_machine{
+	pixel_x = -20;
+	pixel_y = 12
+	},
+/turf/open/floor/prison/southwest,
+/area/space)
+"myK" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalk/southeast,
+/area/space)
+"mCE" = (
+/obj/effect/decal/cleanable/dirt/alt_dirt,
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/structure/prop/hybrisa/misc/machinery/screens/telescreenbrokespark{
+	pixel_y = 32
+	},
+/turf/open/floor/hybrisa/tile/tilegrey,
+/area/space)
+"mFY" = (
+/obj/structure/barricade/handrail{
+	dir = 1;
+	pixel_y = 15
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"mIN" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5/east,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"mLx" = (
+/obj/effect/spawner/random/pills/lowchance,
+/obj/structure/prop/invuln/pipe_water{
+	pixel_x = -7;
+	pixel_y = -4
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 8;
+	pixel_y = 7
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"mMf" = (
+/obj/structure/surface/table{
+	color = "#8B7B5B"
+	},
+/turf/open/floor/hybrisa/wood/darkerwood,
+/area/space)
+"mPJ" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco6,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"mQC" = (
+/obj/structure/closet{
+	layer = 3.1;
+	pixel_y = 2;
+	pixel_x = -3
+	},
+/turf/open/floor/plating,
+/area/space)
+"mSz" = (
+/obj/effect/decal/hybrisa/TWE_logo_large/directional_1{
+	dir = 8
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"mUv" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_30";
+	pixel_x = 9;
+	layer = 2.9
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"mVZ" = (
+/obj/structure/prop/souto_land/streamer{
+	dir = 9;
+	pixel_y = 21
+	},
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/item/reagent_container/food/snacks/milosoup{
+	pixel_y = 15
+	},
+/obj/item/reagent_container/food/snacks/milosoup{
+	pixel_y = 5
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"mYQ" = (
+/obj/structure/barricade/handrail/hybrisa/road/concrete_hazard{
+	pixel_y = -5
+	},
+/turf/open/floor/plating,
+/area/space)
+"mZL" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5,
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5/north,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilegrey,
+/area/space)
+"nbs" = (
+/obj/structure/prop/grocery/tall_wine,
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"nbz" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_S,
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/structure/bed/bedroll{
+	dir = 1;
+	pixel_y = -8;
+	pixel_x = -6
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/southwest,
+/area/space)
+"nbJ" = (
+/obj/structure/prop/hybrisa/misc/buildinggreeblies/greeble12{
+	layer = 3.0
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"nee" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 5;
+	pixel_y = 10
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"nfM" = (
+/obj/structure/closet/bodybag{
+	pixel_y = 7
+	},
+/turf/open/floor/station/metal/floor/southwest,
+/area/space)
+"ngB" = (
+/obj/structure/machinery/door/airlock/almayer/generic/autoname/rusted,
+/turf/open/floor/station/metal/alt_floor,
+/area/space)
+"niz" = (
+/obj/structure/cargo_container/grant/left{
+	desc = "A huge industrial shipping container. Seems to have been vandalized.";
+	icon = 'icons/obj/structures/props/containers/containersextended.dmi';
+	icon_state = "grafcontain2_l";
+	layer = 3.;
+	name = "Vandalized Cargo Container"
+	},
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"niC" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5/north,
+/obj/structure/bed/sofa/hybrisa/misc/bench{
+	pixel_x = 13;
+	pixel_y = 18
+	},
+/obj/item/reagent_container/food/drinks/coffee{
+	pixel_x = 27;
+	pixel_y = 15;
+	layer = 3.9
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"njC" = (
+/obj/structure/barricade/wooden{
+	dir = 4;
+	layer = 3.7
+	},
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"nlI" = (
+/obj/structure/barricade/handrail/hybrisa/road/concrete_hazard/cracked{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"nml" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/static_tank{
+	pixel_x = 5;
+	pixel_y = 8
+	},
+/turf/open/floor/hybrisa/metal/grated/north,
+/area/space)
+"nns" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#6b675e"
+	},
+/obj/item/storage/beer_pack{
+	pixel_y = 6
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"noJ" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco6,
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/cleanable/generic{
+	color = "#5d524b";
+	alpha = 155
+	},
+/turf/open/hybrisa/street/sidewalk/east,
+/area/space)
+"nsc" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/hybrisa/misc/trash{
+	pixel_y = 4
+	},
+/obj/structure/prop/hybrisa/misc/machinery/screens/telescreenbroke{
+	pixel_x = -31
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"nse" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt/alt_dirt,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"ntc" = (
+/obj/structure/closet/bodybag{
+	pixel_x = 3;
+	pixel_y = 9
+	},
+/turf/open/floor/station/metal/floor/southeast,
+/area/space)
+"nvI" = (
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti7,
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti6,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"nzY" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5/north,
+/turf/open_space,
+/area/space)
+"nBW" = (
+/obj/structure/bed/hybrisa/bunkbed3{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/wood/darkerwood,
+/area/space)
+"nCi" = (
+/obj/structure/prop/hybrisa/misc/floorprops/grate,
+/turf/open/floor/plating,
+/area/space)
+"nDj" = (
+/obj/structure/platform/metal/hybrisa/metalplatform6/east,
+/obj/structure/prop/hybrisa/misc/trash{
+	pixel_x = -2
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"nDy" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 8;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/obj/effect/landmark/survivor_spawner/clf,
+/turf/open/floor/prison/southwest,
+/area/space)
+"nEK" = (
+/obj/structure/curtain/open/shower{
+	icon_state = "green-o"
+	},
+/obj/structure/machinery/shower{
+	dir = 1
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"nGM" = (
+/obj/structure/prop/hybrisa/misc/trash,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"nHc" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/warning/redandwhite_NEcorner,
+/obj/effect/decal/hybrisa/warning/redandwhite_NWcorner,
+/obj/item/stack/rods{
+	amount = 25
+	},
+/turf/open/floor/prison/southwest,
+/area/space)
+"nKT" = (
+/obj/structure/machinery/door/airlock/almayer/generic/autoname/rusted,
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"nMf" = (
+/obj/structure/prop/hybrisa/misc/firebarreloff{
+	pixel_x = -3;
+	pixel_y = 8
+	},
+/obj/structure/prop/tyrargo/boards/boards_2{
+	dir = 1;
+	pixel_x = 7
+	},
+/obj/structure/prop/tyrargo/boards/boards_2{
+	pixel_y = -9;
+	dir = 4;
+	pixel_x = -2
+	},
+/obj/structure/prop/tyrargo/boards/boards_2{
+	dir = 8;
+	pixel_x = -15;
+	pixel_y = 8
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"nSk" = (
+/obj/structure/cargo_container/hybrisa/containersextended/greenwywingsleft,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"nTP" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"nWu" = (
+/obj/structure/closet/bodybag{
+	pixel_x = 3;
+	pixel_y = 9
+	},
+/obj/structure/closet/bodybag{
+	icon_state = "bodybag_open"
+	},
+/turf/open/floor/station/metal/floor/northwest,
+/area/space)
+"nXi" = (
+/obj/structure/prop/invuln/lattice_prop{
+	dir = 1;
+	icon_state = "lattice-simple";
+	pixel_x = 16;
+	pixel_y = -15
+	},
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"oau" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/hybrisa/trash,
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_13";
+	pixel_x = -14;
+	pixel_y = -13
+	},
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_4";
+	pixel_x = -8;
+	pixel_y = 12
+	},
+/turf/open/floor/prison/ramptop,
+/area/space)
+"oib" = (
+/obj/structure/largecrate/random/mini/small_case{
+	pixel_x = 7;
+	pixel_y = 10
+	},
+/obj/structure/largecrate/random/mini/small_case{
+	pixel_x = -1
+	},
+/obj/item/reagent_container/food/drinks/coffee{
+	pixel_x = -2;
+	pixel_y = 3
+	},
+/turf/open/floor/station/metal/floor/southeast,
+/area/space)
+"ojO" = (
+/obj/structure/prop/hybrisa/misc/fire/firebarrel,
+/turf/open/floor/plating,
+/area/space)
+"onr" = (
+/obj/structure/closet/crate/trashcart,
+/turf/open/floor/station/metal/floor/southeast,
+/area/space)
+"osP" = (
+/obj/structure/stairs/perspective/concrete{
+	dir = 4
+	},
+/obj/structure/platform/metal/stair_cut/hybrisa_metal_left,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"owe" = (
+/obj/structure/prop/souto_land/pole{
+	dir = 4;
+	pixel_y = 24
+	},
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"oAV" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/lattice_prop{
+	dir = 1;
+	icon_state = "lattice-simple";
+	pixel_x = 16;
+	pixel_y = -15
+	},
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"oCM" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"oCY" = (
+/obj/effect/decal/cleanable/cobweb,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"oFO" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/space)
+"oLj" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"oPu" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/microwave{
+	pixel_y = 15
+	},
+/obj/item/storage/box/cups{
+	pixel_x = 13
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"oUu" = (
+/obj/structure/platform/metal/hybrisa/metalplatform6/west,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	dir = 8;
+	pixel_x = -2
+	},
+/obj/structure/flora/grass/desert/heavygrass_4{
+	pixel_x = 4
+	},
+/turf/open/beach/sand/gravel,
+/area/space)
+"oWb" = (
+/obj/structure/cargo_container/wy/left,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"oWJ" = (
+/obj/item/stack/rods,
+/obj/structure/prop/hybrisa/misc/floorprops/grate,
+/turf/open/floor/plating,
+/area/space)
+"oYs" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/roof/hybrisa/lattice_prop/lattice_6,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"pbb" = (
+/obj/effect/landmark/survivor_spawner/clf,
+/turf/open/floor/plating/plating_catwalk/aicore/white,
+/area/space)
+"pfE" = (
+/obj/structure/sign/poster/corporate{
+	pixel_y = -25;
+	pixel_x = 7
+	},
+/obj/structure/sign/poster/blacklight{
+	pixel_y = -28
+	},
+/obj/structure/machinery/vending/coffee,
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"pgR" = (
+/obj/item/stack/sheet/wood{
+	pixel_x = 7;
+	pixel_y = -2
+	},
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"piS" = (
+/obj/structure/stairs,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	dir = 8;
+	pixel_x = -3
+	},
+/turf/open/hybrisa/street/cement1,
+/area/space)
+"pln" = (
+/obj/structure/restock_cart,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/metal/grated/north,
+/area/space)
+"plD" = (
+/obj/effect/decal/strata_decals/grasses,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/plating_catwalk/aicore/white,
+/area/space)
+"plO" = (
+/obj/effect/decal/hybrisa/trash,
+/obj/structure/platform/metal/hybrisa/metalplatform6,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"pnk" = (
+/obj/structure/barricade/handrail{
+	layer = 3.1
+	},
+/obj/structure/largecrate/random/barrel/brown{
+	pixel_x = -4;
+	pixel_y = 2
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"poA" = (
+/obj/item/stool{
+	pixel_y = 8;
+	pixel_x = 5
+	},
+/obj/structure/prop/hybrisa/misc/machinery/screens/entertainment{
+	pixel_y = 31
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 4;
+	layer = 5;
+	pixel_y = 11
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"ppa" = (
+/obj/structure/stairs/perspective/concrete{
+	dir = 4
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"pvM" = (
+/obj/structure/ladder/multiz{
+	icon_state = "ladder10"
+	},
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"pyO" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	color = "#7e7d72"
+	},
+/obj/effect/decal/cleanable/blood/oil{
+	icon_state = "gib2_flesh";
+	pixel_x = -16;
+	pixel_y = 6
+	},
+/obj/structure/roof/hybrisa/lattice_prop/lattice_6{
+	pixel_x = 6
+	},
+/obj/structure/roof/hybrisa/lattice_prop/lattice_5{
+	pixel_x = 32
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"pCX" = (
+/obj/structure/prop/hybrisa/vehicles/Meridian/Taxi/damage_3{
+	dir = 1;
+	pixel_x = -3;
+	pixel_y = 3;
+	layer = 5.1;
+	icon_state = "meridian_taxi_damage_3"
+	},
+/turf/open/hybrisa/street/asphalt,
+/area/space)
+"pDM" = (
+/obj/structure/barricade/handrail/hybrisa/road/wood{
+	layer = 3.1;
+	pixel_y = 20
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"pEC" = (
+/obj/structure/roof/hybrisa/lattice_prop/lattice_1,
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"pJV" = (
+/obj/structure/largecrate{
+	pixel_y = 6;
+	layer = 3.1;
+	pixel_x = -6
+	},
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"pOB" = (
+/obj/structure/cargo_container/hybrisa/containersextended/redwywingsright{
+	layer = 4.2
+	},
+/turf/open/floor/station/metal/floor/southeast,
+/area/space)
+"pPq" = (
+/obj/structure/stairs/perspective/concrete{
+	dir = 8
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"pRC" = (
+/obj/structure/cargo_container/hybrisa/containersextended/greenwywingsright,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"pTS" = (
+/obj/structure/largecrate/random/barrel/yellow{
+	pixel_y = 15
+	},
+/obj/structure/largecrate/random/barrel/yellow{
+	pixel_y = 5;
+	pixel_x = 11
+	},
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti3,
+/obj/effect/decal/cleanable/dirt/greenglow{
+	pixel_y = -20;
+	pixel_x = 10
+	},
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"qfc" = (
+/obj/effect/decal/hybrisa/trash,
+/obj/structure/prop/construction_site/scaffold_planks,
+/turf/open/floor/plating,
+/area/space)
+"qfs" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/sign/poster/nspa{
+	pixel_y = -26
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"qkf" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_SEcorner,
+/obj/effect/decal/hybrisa/warning/redandwhite_SWcorner,
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/turf/open/floor/prison/southwest,
+/area/space)
+"qkx" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	layer = 3.3
+	},
+/obj/structure/closet/cabinet,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/red/north,
+/area/space)
+"qoS" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco6/east,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"qrq" = (
+/obj/structure/pipes/vents/pump_hybrisa,
+/turf/open/floor/hybrisa/tile/darkgrey_bigtile,
+/area/space)
+"qvh" = (
+/obj/structure/platform/metal/hybrisa/metalplatform5/north,
+/obj/structure/platform/metal/hybrisa/metalplatform5/east,
+/obj/structure/prop/hybrisa/misc/floorprops/grate,
+/obj/structure/prop/hybrisa/misc/fake/heavydutywire/heavy2,
+/turf/open/floor/plating/burnt_platingdmg3,
+/area/space)
+"qvm" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/platingdmg3/west,
+/area/space)
+"qvq" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 1
+	},
+/obj/effect/hybrisa/misc/fake/pipes,
+/obj/effect/decal/hybrisa/tarp/big/blue_se,
+/turf/open/floor/plating,
+/area/space)
+"qxx" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 1;
+	pixel_y = 31
+	},
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"qxZ" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/item/pizzabox/pizza_galaxy/meat{
+	pixel_y = 7
+	},
+/obj/item/pizzabox/pizza_galaxy/meat{
+	pixel_y = 13
+	},
+/obj/item/pizzabox/pizza_galaxy/meat{
+	pixel_y = 18
+	},
+/turf/open/floor/prison/southwest,
+/area/space)
+"qzs" = (
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_12";
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/landmark/survivor_spawner/clf,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"qBM" = (
+/obj/structure/largecrate/random/barrel/purewhite{
+	pixel_x = -3
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"qFI" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_S,
+/turf/open/floor/hybrisa/metal/grated/east,
+/area/space)
+"qHb" = (
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti5{
+	pixel_x = -11;
+	pixel_y = -11
+	},
+/obj/structure/prop/hybrisa/misc/graffiti{
+	pixel_y = -25
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/space)
+"qHr" = (
+/obj/structure/prop/hybrisa/boulders/wide_boulderdark/wide_boulder2,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"qHY" = (
+/obj/structure/sign/banners/clf_flag{
+	layer = 2.1
+	},
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"qNt" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5/west,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"qQh" = (
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti1{
+	pixel_x = 10
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"qQS" = (
+/obj/structure/bed/chair{
+	dir = 8;
+	pixel_x = 7
+	},
+/obj/structure/bed/chair{
+	dir = 4;
+	pixel_x = -7
+	},
+/turf/open/floor/hybrisa/wood/darkerwood,
+/area/space)
+"qRw" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	color = "#7e7d72"
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"qWu" = (
+/obj/structure/machinery/door/airlock/almayer/generic/autoname/rusted{
+	dir = 1
+	},
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"qYy" = (
+/obj/structure/stairs/multiz/up,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	dir = 8;
+	pixel_x = -3
+	},
+/turf/open/hybrisa/street/cement1,
+/area/space)
+"rcK" = (
+/obj/structure/bed/hybrisa/bunkbed3{
+	dir = 4
+	},
+/turf/open/floor/hybrisa/wood/darkerwood,
+/area/space)
+"riv" = (
+/obj/structure/flora/bush/ausbushes/var3/sparsegrass{
+	pixel_x = 11
+	},
+/turf/open/beach/sand/gravel,
+/area/space)
+"rjV" = (
+/obj/structure/prop/hybrisa/misc/machinery/screens/telescreenbrokespark{
+	pixel_y = 32
+	},
+/obj/effect/decal/cleanable/cobweb,
+/obj/structure/prop/hybrisa/misc/machinery/screens/wood_clock{
+	pixel_y = -6;
+	pixel_x = -25
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"rnr" = (
+/obj/structure/prop/grocery/rack_paper,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"rnx" = (
+/obj/structure/cargo_container/hybrisa/containersextended/medicalleft,
+/turf/open/floor/station/metal/floor/northwest,
+/area/space)
+"rnO" = (
+/obj/effect/decal/hybrisa/trash,
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"rnZ" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_S,
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/southwest,
+/area/space)
+"rtA" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 1
+	},
+/obj/effect/decal/hybrisa/tarp/big/blue_ne,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"rys" = (
+/obj/structure/stairs/perspective/concrete,
+/obj/structure/platform/metal/hybrisa/metalplatform5/east,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"rzE" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"rAA" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/structure/sink{
+	pixel_y = 11
+	},
+/turf/open/floor/prison/southwest,
+/area/space)
+"rAH" = (
+/obj/structure/cargo_container/wy/mid,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"rDy" = (
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti3,
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"rEO" = (
+/obj/structure/stairs/perspective/concrete{
+	dir = 1
+	},
+/obj/structure/platform/metal/hybrisa/metalplatform6/west,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"rFf" = (
+/obj/effect/decal/hybrisa/TWE_logo_large{
+	dir = 1
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"rHT" = (
+/obj/structure/prop/grocery/rack_looted_1,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"rIu" = (
+/obj/structure/machinery/vending/cigarette/koorlander,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"rNu" = (
+/obj/structure/prop/grocery/rack_pharmacy,
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"rUn" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_E,
+/obj/effect/decal/hybrisa/warning/redandwhite_W,
+/obj/structure/roof/hybrisa/lattice_prop/lattice_3{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/southwest,
+/area/space)
+"rWk" = (
+/obj/structure/machinery/door/airlock/multi_tile/hybrisa/generic_solid/autoname{
+	dir = 1;
+	locked = 1
+	},
+/turf/open/floor/hybrisa/tile/darkgrey_bigtile,
+/area/space)
+"rWB" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/obj/structure/prop/twe/banner/scarlet/torn,
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"sbX" = (
+/obj/structure/machinery/door/airlock/hybrisa/generic,
+/turf/open/floor/hybrisa/tile/darkgrey_bigtile,
+/area/space)
+"scV" = (
+/obj/structure/ladder/multiz{
+	pixel_y = 18
+	},
+/turf/open/floor/plating,
+/area/space)
+"siD" = (
+/obj/structure/machinery/shower{
+	dir = 8
+	},
+/obj/structure/prop/gas_station/drain{
+	pixel_y = 2
+	},
+/obj/structure/window/reinforced,
+/turf/open/floor/plating/plating_catwalk/aicore/white,
+/area/space)
+"skz" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco6/north,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalkcorner{
+	dir = 8
+	},
+/area/space)
+"skK" = (
+/obj/structure/girder/reinforced,
+/obj/structure/barricade/sheet_metal,
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/space)
+"skM" = (
+/obj/structure/flora/tree/dead/tree_5,
+/obj/structure/flora/bush/ausbushes/lavendergrass,
+/turf/open/gm/grass/grass1,
+/area/space)
+"slC" = (
+/obj/item/tool/mop{
+	pixel_y = 3;
+	pixel_x = 10
+	},
+/obj/item/reagent_container/glass/bucket/mopbucket{
+	pixel_x = 3;
+	pixel_y = -6
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"sqW" = (
+/obj/structure/barricade/handrail/hybrisa/road/concrete_hazard/cracked{
+	dir = 4
+	},
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti6,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"srG" = (
+/obj/effect/decal/cleanable/blood/oil,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/landmark/survivor_spawner/clf,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"ssB" = (
+/obj/structure/roof/hybrisa/signs/miscsign{
+	pixel_x = -10;
+	pixel_y = 6
+	},
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"ssF" = (
+/obj/structure/prop/grocery/deli_fish,
+/obj/structure/prop/twe/bunting{
+	pixel_y = 3;
+	pixel_x = 2
+	},
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"syK" = (
+/obj/structure/girder/reinforced,
+/turf/open/floor/plating,
+/area/space)
+"szn" = (
+/obj/item/tool/warning_cone{
+	pixel_x = -13;
+	pixel_y = -2
+	},
+/obj/structure/prop/hybrisa/misc/trash{
+	pixel_x = 1
+	},
+/turf/open/hybrisa/street/sidewalk/northwest,
+/area/space)
+"sAd" = (
+/obj/structure/machinery/door/airlock/hybrisa/personal_solid/autoname{
+	dir = 1
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"sAX" = (
+/obj/structure/pipes/vents/pump_hybrisa,
+/obj/item/device/flashlight/lamp/tripod{
+	pixel_x = 12;
+	pixel_y = -11
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"sCA" = (
+/obj/structure/closet/secure_closet/freezer/fridge/full,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/ramptop,
+/area/space)
+"sDu" = (
+/obj/structure/prop/invuln/lattice_prop,
+/turf/open/gm/river/ocean/deep_ocean,
+/area/space)
+"sGl" = (
+/obj/structure/stairs/perspective/concrete,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"sLk" = (
+/obj/structure/flora/bush/ausbushes/grassybush,
+/turf/open/beach/sand/gravel,
+/area/space)
+"sLF" = (
+/obj/structure/prop/hybrisa/misc/stanchion/v/end_s{
+	pixel_y = -7;
+	pixel_x = -17
+	},
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"sNL" = (
+/obj/structure/prop/hybrisa/misc/urinal{
+	pixel_y = 32;
+	pixel_x = -6
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"sQj" = (
+/obj/structure/roof/hybrisa/lattice_prop/lattice_3,
+/obj/structure/prop/tyrargo/boards/boards_2{
+	pixel_y = -16
+	},
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"sRA" = (
+/obj/effect/hybrisa/misc/fake/wire/blue{
+	pixel_x = -4
+	},
+/turf/open/floor/plating,
+/area/space)
+"sWL" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/structure/prop/twe/bunting/torn{
+	pixel_y = -5
+	},
+/obj/item/trash/plate,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"sXc" = (
+/obj/structure/platform/metal/hybrisa/metalplatform5/west,
+/obj/structure/stairs/perspective/concrete,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"sXQ" = (
+/obj/structure/prop/power_transformer{
+	pixel_x = -15
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"tbe" = (
+/obj/structure/platform/metal/hybrisa/metalplatform6,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"tea" = (
+/obj/structure/stairs/perspective/concrete{
+	dir = 4
+	},
+/obj/structure/platform/metal/hybrisa/metalplatform5,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	pixel_y = -3
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"thQ" = (
+/obj/structure/girder/displaced,
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"tkQ" = (
+/obj/structure/barricade/handrail/hybrisa/road/wood{
+	pixel_x = -12;
+	pixel_y = 11;
+	dir = 8
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"trB" = (
+/obj/structure/prop/invuln/lattice_prop{
+	dir = 8;
+	icon_state = "lattice-simple";
+	pixel_x = -12
+	},
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"tte" = (
+/obj/structure/bed/chair{
+	pixel_x = 1;
+	pixel_y = 19
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/wood/darkerwood,
+/area/space)
+"tvR" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 9;
+	layer = 5.12
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 1
+	},
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"tvX" = (
+/obj/structure/prop/twe/flagpole{
+	pixel_x = -8;
+	pixel_y = 22
+	},
+/obj/structure/prop/hybrisa/misc/commandosuitemptyprop{
+	pixel_y = 20;
+	pixel_x = -8
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"twJ" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_E,
+/obj/effect/decal/hybrisa/warning/redandwhite_W,
+/obj/structure/bed/bedroll{
+	dir = 8;
+	pixel_x = 14;
+	pixel_y = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/southwest,
+/area/space)
+"txM" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco1/east,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"tyE" = (
+/obj/structure/prop/hybrisa/misc/trash,
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 8;
+	pixel_y = 10
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 6;
+	layer = 5.12;
+	pixel_y = 10
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 5;
+	pixel_y = -21
+	},
+/obj/effect/decal/cleanable/cobweb2,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"tCp" = (
+/obj/effect/decal/hybrisa/trash,
+/obj/effect/decal/car_park{
+	dir = 2
+	},
+/turf/open/hybrisa/street/asphalt,
+/area/space)
+"tDd" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 8;
+	color = "#7e7d72"
+	},
+/turf/open/hybrisa/street/sidewalk/east,
+/area/space)
+"tRU" = (
+/obj/structure/roof/hybrisa/signs/miscvert6sign{
+	pixel_x = 8
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"tSC" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/warning/redandwhite_NWcorner,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/southwest,
+/area/space)
+"tSU" = (
+/obj/structure/platform/metal/hybrisa/metalplatform5,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	pixel_y = -2
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilegrey,
+/area/space)
+"tTh" = (
+/obj/structure/filingcabinet{
+	density = 0;
+	pixel_x = 8;
+	pixel_y = 4
+	},
+/obj/structure/prop/hybrisa/misc/cabinet{
+	dir = 8;
+	pixel_y = -11;
+	pixel_x = -5;
+	layer = 3.1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	layer = 3.3
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/red/northeast,
+/area/space)
+"tVt" = (
+/obj/structure/platform/metal/hybrisa/metalplatform5/north,
+/turf/open/floor/plating,
+/area/space)
+"tXm" = (
+/obj/effect/decal/hybrisa/TWE_logo_large/directional_1,
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"tZK" = (
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti3,
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"uaa" = (
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti4{
+	pixel_y = -14
+	},
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"uaX" = (
+/obj/effect/decal/cleanable/generic{
+	color = "#5d524b";
+	alpha = 155
+	},
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"udc" = (
+/obj/structure/curtain/open/shower{
+	icon_state = "green-o"
+	},
+/obj/structure/toilet{
+	dir = 1;
+	pixel_x = 1
+	},
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"udO" = (
+/obj/structure/roof/hybrisa/lattice_prop/lattice_2{
+	dir = 8
+	},
+/turf/closed/wall/hybrisa/colony,
+/area/space)
+"ugL" = (
+/obj/effect/decal/cleanable/ash{
+	pixel_x = -7;
+	pixel_y = 16
+	},
+/obj/effect/decal/cleanable/ash{
+	pixel_x = 1;
+	pixel_y = 10
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"uju" = (
+/obj/structure/sink{
+	pixel_y = 20
+	},
+/obj/structure/mirror{
+	pixel_y = 32
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"ukr" = (
+/obj/structure/largecrate/random/secure,
+/turf/open/floor/station/metal/floor/west,
+/area/space)
+"ulr" = (
+/obj/structure/prop/tyrargo/boards/boards_2{
+	dir = 8;
+	pixel_x = 7;
+	pixel_y = -1
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"umk" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/structure/prop/souto_land/streamer{
+	dir = 9;
+	pixel_y = 21
+	},
+/obj/structure/prop/twe/bunting{
+	pixel_y = -4;
+	pixel_x = -2
+	},
+/obj/item/trash/plate{
+	pixel_x = 2
+	},
+/obj/item/reagent_container/food/drinks/cup{
+	pixel_x = -11;
+	pixel_y = -2
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"upW" = (
+/obj/effect/decal/hybrisa/TWE_logo_large/directional_1{
+	dir = 4
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"usw" = (
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	dir = 8;
+	pixel_x = -2
+	},
+/obj/structure/bed/sofa/hybrisa/sofa/black{
+	icon_state = "couch_hori1_black";
+	pixel_y = 5
+	},
+/obj/item/reagent_container/food/drinks/coffee/cuppa_joes{
+	pixel_x = -5
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"uuw" = (
+/obj/structure/curtain/leather/alt_1,
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"uwD" = (
+/obj/effect/decal/hybrisa/workers_decal{
+	dir = 8;
+	pixel_x = -1
+	},
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"uAt" = (
+/obj/effect/decal/hybrisa/trash,
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/structure/prop/souto_land/streamer{
+	dir = 9;
+	pixel_y = 21;
+	pixel_x = -29
+	},
+/obj/structure/prop/twe/bunting{
+	pixel_y = -4;
+	pixel_x = 2
+	},
+/obj/item/reagent_container/food/drinks/cup{
+	pixel_x = -3;
+	pixel_y = 7
+	},
+/obj/item/newspaper{
+	pixel_x = 8;
+	pixel_y = 4
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"uAz" = (
+/turf/open/floor/prison/southwest,
+/area/space)
+"uBf" = (
+/obj/structure/bed,
+/obj/item/bedsheet/red,
+/obj/structure/tent_curtain,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/ramptop,
+/area/space)
+"uDd" = (
+/obj/item/reagent_container/glass/rag{
+	desc = "A towel for drying yourself.";
+	icon = 'icons/obj/items/hunter/pred_gear.dmi';
+	icon_state = "polishing_rag";
+	name = "towel";
+	pixel_x = -8;
+	pixel_y = 6
+	},
+/obj/item/reagent_container/glass/rag{
+	desc = "A towel for drying yourself.";
+	icon = 'icons/obj/items/hunter/pred_gear.dmi';
+	icon_state = "polishing_rag";
+	name = "towel";
+	pixel_x = 3;
+	pixel_y = 4
+	},
+/obj/item/reagent_container/glass/rag{
+	desc = "A towel for drying yourself.";
+	icon = 'icons/obj/items/hunter/pred_gear.dmi';
+	icon_state = "polishing_rag";
+	name = "towel";
+	pixel_x = 1
+	},
+/obj/structure/surface/table/reinforced/prison{
+	color = "#98a3ab"
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"uFs" = (
+/obj/structure/prop/hybrisa/misc/buildinggreeblies/greeble11{
+	dir = 8;
+	pixel_x = -29
+	},
+/turf/open/floor/prison/ramptop/east,
+/area/space)
+"uJt" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/platingdmg3/west,
+/area/space)
+"uMx" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 8;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/obj/structure/roof/hybrisa/lattice_prop/lattice_3,
+/turf/open/floor/prison/southwest,
+/area/space)
+"uMN" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_W,
+/obj/structure/prop/hybrisa/misc/buildinggreeblies/greeble3{
+	pixel_x = 11;
+	pixel_y = 10
+	},
+/turf/open/floor/prison/southwest,
+/area/space)
+"uNF" = (
+/obj/structure/bed/bedroll,
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_7";
+	pixel_y = 12
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"uRo" = (
+/obj/structure/machinery/vending/sovietsoda{
+	icon_state = "soda-broken";
+	stat = 1
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"uTb" = (
+/obj/structure/stairs/perspective/concrete{
+	dir = 1
+	},
+/obj/structure/platform/metal/hybrisa/metalplatform6/east,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"uTq" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	color = "#7e7d72"
+	},
+/obj/structure/roof/hybrisa/lattice_prop/lattice_6{
+	pixel_x = 6
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"uWQ" = (
+/obj/structure/toilet{
+	dir = 1;
+	pixel_x = 1
+	},
+/obj/structure/sign/poster/clf{
+	pixel_x = -25;
+	pixel_y = 7
+	},
+/obj/structure/sign/poster/corporate{
+	pixel_x = -31
+	},
+/turf/open/floor/plating/plating_catwalk/aicore/white,
+/area/space)
+"uZJ" = (
+/obj/structure/platform/metal/hybrisa/metalplatform1,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"vcl" = (
+/obj/item/weapon/twohanded/folded_metal_chair{
+	pixel_x = 3;
+	pixel_y = 12
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"vcn" = (
+/obj/structure/barricade/handrail/hybrisa/road/wood{
+	pixel_y = 15
+	},
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"veR" = (
+/obj/structure/platform/metal/hybrisa/metalplatform5/north,
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti3{
+	pixel_y = -37
+	},
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"viY" = (
+/obj/structure/largecrate/random/secure{
+	pixel_x = -5;
+	pixel_y = 12
+	},
+/obj/structure/largecrate/random/mini{
+	pixel_x = 8;
+	pixel_y = -5
+	},
+/obj/item/device/flashlight/lamp/tripod{
+	pixel_x = 12;
+	pixel_y = -11
+	},
+/obj/structure/sign/poster/io{
+	pixel_y = 38;
+	layer = 2.1;
+	pixel_x = -5
+	},
+/obj/structure/sign/poster/conam{
+	layer = 2.1;
+	pixel_y = 32;
+	pixel_x = 7
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"vlW" = (
+/obj/structure/fence/slim/door,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"vnO" = (
+/obj/structure/prop/hybrisa/misc/elevator_door/right,
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"vqH" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/southwest,
+/area/space)
+"vuB" = (
+/obj/structure/machinery/vending/cigarette,
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"vwV" = (
+/obj/structure/platform/metal/hybrisa/metalplatform6,
+/obj/structure/roof/hybrisa/lattice_prop/lattice_3,
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"vAq" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5/north,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilegrey,
+/area/space)
+"vHN" = (
+/obj/structure/surface/table{
+	color = "#8B7B5B"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/wood/darkerwood,
+/area/space)
+"vIL" = (
+/obj/effect/decal/cleanable/blood/oil,
+/obj/structure/platform/metal/hybrisa/metalplatform1/east,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"vMk" = (
+/obj/structure/barricade/wooden{
+	dir = 4;
+	layer = 3.7
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"vQV" = (
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_13";
+	pixel_y = 7
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/metal/grated/north,
+/area/space)
+"vSt" = (
+/obj/structure/surface/table,
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_25";
+	pixel_y = 15
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"vUa" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	color = "#7e7d72"
+	},
+/obj/structure/prop/hybrisa/misc/stoneplanterseats{
+	pixel_x = -25;
+	pixel_y = 6
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"vUn" = (
+/obj/effect/decal/hybrisa/TWE_logo_large/directional_1{
+	dir = 1
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"vWF" = (
+/obj/structure/closet/bodybag{
+	icon_state = "bodybag_open";
+	pixel_y = -8
+	},
+/turf/open/floor/station/metal/floor/northeast,
+/area/space)
+"vXv" = (
+/obj/structure/machinery/door/airlock/hybrisa/personal_solid/autoname,
+/turf/open/floor/hybrisa/tile/tileblack,
+/area/space)
+"vYl" = (
+/obj/structure/platform/metal/hybrisa/metalplatform5/north,
+/obj/structure/roof/hybrisa/lattice_prop/lattice_3,
+/turf/open/hybrisa/street/sidewalk/north,
+/area/space)
+"vZH" = (
+/obj/structure/roof/hybrisa/lattice_prop/lattice_5,
+/turf/closed/wall/hybrisa/colony/engineering,
+/area/space)
+"wdF" = (
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_9";
+	pixel_y = 5;
+	pixel_x = -12
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"whJ" = (
+/obj/effect/decal/hybrisa/trash,
+/obj/structure/prop/hybrisa/misc/buildinggreeblies/greeble4{
+	pixel_x = -10
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"wlZ" = (
+/obj/structure/bed/sofa/hybrisa/sofa/black{
+	icon_state = "couch_hori3_black";
+	pixel_y = 12
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/clothing/head/bowlerhat{
+	pixel_y = 7
+	},
+/obj/structure/sign/poster/corporate{
+	pixel_y = 39;
+	pixel_x = 7
+	},
+/obj/structure/sign/poster/hunk{
+	pixel_y = 36
+	},
+/obj/structure/sign/poster/marshalls{
+	pixel_y = 35;
+	pixel_x = 19
+	},
+/turf/open/floor/hybrisa/tile/tilegrey,
+/area/space)
+"wmH" = (
+/obj/structure/bed/sofa/hybrisa/sofa/black{
+	icon_state = "couch_hori3_black";
+	pixel_y = 5
+	},
+/obj/item/storage/briefcase{
+	pixel_y = 3
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"wow" = (
+/obj/effect/spawner/random/pills/highchance,
+/turf/open/floor/hybrisa/metal/grated/north,
+/area/space)
+"wox" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	dir = 1;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/warning/redandwhite_NEcorner,
+/obj/effect/decal/hybrisa/warning/redandwhite_NWcorner,
+/obj/structure/roof/hybrisa/lattice_prop/lattice_6{
+	pixel_x = 6
+	},
+/obj/structure/roof/hybrisa/lattice_prop/lattice_2,
+/turf/open/floor/prison/southwest,
+/area/space)
+"wqi" = (
+/obj/structure/girder/reinforced,
+/turf/open/floor/prison/southwest,
+/area/space)
+"wqm" = (
+/obj/structure/platform/metal/hybrisa/metalplatform5/west,
+/turf/open/floor/plating,
+/area/space)
+"wsH" = (
+/turf/open/floor/hybrisa/tile/beige_bigtile,
+/area/space)
+"wsS" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/hybrisa/street/cement1,
+/area/space)
+"wuw" = (
+/obj/structure/prop/construction_site/concrete_pipe_ring,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"wvj" = (
+/obj/structure/machinery/door/airlock/almayer/generic/autoname{
+	dir = 8
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"wwi" = (
+/obj/structure/window_frame/hybrisa/colony,
+/obj/structure/barricade/sheet_metal,
+/turf/open/floor/plating,
+/area/space)
+"wAT" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco1,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"wEl" = (
+/obj/effect/decal/hybrisa/TWE_logo_large/directional_1{
+	dir = 10
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"wGb" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 8
+	},
+/turf/open_space,
+/area/space)
+"wHe" = (
+/obj/structure/cargo_container/hybrisa/containersextended/tanwywingsleft,
+/turf/open/floor/station/metal/floor/northwest,
+/area/space)
+"wHI" = (
+/obj/structure/bed/bedroll{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/vomit,
+/obj/effect/decal/cleanable/dirt,
+/obj/item/reagent_container/food/drinks/coffee{
+	pixel_x = 8;
+	pixel_y = -9
+	},
+/turf/open/floor/hybrisa/tile/tilered,
+/area/space)
+"wIH" = (
+/obj/structure/stairs/perspective/concrete{
+	dir = 4
+	},
+/obj/structure/platform/metal/stair_cut/hybrisa_metal_left{
+	color = "#FFEFDD"
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"wIQ" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/item/reagent_container/food/snacks/fishable/fish/bass{
+	pixel_y = 1
+	},
+/obj/item/reagent_container/food/snacks/fishable/fish/bass{
+	pixel_y = 8
+	},
+/obj/structure/prop/twe/bunting{
+	pixel_y = 3;
+	pixel_x = 2
+	},
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"wML" = (
+/obj/structure/prop/hybrisa/misc/stoneplanterseats/empty,
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"wOV" = (
+/obj/item/stool{
+	pixel_y = 6;
+	pixel_x = 7
+	},
+/obj/effect/decal/cleanable/vomit{
+	pixel_x = 20
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"wPI" = (
+/obj/effect/landmark/survivor_spawner/clf,
+/turf/open/floor/prison/southwest,
+/area/space)
+"wRJ" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/platform/metal/hybrisa/metalplatform6/north,
+/obj/structure/platform/metal/hybrisa/metalplatform6/west,
+/obj/structure/barricade/handrail/wire{
+	layer = 4.1;
+	dir = 8
+	},
+/obj/structure/closet/crate{
+	pixel_y = -3;
+	pixel_x = 2
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"wXg" = (
+/obj/structure/prop/hybrisa/misc/graffiti/graffiti1,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"wXJ" = (
+/obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco5/east,
+/obj/structure/bed/sofa/hybrisa/misc/bench{
+	dir = 1;
+	layer = 3.1;
+	pixel_x = 12
+	},
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_21";
+	pixel_y = 1;
+	pixel_x = -14
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"xax" = (
+/obj/structure/machinery/vending/gum,
+/turf/open/hybrisa/street/sidewalk/west,
+/area/space)
+"xaM" = (
+/obj/structure/bed/bedroll,
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 8;
+	pixel_y = 7
+	},
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_6";
+	pixel_y = -12
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"xbz" = (
+/obj/structure/stairs/perspective/concrete{
+	dir = 4
+	},
+/obj/structure/platform/metal/hybrisa/metalplatform5,
+/turf/open/floor/hybrisa/tile/darkgrey_bigtile,
+/area/space)
+"xdF" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/item/reagent_container/food/drinks/coffeecup{
+	pixel_x = -12;
+	pixel_y = 12
+	},
+/obj/item/reagent_container/food/drinks/coffeecup{
+	pixel_x = -3;
+	pixel_y = 12
+	},
+/obj/item/reagent_container/food/drinks/coffeecup{
+	pixel_x = -3;
+	pixel_y = 5
+	},
+/obj/item/reagent_container/food/drinks/coffeecup{
+	pixel_x = -13;
+	pixel_y = 5
+	},
+/obj/item/reagent_container/food/drinks/coffeecup{
+	pixel_x = -15;
+	pixel_y = -1
+	},
+/obj/item/reagent_container/food/drinks/coffeecup{
+	pixel_x = -6;
+	pixel_y = -1
+	},
+/turf/open/floor/prison/southwest,
+/area/space)
+"xfj" = (
+/obj/effect/decal/hybrisa/trash,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"xmd" = (
+/obj/effect/decal/hybrisa/deco_edging{
+	dir = 4;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalk/east,
+/area/space)
+"xnH" = (
+/obj/structure/platform/metal/hybrisa/metalplatform5/east,
+/obj/structure/stairs/perspective/concrete,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"xqO" = (
+/obj/structure/girder/displaced,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"xqW" = (
+/obj/structure/prop/hybrisa/misc/phonebox,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"xvO" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony/autoname{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/space)
+"xyR" = (
+/obj/structure/curtain/open/shower{
+	icon_state = "green-o"
+	},
+/obj/structure/toilet{
+	dir = 1;
+	pixel_x = 1
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/turf/open/floor/hybrisa/tile/tilewhite,
+/area/space)
+"xzr" = (
+/obj/structure/prop/tyrargo/boards/boards_2{
+	dir = 1;
+	pixel_x = 13;
+	pixel_y = -10
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"xBK" = (
+/obj/structure/surface/rack,
+/obj/structure/prop/invuln/minecart_tracks{
+	desc = "A pipe.";
+	dir = 1;
+	icon = 'icons/obj/pipes/pipes.dmi';
+	icon_state = "intact";
+	name = "Pipe";
+	color = "#a6aeab"
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/stack/sheet/metal{
+	amount = 10
+	},
+/obj/item/stack/sheet/metal{
+	amount = 10
+	},
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"xDq" = (
+/obj/structure/fence/slim/dark/door,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"xLc" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/generic{
+	color = "#5d524b";
+	alpha = 155
+	},
+/turf/open/hybrisa/street/sidewalkcorner{
+	dir = 1
+	},
+/area/space)
+"xQa" = (
+/obj/effect/decal/hybrisa/warning/redandwhite_SEcorner,
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/item/stack/rods{
+	pixel_x = 6;
+	pixel_y = 7
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/southwest,
+/area/space)
+"xSO" = (
+/obj/structure/bed/bedroll{
+	pixel_x = 6
+	},
+/obj/item/toy/plush/shark{
+	pixel_x = 13;
+	pixel_y = 8
+	},
+/obj/effect/decal/hybrisa/tarp/grey/heap{
+	pixel_x = -5;
+	pixel_y = 10
+	},
+/obj/effect/decal/hybrisa/tarp/grey/creased{
+	pixel_x = 15;
+	pixel_y = -12
+	},
+/turf/open/floor/hybrisa/tile/tilebeigecheckered,
+/area/space)
+"xUq" = (
+/obj/structure/prop/invuln/lattice_prop{
+	dir = 8;
+	icon_state = "lattice-simple";
+	pixel_x = -12
+	},
+/turf/open/floor/hybrisa/tile/cementflat,
+/area/space)
+"xUC" = (
+/obj/structure/platform/metal/hybrisa/metalplatform5/east,
+/obj/structure/prop/hybrisa/misc/fake/heavydutywire/heavy5,
+/obj/structure/prop/hybrisa/misc/floorprops/grate,
+/obj/effect/decal/cleanable/blood/oil{
+	icon_state = "mfloor4";
+	pixel_y = 10;
+	pixel_x = -13
+	},
+/obj/effect/decal/cleanable/blood/oil{
+	icon_state = "gib5";
+	pixel_y = 13
+	},
+/turf/open/floor/plating/burnt_platingdmg3,
+/area/space)
+"xVn" = (
+/obj/structure/platform/metal/hybrisa/metalplatform1/west,
+/turf/open/hybrisa/street/sidewalkfull,
+/area/space)
+"xWR" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	dir = 8;
+	color = "#7e7d72"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/hybrisa/street/sidewalkcorner,
+/area/space)
+"xZT" = (
+/obj/effect/decal/hybrisa/deco_edging/corner{
+	color = "#7e7d72"
+	},
+/obj/effect/decal/hybrisa/warning/redandwhite_NEcorner,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_5";
+	layer = 3.1;
+	pixel_y = 18
+	},
+/turf/open/floor/prison/southwest,
+/area/space)
+"yir" = (
+/obj/effect/decal/hybrisa/trash,
+/turf/open/hybrisa/street/sidewalk,
+/area/space)
+"yjC" = (
+/obj/structure/prop/turbine{
+	pixel_x = -6
+	},
+/obj/structure/shuttle/engine/heater{
+	dir = 4
+	},
+/turf/open/floor/station/metal/alt_floor,
 /area/space)
 
 (1,1,1) = {"
@@ -117978,20 +122521,20 @@ aaa
 (222,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 aaa
 aaa
 aaa
@@ -118378,20 +122921,20 @@ aaa
 (223,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+aab
+aab
+aab
+aab
+afO
+afO
+afO
+aab
+aab
+aab
+aab
+aab
+aab
 aaa
 aaa
 aaa
@@ -118778,20 +123321,20 @@ aaa
 (224,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+aab
+aab
+afO
+afO
+afO
+afO
+afO
+afO
+afO
+aab
+aab
+aab
+aab
 aaa
 aaa
 aaa
@@ -119178,20 +123721,20 @@ aaa
 (225,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+aab
+afO
+afx
+afx
+afx
+afx
+afx
+afx
+afx
+afO
+aab
+aab
+aab
 aaa
 aaa
 aaa
@@ -119578,20 +124121,20 @@ aaa
 (226,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+aab
+afO
+afx
+xaM
+pbb
+fbL
+fKv
+aQz
+giv
+afO
+aab
+aab
+aab
 aaa
 aaa
 aaa
@@ -119978,20 +124521,20 @@ aaa
 (227,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afO
+afx
+mLx
+uNF
+jbG
+wdF
+fcj
+afx
+afO
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -120378,20 +124921,20 @@ aaa
 (228,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+afx
+afx
+kRM
+iRL
+lyM
+qxx
+afx
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -120778,20 +125321,20 @@ aaa
 (229,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+gIt
+cvY
+xQa
+lEg
+xZT
+kmM
+kDu
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -121178,20 +125721,20 @@ aaa
 (230,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+plD
+loq
+rnZ
+aQk
+cGW
+rnx
+aQg
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -121578,20 +126121,20 @@ aaa
 (231,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+aHh
+srG
+rnZ
+vQV
+cGW
+ipt
+azq
+afx
+ant
+sDu
+sDu
 aaa
 aaa
 aaa
@@ -121978,20 +126521,20 @@ aaa
 (232,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+lXD
+oWJ
+qkf
+ixz
+nHc
+iMZ
+nDy
+afx
+ant
+sDu
+sDu
 aaa
 aaa
 aaa
@@ -122378,20 +126921,20 @@ aaa
 (233,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+afx
+afx
+dUp
+jYS
+qRw
+wHe
+kzK
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -122778,20 +127321,20 @@ aaa
 (234,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+kJW
+cGi
+gzJ
+pln
+qRw
+cKe
+pOB
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -123178,20 +127721,20 @@ aaa
 (235,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+qHY
+mpX
+brQ
+iuR
+twJ
+wox
+uMx
+uMx
+pEC
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -123578,20 +128121,20 @@ aaa
 (236,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+myc
+qzs
+nbz
+wow
+uTq
+nWu
+nfM
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -123978,20 +128521,20 @@ aaa
 (237,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+mia
+hyt
+ius
+aQk
+pyO
+vWF
+ntc
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -124378,20 +128921,20 @@ aaa
 (238,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+afx
+afx
+udO
+rUn
+bUU
+iMZ
+nDy
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -124778,20 +129321,20 @@ aaa
 (239,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+fFo
+qFI
+afx
+nml
+qRw
+aQf
+gWL
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -125178,20 +129721,20 @@ aaa
 (240,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+fFo
+eVh
+kBp
+jYS
+qRw
+aUg
+dwE
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -125578,20 +130121,20 @@ aaa
 (241,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+bdQ
+bdS
+wqi
+uMN
+tSC
+juD
+juD
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -125978,20 +130521,20 @@ aaa
 (242,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+bdQ
+bdS
+afx
+uAz
+wPI
+oFO
+vqH
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -126378,20 +130921,20 @@ aaa
 (243,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+afx
+afx
+afx
+afx
+afx
+nKT
+afx
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -126778,20 +131321,20 @@ aaa
 (244,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+irS
+xqO
+axW
+nSk
+afx
+nCi
+abA
+thQ
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -127178,20 +131721,20 @@ aaa
 (245,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+vcn
+axW
+oFO
+pRC
+afx
+axW
+axW
+fjh
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -127578,20 +132121,20 @@ aaa
 (246,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+pJV
+axW
+axW
+abA
+qWu
+axW
+axW
+aqM
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -127695,23 +132238,23 @@ abX
 abN
 abN
 abN
-brz
 abN
 abN
 abN
-bAh
+abN
+tCp
 abN
 bAf
 abN
-brz
+abN
 abN
 ahd
 abN
+brA
 abN
 abN
 abN
 abN
-brz
 abN
 bAh
 abN
@@ -127978,20 +132521,20 @@ aaa
 (247,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+dAk
+eyK
+aAJ
+abA
+nXi
+oAV
+iQI
+nXi
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -128095,11 +132638,7 @@ abX
 abN
 abN
 abN
-abN
-abN
-abN
-abN
-brA
+brz
 abN
 abN
 abN
@@ -128107,11 +132646,15 @@ abN
 abN
 abN
 abN
-brA
+brz
+abN
+abN
+abN
+abN
 abN
 bAf
 abN
-abN
+brz
 abN
 abN
 bbz
@@ -128378,20 +132921,20 @@ aaa
 (248,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+mQC
+abA
+uwD
+thQ
+afx
+nCi
+abA
+thQ
+afO
+sDu
+sDu
 aaa
 aaa
 aaa
@@ -128492,8 +133035,8 @@ aef
 afx
 abb
 abX
-bAC
 abN
+bAC
 abN
 abN
 abN
@@ -128778,20 +133321,20 @@ aaa
 (249,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+kne
+kne
+uuw
+kne
+kne
+afx
+afx
+afx
+afO
+sDu
+sDu
 aaa
 aaa
 aaa
@@ -129178,20 +133721,20 @@ aaa
 (250,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+awp
+awq
+ach
+ukr
+aQg
+afx
+aIe
+rcK
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -129578,20 +134121,20 @@ aaa
 (251,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+awy
+acu
+acu
+amC
+amE
+afx
+asE
+mMf
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -129978,20 +134521,20 @@ aaa
 (252,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+leh
+acu
+amC
+amC
+amE
+afx
+gGf
+rcK
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -130378,20 +134921,20 @@ aaa
 (253,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+amB
+amC
+amC
+acu
+hAj
+afx
+tte
+vHN
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -130516,14 +135059,14 @@ abN
 abN
 bAC
 abN
-abN
-abN
-abN
-abN
-abN
-abN
-abN
-abN
+abY
+abb
+abb
+abb
+qBM
+aKx
+aKx
+aKx
 aKx
 aah
 aah
@@ -130778,20 +135321,20 @@ aaa
 (254,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+ayU
+amC
+amC
+acu
+amE
+afx
+aIe
+nBW
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -130899,7 +135442,7 @@ abN
 bAd
 abN
 bAd
-bAL
+abN
 bAd
 abN
 bAd
@@ -130916,14 +135459,14 @@ abN
 abN
 abN
 bAJ
-abN
-abN
-abN
-abN
-abN
-abN
-bAe
-abN
+abY
+abb
+abb
+abb
+abb
+afx
+afx
+afx
 aKx
 aah
 aah
@@ -131178,20 +135721,20 @@ aaa
 (255,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+aUg
+apt
+apt
+adg
+onr
+afx
+afQ
+qQS
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -131316,14 +135859,14 @@ abN
 abN
 abN
 abN
-abN
-abN
-abN
-abN
-abN
-abN
-abN
-abN
+abY
+abb
+abb
+abb
+abb
+abb
+icq
+oWb
 aKx
 aah
 aah
@@ -131578,20 +136121,20 @@ aaa
 (256,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+afx
+uAz
+vqH
+uAz
+afx
+afx
+gAA
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -131693,7 +136236,7 @@ abb
 abb
 abX
 abN
-abN
+bAC
 abN
 abN
 abN
@@ -131716,14 +136259,14 @@ abN
 abN
 abN
 abN
-abN
-abN
-abN
-abN
-abN
-abN
-abN
-abN
+acg
+abb
+abb
+abb
+abb
+aIf
+hMg
+rAH
 aKx
 aah
 aah
@@ -131978,20 +136521,20 @@ aaa
 (257,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+cFJ
+axC
+bwj
+bwj
+axC
+bwj
+axC
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -132092,7 +136635,7 @@ bAI
 abb
 abb
 abX
-bAC
+abN
 abN
 abN
 abN
@@ -132117,13 +136660,13 @@ abN
 abN
 abN
 abN
-abN
-abN
-bAQ
-abN
-abN
-ahd
-abN
+abY
+abb
+abb
+abb
+abb
+air
+jLZ
 aKx
 aah
 aah
@@ -132378,20 +136921,20 @@ aaa
 (258,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+kEL
+baj
+baj
+baj
+baj
+abT
+abT
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -132517,13 +137060,13 @@ abN
 abN
 abN
 abN
-abN
-abN
-aWE
-aWE
-abN
-abN
-bAT
+abY
+dHg
+eWb
+cUn
+adZ
+abb
+abb
 aKx
 aah
 aah
@@ -132778,20 +137321,20 @@ aaa
 (259,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+afO
+afO
+afx
+ezw
+bwj
+axC
+axC
+uFs
+axC
+axC
+afx
+afO
+afO
+aab
 aaa
 aaa
 aaa
@@ -132909,7 +137452,6 @@ abN
 abN
 abN
 bbz
-bAX
 abN
 abN
 abN
@@ -132918,12 +137460,13 @@ abN
 abN
 abN
 abN
+abY
 afx
 aWE
 aLx
-abN
-bAf
-bAV
+aFY
+vIL
+bdk
 aKx
 aah
 aah
@@ -133178,20 +137721,20 @@ aaa
 (260,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+afO
+afx
+afx
+hjt
+vqH
+afx
+afx
+afx
+afx
+wvj
+afx
+afx
+afO
+aab
 aaa
 aaa
 aaa
@@ -133317,13 +137860,13 @@ abN
 abN
 abN
 abN
-abN
-afx
-abN
-abN
-aLX
-brW
-abN
+abY
+aKy
+aeG
+aeG
+piS
+qYy
+aKx
 aKx
 aah
 aah
@@ -133578,20 +138121,20 @@ aaa
 (261,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+afO
+afx
+rAA
+vqH
+vqH
+afx
+aYB
+aYB
+afx
+uju
+udc
+afx
+afO
+aab
 aaa
 aaa
 aaa
@@ -133717,13 +138260,13 @@ abN
 abN
 abN
 abN
-abN
-afx
-abN
-abN
+abY
+aKy
+aeG
+aeG
 aLX
 brW
-abN
+aKx
 aKx
 aah
 aah
@@ -133978,20 +138521,20 @@ aaa
 (262,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+afO
+afx
+xdF
+vqH
+uAz
+afx
+aYB
+aYB
+afx
+acy
+xyR
+afx
+afO
+aab
 aaa
 aaa
 aaa
@@ -134109,7 +138652,6 @@ abN
 bAx
 abN
 abN
-bAX
 abN
 abN
 abN
@@ -134118,11 +138660,12 @@ abN
 abN
 abN
 abN
+acg
 afx
 afx
 afx
 afx
-afx
+iMR
 afx
 afx
 aah
@@ -134378,20 +138921,20 @@ aaa
 (263,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+afO
+afx
+myi
+qxZ
+uAz
+dfU
+afQ
+afQ
+afx
+sNL
+nEK
+afx
+afO
+aab
 aaa
 aaa
 aaa
@@ -134515,7 +139058,7 @@ abN
 abN
 abN
 abN
-abN
+bAJ
 abN
 abN
 abN
@@ -134778,20 +139321,20 @@ aaa
 (264,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+afO
+afx
+afx
+afx
+ngB
+afx
+afx
+afx
+afx
+afx
+afx
+afx
+afO
+aab
 aaa
 aaa
 aaa
@@ -135178,20 +139721,20 @@ aaa
 (265,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+afO
+afx
+cVI
+dTH
+dTH
+cVI
+cVI
+cVI
+dTH
+dTH
+dTH
+afx
+afO
+aab
 aaa
 aaa
 aaa
@@ -135316,7 +139859,7 @@ abN
 abN
 bBv
 abN
-bAJ
+abN
 abN
 abN
 ahd
@@ -135578,20 +140121,20 @@ aaa
 (266,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+afO
+afx
+cVI
+dTH
+baj
+sXQ
+baj
+baj
+sXQ
+cVI
+cVI
+afx
+afO
+aab
 aaa
 aaa
 aaa
@@ -135716,9 +140259,9 @@ abN
 abN
 abN
 abN
-abN
-abN
 brz
+abN
+abN
 abN
 bBz
 bBy
@@ -135978,20 +140521,20 @@ aaa
 (267,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+afO
+afx
+afx
+cVI
+cVI
+cVI
+dTH
+dTH
+cVI
+cVI
+afx
+afx
+afO
+aab
 aaa
 aaa
 aaa
@@ -136092,8 +140635,8 @@ bAU
 bAU
 afx
 abX
-bAC
 abN
+bAC
 abN
 bAh
 abN
@@ -136378,20 +140921,20 @@ aaa
 (268,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+afO
+afO
+afx
+lkZ
+lkZ
+yjC
+lkZ
+lkZ
+lkZ
+jhX
+afx
+afO
+afO
+aab
 aaa
 aaa
 aaa
@@ -136778,20 +141321,20 @@ aaa
 (269,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afx
+afx
+afx
+afx
+afx
+afx
+afx
+afx
+afx
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -136919,7 +141462,7 @@ abN
 abN
 aKt
 ade
-adf
+pvM
 aKy
 aUA
 aWC
@@ -137178,20 +141721,20 @@ aaa
 (270,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+afO
+afO
+afO
+afO
+afO
+afO
+afO
+afO
+afO
+afO
+afO
+aab
+aab
 aaa
 aaa
 aaa
@@ -137578,20 +142121,20 @@ aaa
 (271,1,1) = {"
 aaa
 aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
+aab
 aaa
 aaa
 aaa
@@ -140916,7 +145459,7 @@ bAd
 bzZ
 bAd
 abN
-aRs
+abN
 abN
 abN
 aKx
@@ -202499,8 +207042,8 @@ acm
 acm
 acm
 acm
-acm
-acm
+aJC
+aJC
 abb
 abb
 abb
@@ -202899,8 +207442,8 @@ acy
 acy
 acy
 acy
-acm
-acm
+aJC
+aJC
 acm
 abb
 abb
@@ -203301,8 +207844,8 @@ acy
 acy
 acm
 acy
-acm
-acm
+aJC
+aJC
 abb
 abb
 abj
@@ -203702,8 +208245,8 @@ acm
 acm
 acy
 acy
-acm
-acm
+aJC
+aJC
 abb
 abj
 abb
@@ -204103,8 +208646,8 @@ acy
 acy
 acy
 acy
-acm
-acm
+aJC
+aJC
 abj
 abb
 abb
@@ -204504,7 +209047,7 @@ acy
 acy
 acy
 acy
-acm
+aJC
 abb
 abb
 abb
@@ -204904,7 +209447,7 @@ acy
 acy
 acy
 acy
-acm
+aJC
 abb
 abb
 abb
@@ -205304,7 +209847,7 @@ acy
 acy
 acy
 acy
-acm
+aJC
 abb
 abb
 abb
@@ -205704,7 +210247,7 @@ acy
 acm
 acm
 acm
-acm
+aJC
 adr
 ads
 abb
@@ -208104,7 +212647,7 @@ acy
 acy
 acy
 acy
-acm
+aJC
 adM
 adN
 abb
@@ -208502,9 +213045,9 @@ acy
 acy
 acy
 acy
-acm
-acm
-acm
+aJC
+aJC
+aJC
 abV
 abV
 abV
@@ -208902,11 +213445,11 @@ acy
 acy
 acy
 acy
-acm
-abl
-abl
-adZ
-abl
+aJC
+bBj
+bBi
+bBh
+bBg
 abl
 abF
 add
@@ -209302,11 +213845,11 @@ acy
 acy
 acy
 acy
-acm
-abl
-abl
-adZ
-abl
+aJC
+bBn
+bBm
+bBl
+bBk
 abl
 abN
 add
@@ -209702,13 +214245,13 @@ acy
 acy
 acy
 acy
-acm
+aJC
+bBn
+bBm
+bBl
+bBk
 abl
-abl
-adZ
-abl
-abl
-abN
+bAe
 add
 abN
 abN
@@ -210102,11 +214645,11 @@ acy
 acy
 acy
 acy
-acm
-abl
-abl
-adZ
-abl
+aJC
+bBn
+bBm
+bBl
+bBk
 abl
 abN
 add
@@ -210502,11 +215045,11 @@ acy
 acy
 acy
 acy
-acm
-abl
-abl
-adZ
-abl
+aJC
+bBz
+bBy
+bBx
+bBw
 abl
 acW
 add
@@ -210902,9 +215445,9 @@ acy
 acy
 acy
 acy
-acm
-acm
-acm
+aJC
+aJC
+aJC
 adf
 adf
 adf
@@ -211304,7 +215847,7 @@ acy
 acy
 acy
 acy
-acm
+aJC
 adr
 ads
 abb
@@ -213704,7 +218247,7 @@ acy
 acy
 acy
 acy
-acm
+aJC
 adM
 adN
 abb
@@ -214104,7 +218647,7 @@ acy
 acy
 acy
 acy
-acm
+aJC
 abb
 abb
 abb
@@ -214504,7 +219047,7 @@ acy
 acy
 acy
 acy
-acm
+aJC
 abb
 abb
 abb
@@ -214904,7 +219447,7 @@ acy
 acy
 acy
 acy
-acm
+aJC
 abb
 abb
 abb
@@ -215304,7 +219847,7 @@ acy
 acy
 acy
 acy
-acm
+aJC
 abb
 abb
 abb
@@ -215704,7 +220247,7 @@ acy
 acy
 acy
 acy
-acm
+aJC
 abb
 abb
 abb
@@ -216104,7 +220647,7 @@ acy
 acy
 acy
 acy
-acm
+aJC
 abb
 abb
 abb
@@ -216504,7 +221047,7 @@ acy
 acy
 acy
 acy
-acm
+aJC
 abb
 abb
 abb
@@ -216898,13 +221441,13 @@ acm
 acm
 acy
 acy
-acm
-acm
-acm
-acm
-acm
-acm
-acm
+aJC
+aJC
+aJC
+aJC
+aJC
+aJC
+aJC
 abb
 abb
 abb
@@ -217299,12 +221842,12 @@ acy
 acy
 acy
 acy
-acm
+aJC
 acy
 acy
 acy
 acy
-acm
+aJC
 abb
 abb
 abb
@@ -217699,12 +222242,12 @@ acy
 acy
 acy
 acy
-acm
+aJC
 acy
 acy
 acy
 acy
-acm
+aJC
 abb
 abb
 abb
@@ -218103,8 +222646,8 @@ acy
 acy
 acy
 acy
-acm
-acm
+aJC
+aJC
 abb
 abb
 abb
@@ -218499,11 +223042,11 @@ acy
 acy
 acy
 acy
-acm
+aJC
 acy
 acy
-acm
-acm
+aJC
+aJC
 abb
 abb
 abb
@@ -218899,10 +223442,10 @@ acy
 acy
 acy
 acy
-acm
+aJC
 acy
-acm
-acm
+aJC
+aJC
 abb
 abb
 abb
@@ -219299,9 +223842,9 @@ acy
 acy
 acy
 acy
-acm
-acm
-acm
+aJC
+aJC
+aJC
 abb
 abb
 abb
@@ -219691,16 +224234,16 @@ acm
 acm
 acy
 acy
-acm
-acm
-acm
-acm
-acm
-acm
-acm
-acm
-acm
-acm
+aJC
+aJC
+aJC
+aJC
+aJC
+aJC
+aJC
+aJC
+aJC
+aJC
 abb
 abb
 abb
@@ -244919,11 +249462,11 @@ abb
 abb
 afx
 aiH
-abN
-aiI
-aiI
-abN
-aiI
+bzW
+pCX
+bzW
+gyz
+bzW
 abN
 afx
 acg
@@ -245319,11 +249862,11 @@ abb
 abb
 afx
 abN
+bAd
+bAd
+bAd
 abN
-abN
-abN
-abN
-abN
+bAd
 abN
 afx
 aiX
@@ -253931,7 +258474,7 @@ abb
 abb
 abb
 aph
-aph
+abb
 abb
 abb
 abb
@@ -254331,7 +258874,7 @@ abb
 abb
 ahZ
 agM
-aaa
+atg
 ahl
 ahl
 ahl
@@ -254731,7 +259274,7 @@ abb
 abb
 ahq
 agM
-aaa
+bkk
 ahl
 abb
 abb
@@ -255131,7 +259674,7 @@ abb
 ahZ
 agM
 agM
-aaa
+agM
 ahl
 abb
 abb
@@ -255531,7 +260074,7 @@ abb
 ahZ
 agM
 agM
-aaa
+agM
 ahl
 abb
 abb
@@ -255931,7 +260474,7 @@ abV
 abV
 arG
 agM
-aaa
+agM
 ahl
 abb
 abb
@@ -256331,7 +260874,7 @@ aaO
 aak
 ash
 agM
-aaa
+agM
 ahl
 abb
 abb
@@ -256731,7 +261274,7 @@ aak
 aak
 asJ
 agM
-aaa
+agM
 ahl
 abb
 abb
@@ -257131,7 +261674,7 @@ aeT
 aeT
 aak
 atf
-aaa
+agM
 ahl
 ahl
 ahl
@@ -257531,15 +262074,15 @@ aag
 aeT
 aaO
 aak
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
-aaa
+ahM
+aoL
+abb
+abb
+abb
+abb
+abb
+abb
+abb
 aak
 aak
 aeT
@@ -258433,11 +262976,11 @@ abY
 abb
 afx
 afx
-afx
+erm
 auD
 auD
 auD
-afx
+hjX
 afx
 afx
 abk
@@ -262918,7 +267461,7 @@ afJ
 afJ
 anz
 anz
-abb
+cwk
 abb
 abb
 abb
@@ -265726,7 +270269,7 @@ afJ
 afJ
 afJ
 anz
-abb
+cwk
 abX
 abQ
 abN
@@ -268396,10 +272939,10 @@ acO
 aeG
 aex
 aeG
-aeG
-aeG
-aeG
-aeG
+aGi
+cdH
+cdH
+aIL
 aBW
 aeG
 aex
@@ -268796,10 +273339,10 @@ acO
 aeG
 aex
 aeG
-aeG
-aeG
-aeG
-aeG
+aGO
+aDY
+aDY
+aGP
 aeG
 aeG
 aex
@@ -268876,7 +273419,7 @@ air
 aDn
 apl
 apl
-abb
+apl
 abb
 abX
 abQ
@@ -269196,10 +273739,10 @@ acO
 aeG
 aex
 aeG
-aeG
-aeG
-aeG
-aBW
+aGO
+aDY
+aDY
+aJL
 aBW
 aeG
 aex
@@ -269596,10 +274139,10 @@ acO
 aeG
 aex
 aeG
-aeG
-aBW
-aeG
-aeG
+aGO
+aHr
+aDY
+aGP
 aeG
 aeG
 aex
@@ -269720,7 +274263,7 @@ abF
 abF
 abF
 add
-abF
+add
 abF
 abF
 abF
@@ -269996,10 +274539,10 @@ acO
 aeG
 aex
 aeG
-aeG
-aeG
-aeG
-aeG
+aGO
+aDY
+aDY
+aGP
 aeG
 aeG
 aex
@@ -270120,7 +274663,7 @@ abN
 abN
 abN
 add
-abN
+add
 abN
 abN
 abN
@@ -270396,10 +274939,10 @@ acO
 aEw
 aEx
 aEx
-aeG
+aMz
 afx
 afx
-aeG
+jCz
 aeG
 aEx
 aEx
@@ -270520,7 +275063,7 @@ acW
 acW
 acW
 add
-acW
+add
 acW
 acW
 acW
@@ -271236,7 +275779,7 @@ axf
 axg
 axg
 axf
-axf
+hDE
 aFJ
 aFK
 aFK
@@ -271313,20 +275856,20 @@ aca
 ade
 abb
 abb
-aFY
-abb
-abr
-aax
 abb
 abb
-aax
-aFZ
-aax
-aax
-aax
-aax
-aax
-aax
+abb
+abb
+abb
+abb
+abb
+abb
+abb
+abb
+abb
+abb
+abb
+abb
 abX
 abQ
 abN
@@ -271715,18 +276258,18 @@ abb
 abb
 abb
 abb
-abr
-aax
 abb
 abb
-aax
-aax
-aax
-aax
-aGI
-aax
-aax
-aax
+abb
+aKx
+afx
+afx
+afx
+afx
+afx
+aKx
+aKx
+abb
 abX
 abQ
 abN
@@ -272110,23 +276653,23 @@ abN
 aca
 ade
 abb
-aHh
 abb
 abb
 abb
+afx
+afx
 abb
-aax
-aax
 abb
 abb
-abr
-abr
-abr
-aax
-aax
-aax
-aax
-aax
+aKx
+abg
+abg
+abg
+abg
+abg
+afx
+aKx
+abb
 abX
 abQ
 abN
@@ -272513,20 +277056,20 @@ abb
 abb
 abb
 abb
+afx
+afx
+afx
+abb
+aKx
+aKx
+abg
+abg
+abg
+abg
+abg
+afx
 abb
 abb
-aHK
-aeG
-aeG
-aeG
-aeG
-aeG
-abr
-abr
-aax
-aax
-aax
-aax
 abX
 abQ
 abN
@@ -272836,7 +277379,7 @@ axf
 axg
 axg
 axf
-axf
+hDE
 aHR
 azR
 azR
@@ -272907,26 +277450,26 @@ abN
 abN
 aca
 ade
-aIe
+abb
 abb
 abb
 abb
 abb
 abb
 apF
-aIf
-aeG
-aeG
-aeG
-aeG
-aeG
-aeG
-abr
-abr
-aax
-aax
-aax
-aax
+afx
+abg
+abg
+abg
+aKx
+aKx
+aKx
+abg
+aKx
+aKx
+afx
+abb
+abb
 abX
 abQ
 abN
@@ -273309,24 +277852,24 @@ aIK
 abb
 abb
 abb
-aIL
 abb
 abb
 abb
 abb
 abb
-aeG
-aeG
-aIM
-aeG
-aeG
-aeG
-aax
-aax
-aax
-aIN
-aax
-abr
+afx
+abg
+abg
+abg
+abg
+abg
+abg
+abg
+abg
+abg
+afx
+afx
+abb
 abX
 abQ
 abN
@@ -273676,7 +278219,7 @@ axf
 axf
 axf
 axf
-axf
+fxc
 aIJ
 abX
 abQ
@@ -273711,22 +278254,22 @@ abb
 abb
 abb
 abb
-aJe
-abr
-aax
-aJf
-aeG
-aeG
-aeG
-aeG
-aeG
-aeG
-aax
-aax
-aJf
-aax
-aax
-abr
+abb
+abb
+abb
+afx
+abg
+abg
+abg
+abg
+abg
+abg
+abg
+abg
+abg
+afx
+afx
+abb
 abX
 abQ
 abN
@@ -274112,21 +278655,21 @@ aIf
 abb
 abb
 abb
-aJA
-abr
-aJB
-aeG
-aeG
-aeG
-aeG
-aeG
-aeG
-aJf
-aJf
-aJC
-aJD
-aax
-abr
+abb
+abb
+afx
+abg
+abg
+abg
+abg
+abg
+abg
+abg
+abg
+abg
+afx
+abb
+abb
 abX
 abQ
 abN
@@ -274514,19 +279057,19 @@ abb
 abb
 abb
 abb
-aJY
-aeG
-aeG
-aeG
-aeG
-aeG
-aeG
-aJf
-aax
-aax
-aax
-aax
-aax
+afx
+abg
+abg
+abg
+abg
+abg
+abg
+abg
+abg
+abg
+afx
+abb
+abb
 abX
 abQ
 abN
@@ -274862,7 +279405,7 @@ aKk
 aKl
 aKm
 aKn
-anZ
+hYb
 aKo
 aKo
 aKo
@@ -274896,37 +279439,37 @@ abb
 abb
 abb
 abb
-aKw
+abb
+tRU
 abb
 abb
 abb
-aKx
-aKx
-aPA
-aPA
-aPA
-aPA
-aef
-aKx
+abb
+abb
+abb
+abb
+abb
+abb
 aKy
 aKy
+aKy
 aKx
 aKx
 abb
 abb
+afx
+abg
+abg
+abg
+abg
+afx
+afx
+abg
+afx
+abg
+afx
+afx
 abb
-abb
-abb
-aKz
-abb
-abr
-aKA
-aJD
-aax
-aax
-aJf
-aax
-aax
 abX
 abQ
 abN
@@ -275262,7 +279805,7 @@ aFg
 aKL
 aKM
 aKN
-anZ
+hYb
 aKo
 aKp
 aKp
@@ -275298,35 +279841,35 @@ abb
 aKx
 aKx
 aKx
-aKy
 aKx
-aKx
-aef
-aEo
-aEo
-aEo
-aEo
-aef
-aef
-aef
-aef
-aef
-aKx
-aKy
-aKy
-aKx
-aKx
-aKx
+jBN
 abb
 abb
-abr
-abr
-aJB
-aax
-aax
-aKW
-aax
-aax
+abb
+abb
+abb
+abb
+abb
+aKy
+lpb
+hEy
+iPB
+aKx
+aKy
+aKy
+aKx
+aKx
+aKx
+aKx
+afx
+afx
+abb
+abb
+afx
+afx
+afx
+afx
+qNt
 abX
 abQ
 abN
@@ -275662,7 +280205,7 @@ aGW
 aGX
 aGY
 aGZ
-anZ
+hYb
 aKo
 aKo
 aKo
@@ -275698,35 +280241,35 @@ abb
 aKx
 afx
 afx
-aef
-aef
-aef
-aef
-aEo
-aEo
-aEo
-aEo
-aef
-aef
-aef
-aef
-aef
 afx
-aef
-aef
+hsu
+abb
+abb
+abb
+abb
+abb
+abb
+abb
+aKy
+mwY
+hdV
+atk
+afx
+abg
+abg
+aKx
 aKx
 aKx
 aKx
 abb
 abb
 abb
-aax
-aax
-aax
-aLi
-abr
-abr
-abr
+abb
+afx
+abb
+aaQ
+abT
+erD
 abX
 abQ
 abN
@@ -276091,42 +280634,42 @@ abb
 abb
 abb
 abb
-brT
+abb
 abb
 abb
 aKx
 afx
 afx
 afx
-aef
-aef
-aef
-aef
-aEo
-aEo
-aEo
-aEo
-aef
-aef
-aef
-aef
-aef
 afx
-aef
-aef
+xqW
+abb
+abb
+abb
+abb
+abb
+abb
+abb
+aKx
+tTh
+oau
+atk
+afx
 abg
 abg
-aKx
+abg
+abg
+abg
 aKx
 abb
 abb
-aIL
-aax
-aax
-aax
-aLD
-abr
-abr
+abV
+abV
+abV
+abb
+aaQ
+abT
+erD
 aLE
 abQ
 abN
@@ -276495,38 +281038,38 @@ abb
 abb
 aKx
 aKx
-afx
-afx
-afx
-aef
-aef
-aef
-aef
-aEo
-aEo
-aEo
-aEo
-aef
-aef
-aef
-aef
-aef
-afx
-brN
-aef
-abg
-brL
-abg
 aKx
 aKx
+aKx
+afx
+aKw
 abb
-aIf
-bsd
-aax
-aax
-abr
-abr
-abr
+erm
+pPq
+pPq
+pPq
+pPq
+erm
+aKx
+afx
+gKE
+erm
+afx
+abg
+abg
+abg
+abg
+abg
+aKx
+aKx
+abX
+abT
+abT
+abT
+abY
+aaQ
+abT
+erD
 abX
 abQ
 abN
@@ -276876,7 +281419,7 @@ axf
 axf
 axf
 axf
-axf
+fxc
 aIJ
 abX
 add
@@ -276896,23 +281439,23 @@ aKx
 afx
 aKx
 aKx
+bAX
 aKx
 afx
-aef
-aef
-aef
-aef
-aEo
-aEo
-aEo
-aEo
-aef
-aef
-aef
-aef
-aef
 afx
-aef
+afx
+afx
+pPq
+pPq
+pPq
+pPq
+aKx
+aKx
+qkx
+atk
+sCA
+afx
+abg
 abg
 abg
 abg
@@ -276920,14 +281463,14 @@ abg
 abg
 aKx
 abb
+adf
+adf
+adf
 abb
-abb
-abb
-aJB
-aJB
-aJD
-aax
-aMv
+afx
+afx
+aRq
+abX
 abQ
 abN
 adq
@@ -277295,22 +281838,22 @@ aKx
 aKx
 aKx
 aKx
-aKx
-aKx
+enc
+asq
+xSO
+ojO
+qfc
 afx
-aef
-aYN
-aef
-aef
-aEo
-aEo
-aEo
-aEo
-aef
-aef
-aef
-aef
-aef
+afx
+bEM
+air
+air
+afp
+brQ
+sAd
+iCV
+atk
+grh
 afx
 abg
 abg
@@ -277319,14 +281862,14 @@ abg
 abg
 abg
 aKx
-aef
-aef
+aAJ
+bAT
 aKx
 abb
-abb
-aMT
-aJD
-aax
+nTP
+afx
+afx
+qNt
 abX
 abQ
 abN
@@ -277694,23 +282237,23 @@ aKx
 aKx
 aKx
 aKx
-aKx
-aKx
-aKx
+bAX
+pTS
+iXI
+lOp
+eee
+epA
 afx
+bNK
+veR
+uaa
+bao
+lBx
 aef
-aef
-aef
-aef
-aEo
-aEo
-aEo
-aEo
-brQ
-aef
-aef
-aef
-aef
+afx
+dWe
+aJA
+uBf
 afx
 abg
 abg
@@ -277721,12 +282264,12 @@ abg
 abg
 brI
 abg
-aef
+flt
 abb
-abb
-abb
-aNJ
-aax
+deL
+sXc
+hpf
+aRq
 abX
 abQ
 abN
@@ -278093,24 +282636,24 @@ aKx
 aKx
 aKx
 aKx
-aKx
-aKx
-aKx
-aKx
+bAX
+bAX
+njC
+vMk
+lzT
+oFO
+niz
+fdt
+dDu
+erD
+lBx
+bao
+lBx
+uRo
+fOp
 afx
-aef
-aef
-aef
-aef
-aEo
-aEo
-aEo
-aEo
-aef
-aef
-aef
-aef
-aef
+afx
+afx
 afx
 abg
 abg
@@ -278121,12 +282664,12 @@ abg
 abg
 abg
 abg
-aef
+aAJ
 abb
+abX
+sGl
+sGl
 abb
-abb
-aax
-aax
 abX
 abQ
 abN
@@ -278396,10 +282939,10 @@ acO
 aEx
 aEx
 aEx
-aeG
+aGi
 afx
 afx
-aeG
+aGj
 aeG
 aEx
 aEx
@@ -278493,40 +283036,40 @@ aKx
 aKx
 aKx
 aKx
-aKx
-aKx
-aKx
-aKx
+bAX
+oCY
+asp
+mxu
+nvI
+asq
+bJe
+dAA
+lND
+erD
+lBx
+abY
+fYJ
 afx
 afx
-aef
-aef
-aef
-aEo
-aEo
-aEo
-aEo
-aef
-aYN
-aef
-aef
-afx
+rjV
+kVd
+fqO
 afx
 afx
 afx
 afx
 abg
-brL
 abg
 abg
 abg
 abg
-aKx
-aKx
-aKx
+abg
 aKx
 abb
-aax
+bSN
+xnH
+rys
+qNt
 abX
 add
 add
@@ -278796,10 +283339,10 @@ acO
 aeG
 aex
 aeG
-aeG
-aeG
-aeG
-aeG
+aGO
+aDY
+aDY
+aGP
 aeG
 aeG
 aex
@@ -278888,45 +283431,45 @@ abY
 abb
 abb
 aKx
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
+ciL
+djl
+wHI
+aKx
+aSI
+aPA
+hDQ
+lOM
+qHb
+asp
+asq
+khN
+jmu
+fpr
+vYl
+jYH
+aKA
+vwV
+pEC
+vuB
+afJ
+afJ
+egU
+afx
+bac
+nsc
 afx
 afx
-aef
-aef
-aYN
-aEo
-aEo
-aEo
-aEo
-aef
-aef
-aef
-aef
-aLW
-acy
-acy
-acy
 afx
 afx
-afx
-afx
-abg
-abg
-abg
-brJ
-abg
+kKn
+kKn
+kKn
 aKx
 aKx
-abb
-aax
+aKx
+aKx
+afx
+aRq
 abX
 add
 add
@@ -279196,10 +283739,10 @@ acO
 aeG
 aex
 aeG
-aeG
-aeG
-aeG
-aeG
+aGO
+aDY
+aDY
+aGP
 aeG
 aeG
 aex
@@ -279288,43 +283831,43 @@ abY
 abb
 abb
 aKx
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
+luu
+dPu
+aJe
+vlW
+cHy
+gPU
+dZq
+iCx
+asq
+syK
 afx
+syK
 afx
-aef
-aef
-aEo
-aEo
-aEo
-aEo
+cdt
+ekM
+air
+air
+skz
+rEO
+wEl
+tXm
+afJ
+mUv
 afx
-afx
-afx
-afx
-afx
+cZK
 acy
-acy
-acy
-acy
-acy
-acy
+iDY
+uWQ
+afx
 afx
 abg
 abg
 abg
 abg
 abg
-aKx
-aKx
+abg
+aZI
 abb
 abb
 abX
@@ -279596,10 +284139,10 @@ aAY
 aeG
 aex
 aeG
-aeG
-aeG
-aeG
-aeG
+aGO
+aDY
+aDY
+aGP
 aeG
 aeG
 aex
@@ -279687,33 +284230,33 @@ abR
 abY
 abb
 abb
-aKy
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
+mvB
+aMt
+gDv
+uJt
+skK
+tvR
+aKz
+rtA
+qvq
+lpI
+dmd
+dmd
+fwS
 afx
 afx
-afx
-afx
-aEo
-aEo
-aLY
-aEo
-afx
-acy
-acy
-acy
-afx
-aMa
-acy
-aMa
+abY
+abb
+air
+jFn
+uTb
+mSz
+rFf
+upW
+pfE
+aqM
+fty
+qfs
 afx
 afx
 afx
@@ -279721,10 +284264,10 @@ afx
 abg
 abg
 abg
-brJ
 abg
 abg
-aKy
+abg
+abg
 abb
 aIf
 abX
@@ -279996,10 +284539,10 @@ acO
 aeG
 aex
 aeG
-aeG
-aeG
-aeG
-aeG
+aGO
+aDY
+aDY
+aGP
 aeG
 aeG
 aex
@@ -280056,8 +284599,8 @@ abb
 afx
 aQj
 aQj
-afx
-afx
+abm
+abm
 aRV
 aRW
 aRX
@@ -280071,8 +284614,8 @@ aSe
 aSe
 alM
 abb
-afx
-afx
+abm
+abm
 aSf
 abX
 abQ
@@ -280088,39 +284631,39 @@ abY
 abb
 abb
 aKx
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
+aFo
+jWK
+aFo
+bAX
+asp
+wXg
+nlI
+sqW
+oFO
+syK
+gqf
 afx
 afx
-aEo
-aEo
-aEo
-aEo
-aEo
-afx
-acy
-acy
-acy
-acy
-aMa
-acy
-acy
-acy
-acy
-acy
-afx
-abg
-abg
+viY
+abY
+afp
+abY
+plO
+usw
 brJ
+vUn
+afJ
+afJ
+dfr
+acy
+acy
+iDY
+dug
+afx
+afx
+abg
+abg
+abg
 abg
 abg
 abg
@@ -280396,10 +284939,10 @@ acO
 aBW
 aex
 aBW
-akS
-aeG
-aeG
-aeG
+gGj
+wsS
+wsS
+jCz
 aeG
 aeG
 aex
@@ -280456,23 +284999,23 @@ abb
 afx
 aSE
 aSE
-afx
-afx
-afx
-afx
-afx
-afx
-afx
-afx
+abm
+abm
+abm
+abm
+abm
+abm
+abm
+abm
 aSF
-afx
-afx
-afx
-afx
-afx
-afx
-afx
-afx
+abm
+abm
+abm
+abm
+abm
+abm
+abm
+abm
 aSG
 abX
 aSH
@@ -280488,32 +285031,32 @@ abY
 abb
 aKx
 aKx
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
+bYa
+ddn
+aJe
+mYQ
+asp
+uaX
+xzr
+asp
+ePH
+syK
 afx
 afx
-aEo
-aEo
-aEo
-aMP
-aEo
-aMP
+fuQ
+ugL
+abY
+xfj
+bao
+tbe
+wmH
+afJ
+afJ
+afJ
+slC
+aqM
 afx
-afx
-acy
-acy
-afx
-aMa
-acy
-acy
+fFW
 afx
 afx
 afx
@@ -280856,22 +285399,22 @@ abb
 abb
 abb
 abb
-abb
+aaQ
 afx
 aTo
 aTp
 aTq
-afx
+abm
 aTr
 afJ
 afJ
 aTs
-afx
+abm
 aTt
 aTu
 aTv
-afx
-afx
+abm
+abm
 abb
 aTw
 abX
@@ -280887,36 +285430,36 @@ abR
 aTx
 abb
 aKx
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLw
-aLV
+ewp
+bas
+ifb
+sRA
+aKx
+asp
+wuw
+aVm
+asq
+asp
+dVw
 afx
-aEo
-aEo
-aEo
-aEo
-aEo
-aMP
-aMP
-aEo
+jhy
+asu
+aef
+rDy
+lBx
+rnO
+exT
+baw
+osP
+meR
+wRJ
+aqM
 afx
 afx
-afx
-afx
+hCM
+flj
 acy
-acy
-acy
-acy
-acy
-acy
+bHL
 acy
 afx
 afx
@@ -281256,22 +285799,22 @@ abb
 abb
 abb
 aak
-abb
+aaQ
 aUm
 aUn
 aUo
 aUp
-afx
-afx
+abm
+abm
 aUq
 aUr
-afx
-afx
+abm
+abm
 aUs
 aUt
 aUu
 aUv
-afx
+abm
 aUw
 abb
 abX
@@ -281286,38 +285829,38 @@ abN
 abR
 abY
 abb
-aKy
-aLw
-aLw
-aLw
-aLw
+fdt
+qvm
+oFO
+dDW
+efQ
+afx
+aYK
+afx
+dot
+fQK
+wwi
 afx
 afx
-afx
-aLw
-aLw
-afx
-afx
-afx
-aEo
-aEo
-aEo
-aEo
-aMP
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aqM
+aUg
+oib
+aef
+bao
+yir
+abY
+afp
+maM
+qoS
+maM
+qoS
+bab
 afx
 afx
+uDd
 afx
-afx
-acy
-acy
-acy
+siD
+siD
+siD
 afx
 afx
 afx
@@ -281656,22 +286199,22 @@ abb
 abb
 aak
 aak
-abb
+aaQ
 aUm
 aVc
 aVd
 aVe
 aVf
-afx
+abm
 aSF
-afx
-afx
+abm
+abm
 aVg
 aVh
 aTV
 aVi
 aVj
-afx
+abm
 abb
 aVk
 abb
@@ -281692,28 +286235,28 @@ afx
 afx
 afx
 afx
-aLY
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aLY
-aEo
-aEo
-aEo
-aEo
+oYs
+nbJ
+pDM
+aef
+efR
+itP
+afx
+ldv
+sAX
+ade
+xLc
+nse
+nse
+afp
+ieC
+aef
+aef
+mPJ
+aLB
+nDj
+afx
+afx
 afx
 afx
 afx
@@ -281721,12 +286264,12 @@ afx
 afx
 afx
 agg
-agg
-aWC
+iYA
+abg
 abg
 abg
 aKx
-abb
+aKx
 abX
 abQ
 abN
@@ -282056,7 +286599,7 @@ aak
 aak
 aak
 aak
-aak
+aaQ
 aUm
 aVM
 aVN
@@ -282071,10 +286614,10 @@ aVP
 aVP
 aVQ
 aVR
-afx
-afx
-afx
-afx
+abm
+abm
+abm
+abm
 abb
 abb
 abb
@@ -282086,34 +286629,34 @@ add
 add
 abY
 abb
-aPA
-aEo
-aEo
+abb
+bAQ
+bAQ
 bAo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
+adf
+adf
+brN
+adf
+tZK
+adf
+adf
+adf
+ssB
+adf
+adf
+ciT
+kFz
+ecU
+dSZ
+bbH
+adf
+ajc
+ajc
+cFw
+fKV
+aRs
+aIM
+bsd
 afx
 aPF
 aPF
@@ -282121,12 +286664,12 @@ aPF
 aPF
 afx
 agg
-agg
+iYA
+abg
 abg
 abg
 abg
 aLW
-abb
 abX
 abQ
 abN
@@ -282456,8 +286999,8 @@ abb
 aak
 aak
 aak
-abb
-afx
+aaQ
+abm
 aWt
 aUe
 aUp
@@ -282474,7 +287017,7 @@ aWz
 acg
 aWA
 aWB
-afx
+abm
 abV
 abV
 abV
@@ -282486,35 +287029,35 @@ add
 add
 abY
 abb
-aPA
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
+abb
+bAQ
+bAQ
+klv
+aEk
+aEk
+gqO
+abV
+irr
+air
+aEk
+abV
+abV
+aEk
+air
+bja
+hEL
+qHr
+aKW
+air
+abb
+aEk
+abV
+air
+bAQ
 aef
+xUq
+aef
+heh
 aPF
 aPF
 aPF
@@ -282522,11 +287065,11 @@ aPF
 afx
 agg
 agg
-agg
-agg
-aMs
-aKx
-abb
+wGb
+wGb
+abg
+abg
+aKy
 abX
 abQ
 abN
@@ -282856,12 +287399,12 @@ abb
 abb
 aak
 abb
-abb
-afx
-afx
-afx
-afx
-aqM
+aaQ
+abm
+abm
+abm
+abm
+dyq
 aXa
 aXb
 aXc
@@ -282885,36 +287428,36 @@ adq
 abN
 abR
 abY
-aXm
-aPA
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
+abb
+abb
+bAQ
+bAQ
+abb
+adf
+ajc
+lMZ
+itK
+air
+abb
+ajc
+jqR
+ajc
+adf
+abb
+air
+hEL
+tvX
+aKW
+air
+abb
+adf
+ajc
+air
+bAQ
 aef
+xUq
+aef
+vnO
 aPF
 aPF
 aPF
@@ -282924,9 +287467,9 @@ agg
 agg
 agg
 agg
-aMs
-aKx
-abb
+abg
+abg
+aLW
 abX
 abQ
 abN
@@ -283256,9 +287799,9 @@ abb
 abb
 abb
 abb
-abb
-afx
-afx
+aaQ
+abm
+abm
 aoH
 aoH
 acL
@@ -283286,34 +287829,34 @@ abN
 abR
 abY
 abb
-aPA
-aEo
+abb
+bAQ
 aGG
-aEo
-aMP
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
+abV
+aId
+abV
+gpn
+aEk
+aEk
+abV
+abV
+abV
+abV
+daT
+loc
+xWR
+dmA
+tDd
+myK
+aew
+abV
+diE
+xmd
+noJ
+dQr
+aLB
+kYr
+aef
 afx
 bDq
 aPF
@@ -283656,9 +288199,9 @@ abb
 abb
 abb
 abb
-abb
-afx
-afx
+aaQ
+abm
+abm
 aoH
 aoH
 aXU
@@ -283674,8 +288217,8 @@ aYc
 aYd
 abb
 adf
-afx
-adf
+abm
+wML
 adf
 adf
 aek
@@ -283689,36 +288232,36 @@ abb
 aKx
 afx
 afx
-aLA
+abg
+rWk
 afx
+jUn
+xax
+deP
+adf
+adf
+adf
 afx
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-afx
-afx
+ayX
+abb
+lcN
+xWR
+abb
+air
+afp
+aef
+vUa
+ktY
+iVd
+aMs
+oUu
+trB
 afx
 afx
 afx
+afx
+afx
+bLo
 afx
 afx
 agg
@@ -284056,11 +288599,11 @@ abb
 abb
 abb
 abb
-afx
-afx
-afx
-afx
-afx
+abm
+abm
+abm
+abm
+abm
 aYu
 afJ
 aYv
@@ -284071,10 +288614,10 @@ afx
 afx
 afx
 afx
-afx
-afx
-afx
-afx
+abm
+abm
+abm
+abm
 abb
 abb
 abb
@@ -284086,40 +288629,40 @@ abN
 abR
 abY
 abb
-aKy
-abg
-abg
-abg
-abg
+aZI
+bSt
+tSU
+fme
+xbz
+afx
+aZJ
+afx
+abV
+abV
+abV
 afx
 afx
+rWB
+wOV
+lwA
+jqz
+air
+abb
+afp
+aef
+rzE
+luX
+luX
+luX
+luX
 afx
-afx
-afx
+ceO
 acy
+brT
 afx
-afx
-aLY
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-afx
-afx
-aTA
-afx
-afx
-afx
-afx
+aAJ
+aAJ
+aAJ
 afx
 agg
 agg
@@ -284456,8 +288999,8 @@ abb
 abb
 abb
 abb
-afx
-afx
+abm
+abm
 aYG
 aYH
 aBb
@@ -284471,10 +289014,10 @@ afx
 aYK
 aYL
 aYM
-afx
-afx
+abm
+abm
 abb
-abb
+awZ
 abb
 abb
 abb
@@ -284487,39 +289030,39 @@ abR
 abY
 abb
 aKx
-abg
-abg
-abg
-abg
+wlZ
+vAq
+aHK
+mZL
 afx
 afx
-aLB
-aLB
-acy
-aUx
-acy
-afx
-aEo
-aEo
-aMP
-aEo
-aEo
-aEo
-aEo
-aMP
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
+kbb
+wIH
+ppa
+tea
+aXm
+jXu
+iXP
+kOT
+uAt
+owe
+afp
+abY
+afp
+aYN
+hFx
+oCM
+oCM
+oCM
+oCM
 aLW
 acy
-aTA
+acy
+brT
 afx
-afx
-afx
-afx
+aAJ
+aef
+aAJ
 afx
 agg
 agg
@@ -284888,38 +289431,38 @@ abY
 abb
 aKx
 aKx
+mCE
+gTS
 aXo
-aXo
-aXo
-aVm
+riv
+aZI
+niC
+mIN
+brQ
+iex
+wXJ
+jXu
+kOH
+bxW
+sWL
+jgk
+afp
+abY
+bJk
+vcl
+muh
+fWh
+aLD
+sLk
+iOr
 afx
 acy
 acy
-acy
-acy
-acy
+brT
 afx
-afx
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-afx
-afx
-aTA
-afx
-afx
-afx
-afx
-afx
+aAJ
+aef
+aAJ
 afx
 agg
 agg
@@ -285256,14 +289799,14 @@ aak
 abb
 abb
 abb
-afx
-afx
+abm
+abm
 aZm
 aZn
 aZo
 aZp
-afx
-afx
+abm
+abm
 aZq
 aZr
 aYV
@@ -285287,45 +289830,45 @@ abR
 abY
 abb
 abb
-aKy
+aZI
 agg
 agg
-agg
-aVS
-afx
-acy
-acy
-acy
-acy
-acy
-afx
-afx
-afx
-aMP
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-afx
-afx
-afx
-afx
-afx
+gCh
+iOr
+aZI
+qQh
+brQ
+ieC
 aef
 aef
-aef
-aef
+jXu
+oPu
+abT
+haw
+jgk
+lBx
+bao
+bJk
+eQt
+ltN
+afx
+afx
+afx
+afx
+afx
+afx
+afx
+afx
+afx
+aAJ
+aAJ
+aAJ
 afx
 aKx
 aKx
 aKx
-aKx
-aKx
+afx
+afx
 aKx
 abX
 abQ
@@ -285656,30 +290199,30 @@ aak
 aak
 aak
 abb
-afx
-afx
-afx
+abm
+abm
+abm
 abT
 aZF
-afx
-afx
-afx
+abm
+abm
+abm
 aZG
 aZH
 aZI
-afx
-aZJ
+abm
+vZH
 aZK
 aZL
-afx
-afx
+abm
+abm
 abb
 abX
 abE
 aZM
 aiX
 abF
-abN
+bbz
 abN
 adq
 abN
@@ -285687,28 +290230,25 @@ abR
 abY
 abb
 abb
-aKy
+aZI
 agg
 agg
-agg
+nzY
 afx
 afx
-aLB
-aLB
-acy
-acy
-acy
-afx
-afx
-afx
-afx
-afx
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
+nGM
+brQ
+brQ
+brQ
+vSt
+jXu
+mVZ
+gIC
+umk
+kTV
+afp
+bao
+afp
 afx
 afx
 afx
@@ -285716,10 +290256,13 @@ afx
 afx
 afx
 afx
-aef
-aef
-aef
-aef
+afx
+afx
+afx
+afx
+afx
+bLo
+afx
 afx
 afx
 afx
@@ -286056,7 +290599,7 @@ aaB
 aak
 aax
 aaj
-afx
+abm
 abT
 aZF
 aZV
@@ -286067,12 +290610,12 @@ aZY
 aew
 abV
 axu
-afx
-afx
-afx
-afx
-afx
-afx
+abm
+abm
+abm
+abm
+abm
+abm
 abb
 abX
 abQ
@@ -286094,36 +290637,36 @@ agg
 afx
 afx
 afx
+sbX
+aKy
+sbX
+afx
+jmu
+cnD
+beK
+sQj
+guf
+beK
+beJ
+gGO
+hnb
+afx
+afx
+nns
+dtw
 afx
 afx
 afx
 afx
+wsH
+tVt
+aAJ
+aAJ
 afx
-aEo
-aEo
-aEo
+scV
+aAJ
+aAJ
 afx
-afx
-aEo
-aEo
-afx
-afx
-afx
-afx
-afx
-afx
-afx
-afx
-afx
-aef
-aef
-aef
-aef
-aef
-aef
-aef
-aef
-aKx
 aKx
 abb
 abb
@@ -286456,7 +290999,7 @@ aax
 aax
 aax
 aak
-afx
+abm
 apc
 apc
 bai
@@ -286467,14 +291010,14 @@ bam
 ban
 baj
 bao
-afx
+abm
 bap
 baq
 bar
-afx
-afx
+abm
+abm
 agy
-bas
+bcV
 abQ
 abN
 abQ
@@ -286499,31 +291042,31 @@ abg
 abg
 abg
 afx
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aMP
+nee
+lXE
+kma
+ksi
+abb
+air
+afp
+whJ
+afx
+nbs
+aJD
+afJ
+hmx
 afx
 afx
-aQy
-aQy
+wsH
+wsH
+aXm
+aAJ
+aAJ
+xvO
+aAJ
+aAJ
+aAJ
 afx
-afx
-afx
-aef
-aef
-aef
-aef
-aef
-aef
-aef
-aef
-aef
-aKy
 aKx
 abb
 abb
@@ -286856,7 +291399,7 @@ abZ
 aax
 aak
 abh
-afx
+abm
 abT
 aZF
 baG
@@ -286867,11 +291410,11 @@ aZY
 baJ
 baK
 baL
-afx
+abm
 baM
 baN
 baO
-afx
+abm
 baP
 aax
 baQ
@@ -286893,34 +291436,34 @@ aKx
 afx
 afx
 afx
-aYe
-aYe
+ebY
 abg
 abg
+qrq
 abg
 afx
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
+iTh
+abT
+ssF
+eAb
+lBx
+bao
+afp
+abT
 afx
-bax
-aQy
-aQy
-bax
+mcj
+afJ
+afJ
+rNu
 afx
 afx
-aef
-aef
-aef
-aef
-aef
-aef
-aef
+wsH
+wsH
+aXm
+aAJ
+aAJ
+afx
+aAJ
 aef
 aKx
 aKx
@@ -287256,14 +291799,14 @@ aaV
 aaV
 aaV
 aax
-afx
-afx
-afx
+abm
+abm
+abm
 abT
 aZF
-afx
-afx
-afx
+abm
+abm
+abm
 bbc
 baj
 bbd
@@ -287271,7 +291814,7 @@ bbe
 bbf
 bbg
 bbh
-bbi
+abm
 bbj
 aax
 baQ
@@ -287298,28 +291841,28 @@ aYe
 abg
 abg
 abg
-aLW
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
 afx
-bax
-aQy
-aQy
-bax
+tyE
+abT
+ssF
+dUl
+afp
+bao
+lBx
+ulr
+afx
+iOm
+afJ
+afJ
+afJ
 afx
 afx
+wsH
+wsH
+aXm
 aef
 aef
-aef
-aef
-aef
-aef
+afx
 aef
 aef
 aKx
@@ -287656,14 +292199,14 @@ aaV
 aaV
 aaV
 aak
-afx
-afx
+abm
+abm
 aZm
 bbq
 bbr
 aZp
-afx
-afx
+abm
+abm
 bbs
 bbt
 bbd
@@ -287671,12 +292214,12 @@ bbu
 bbv
 bbw
 bbx
-bbi
+abm
 bby
 aax
 baQ
 abQ
-bbz
+abN
 abN
 abN
 abN
@@ -287695,33 +292238,33 @@ afx
 afx
 aYf
 aYf
-abg
-abg
-abg
 afx
 afx
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
 afx
-aQy
-aQy
-aQy
-aQy
 afx
+afx
+poA
+wIQ
+ldr
+afp
+bao
+afp
+krJ
+afx
+nbs
+afJ
+afJ
+afJ
+afx
+iuQ
+wqm
+wqm
+mIN
 aYN
 aef
-aef
-aef
-aYN
-aef
 aKx
 aKx
-aKx
+lWQ
 aKx
 abb
 abb
@@ -288067,11 +292610,11 @@ air
 bbH
 bbI
 bbJ
-afx
+abm
 bbK
 bbL
 bbM
-afx
+abm
 baP
 aax
 baQ
@@ -288095,30 +292638,30 @@ aKx
 aKx
 afx
 afx
-abg
-abg
-abg
 afx
 afx
 afx
 afx
-aEo
-aEo
-aEo
-aEo
-aEo
 afx
-aQy
-aQy
-aQy
-aQy
 afx
-aef
-aef
-aef
-aef
-aef
-aef
+cdt
+oLj
+lBx
+hkJ
+pgR
+nMf
+afx
+aKy
+fkJ
+agK
+vXv
+afx
+aAJ
+aAJ
+aAJ
+aAJ
+aAJ
+aAJ
 aKx
 abb
 abb
@@ -288456,23 +292999,23 @@ aaV
 aaV
 aaV
 aak
-afx
-afx
+abm
+abm
 bbS
 bbT
 bbU
 bbV
-bbV
+xBK
 bbW
-afx
-afx
+abm
+abm
 abb
-afx
+abm
 baq
 baq
 bar
-afx
-afx
+abm
+abm
 bbX
 bbY
 abQ
@@ -288499,25 +293042,25 @@ afx
 afx
 afx
 afx
-aZx
-aZx
-afx
-aLA
 afx
 afx
 afx
+tkQ
+abb
+abb
+afp
 afx
 afx
-aQy
-aQy
-aQy
-afx
-afx
+aFo
+asq
+aFo
+asq
+xvO
+aAJ
+aAJ
+aAJ
 aef
-aef
-aef
-aef
-aef
+aAJ
 aef
 aKx
 abb
@@ -288856,23 +293399,23 @@ aaV
 aaV
 aaV
 aax
-afx
-afx
-afx
-afx
-afx
-afx
-afx
-afx
-afx
-afx
+abm
+abm
+abm
+abm
+abm
+abm
+abm
+abm
+abm
+abm
 bcc
-afx
-afx
-afx
-afx
-afx
-afx
+abm
+abm
+abm
+abm
+abm
+abm
 bcd
 abX
 abQ
@@ -288899,22 +293442,22 @@ afx
 afx
 afx
 afx
-aZP
-aef
-aef
-aef
-aef
-aef
+juk
+gcN
+erm
+aVS
+aVS
+aVS
+aVS
+hjX
+rHT
+asq
+dcY
+sLF
+aFo
 afx
-aQy
-aQy
-aQy
-aQy
-aQy
-aQy
 afx
-afx
-aYN
+bbO
 aef
 aef
 aKx
@@ -289256,23 +293799,23 @@ aak
 aax
 abZ
 aak
-aax
-afx
+aaQ
+abm
 bcj
 bck
 bck
 bcl
 bcm
 bcn
-afx
+abm
 bco
 bcp
 bcq
 bcr
 bcr
 bcr
-afx
-afx
+abm
+abm
 bcs
 abX
 abQ
@@ -289298,24 +293841,24 @@ aKx
 aKx
 afx
 afx
+qvh
+xUC
+jLJ
 afx
-aef
-aef
-aef
-aef
-aef
-aef
+aVS
+aVS
+aVS
+aVS
 afx
-aQy
-aQy
-aQy
-aQy
-aQy
-bac
+rnr
+aFo
+asq
+aFo
+aPP
 bad
 afx
-aef
-aef
+aAJ
+aAJ
 aKx
 aKx
 abb
@@ -289656,15 +294199,15 @@ aak
 aaF
 aak
 aak
-aaj
-afx
+aaQ
+abm
 bcw
 bcx
 bcx
 bcy
 bcz
 bcA
-afx
+abm
 bcB
 bcC
 abl
@@ -289698,24 +294241,24 @@ aax
 aKx
 aKx
 aKx
-aef
-aef
-aef
-aef
-aef
-baw
-aef
+jnK
+fln
+gnU
+pnk
+abY
+bja
+abb
+afp
 afx
-aQy
-aQy
-aQy
-aQy
-aQy
-aQy
+aFo
+asq
+aFo
+asq
+aFo
 bax
 afx
 aKx
-aKy
+afx
 aKx
 abb
 abb
@@ -290056,8 +294599,8 @@ aak
 aak
 aaP
 aak
-aak
-afx
+aaQ
+abm
 bck
 bck
 bck
@@ -290079,7 +294622,7 @@ afi
 acW
 akC
 acW
-abN
+bbz
 abN
 abN
 abN
@@ -290098,18 +294641,18 @@ bBo
 aKx
 aKx
 aKx
-aKy
-aKy
-aKx
-aef
-aef
-aef
-aef
+cIv
+bAV
+abT
+szn
+abb
+abb
+abb
+afp
 afx
-aQy
-aQy
-aQy
-aQy
+rIu
+aFo
+asq
 baR
 aKx
 aKx
@@ -290456,8 +294999,8 @@ aax
 aak
 aak
 aaP
-aak
-afx
+aaQ
+abm
 bcx
 bcx
 bcw
@@ -290474,10 +295017,10 @@ bdi
 aUm
 bdj
 abb
-aYy
-adf
-adf
-adf
+wAT
+mqS
+mqS
+jWV
 aek
 add
 add
@@ -290498,19 +295041,19 @@ aLi
 aVs
 abb
 abb
+adf
+iuZ
+adf
 abb
 abb
-aKx
-aLA
-aKy
-aKy
-aKx
-aKx
+abb
+abb
+afp
+afx
 aKy
 aef
 aef
 aKy
-aKx
 aKx
 abb
 abb
@@ -290856,8 +295399,8 @@ aak
 aaA
 aak
 aaA
-aaj
-afx
+aaQ
+abm
 bck
 bck
 bck
@@ -290871,13 +295414,13 @@ bdv
 bdw
 bdx
 bdx
-aAJ
-abb
-aPG
-abb
-abb
-abb
-abb
+abm
+abm
+agz
+uZJ
+bav
+aGI
+adZ
 abX
 add
 add
@@ -291256,28 +295799,28 @@ abZ
 aaz
 aaE
 aak
-aaP
-afx
+aaQ
+abm
 bdD
 bcx
 bcx
 bcy
 bdE
 bdF
-afx
+abm
 bdG
 bdH
-afx
+abm
 bdI
 bdI
 bdJ
-aAJ
-abb
-abb
-bav
+abm
 aax
-aax
-aax
+agC
+uZJ
+skM
+aJf
+adZ
 abX
 abQ
 abN
@@ -291298,7 +295841,7 @@ abV
 abV
 abV
 abV
-abV
+feq
 abV
 abV
 abV
@@ -291312,7 +295855,7 @@ aId
 abV
 aId
 abV
-bbO
+abV
 abV
 abV
 abV
@@ -291656,28 +296199,28 @@ aak
 aak
 aaj
 aaE
-aak
-afx
+aaQ
+abm
 bck
 bck
 bck
 bdT
 bdU
 bcn
-afx
+abm
 bdV
 bdW
-afx
+abm
 bdI
 bdI
 bcp
-aAJ
-abb
-abb
+abm
 aax
-aax
-aGI
-aax
+agC
+bFG
+xVn
+xVn
+txM
 abX
 abQ
 abN
@@ -292056,28 +296599,28 @@ aak
 aak
 aax
 aak
-afx
-afx
-afx
-afx
-afx
-afx
-afx
-afx
-afx
-afx
-afx
-afx
+abm
+abm
+abm
+abm
+abm
+abm
+abm
+abm
+abm
+abm
+abm
+abm
 aYu
 aYu
 aYu
-aAJ
+abm
+abm
+agT
 abb
 abb
-aax
-aax
-aax
-aJf
+abb
+abb
 abX
 abQ
 abN
@@ -292456,28 +296999,28 @@ aak
 aaj
 aak
 aak
-afx
-afx
-aaB
-abZ
-aak
-aak
-aaj
-aax
-afx
-afx
+abm
+abm
 aaQ
 aaQ
 aaQ
 aaQ
 aaQ
-aAJ
+aaQ
+abm
+abm
+aaQ
+aaQ
+aaQ
+aaQ
+aaQ
+abm
+abm
 abb
 abb
-aIN
-aax
-aQA
-aax
+abb
+jSx
+abb
 abX
 abQ
 abN
@@ -292866,13 +297409,13 @@ aaE
 aaB
 aaj
 aak
+aak
+acg
 abb
 abb
 abb
-abb
-abb
-aAJ
-abb
+bkK
+aJY
 abb
 abb
 abb
@@ -293267,12 +297810,12 @@ aak
 aak
 aak
 aak
+aak
+acg
 abb
 abb
-abb
-abb
-aAJ
-abb
+xDq
+aJY
 abb
 abb
 alf
@@ -293669,10 +298212,10 @@ aak
 aak
 aak
 aak
+abY
 abb
-abb
-aAJ
-abb
+bkK
+abX
 bdk
 bdl
 bdm
@@ -294069,7 +298612,7 @@ aak
 aak
 aak
 aak
-abb
+acg
 abb
 afx
 axb
@@ -294469,8 +299012,8 @@ aak
 aak
 aak
 aak
-abb
-abb
+aak
+abY
 afx
 bdK
 bdL
@@ -294869,8 +299412,8 @@ aak
 aak
 aak
 aak
-abb
-abb
+aak
+abY
 afx
 axb
 bdX
@@ -295269,8 +299812,8 @@ aak
 aak
 aak
 aak
-abb
-abb
+aak
+abY
 afx
 bed
 bee
@@ -295669,8 +300212,8 @@ aak
 aak
 aak
 aak
-abb
-abb
+aak
+abY
 afx
 bew
 bex
@@ -296069,7 +300612,7 @@ aak
 aak
 aak
 aak
-abb
+aak
 beN
 bdO
 beO
@@ -296469,8 +301012,8 @@ aak
 aak
 aak
 aak
-abb
-abb
+aak
+abY
 bdO
 bfh
 bfi
@@ -296869,7 +301412,7 @@ aak
 aak
 aak
 aak
-abb
+aak
 axb
 axb
 bdO
@@ -297269,7 +301812,7 @@ aak
 aak
 aak
 aak
-abb
+aak
 axb
 axb
 abb
@@ -297671,7 +302214,7 @@ aak
 aak
 aak
 aak
-abb
+abY
 air
 abb
 adD
@@ -298071,7 +302614,7 @@ aak
 aak
 aak
 aak
-abb
+acg
 air
 air
 adD
@@ -298472,7 +303015,7 @@ aak
 aak
 aak
 aak
-abb
+abY
 air
 adD
 bgm
@@ -300074,7 +304617,7 @@ aak
 aak
 aak
 aak
-abb
+abY
 adD
 abb
 bhN
@@ -428097,6 +432640,8 @@ byI
 byI
 byG
 afx
+afx
+afx
 abb
 abb
 abb
@@ -428112,10 +432657,8 @@ abb
 abb
 abb
 abb
-abb
-abb
-abb
-abb
+afx
+afx
 afx
 aEo
 aEo
@@ -428498,23 +433041,23 @@ afx
 afx
 afx
 afx
-aEo
-aEo
-aMP
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
-aEo
+afx
+afx
+fOp
+afx
+afx
+afx
+afx
+abb
+abb
+abb
+abb
+afx
+afx
+afx
+afx
+afx
+afx
 afx
 afx
 aEo
@@ -428904,12 +433447,12 @@ aEo
 aEo
 aEo
 aEo
+afx
+afx
 aEo
 aEo
-aEo
-aEo
-aEo
-aEo
+afx
+afx
 aEo
 aEo
 aEo
@@ -429316,7 +433859,7 @@ aEo
 aEo
 aEo
 aEo
-aEo
+afx
 aMP
 aEo
 aEo
@@ -429659,19 +434202,19 @@ agg
 agg
 afx
 afx
-bsp
-bsp
-bsp
-afx
-afx
-afx
-afx
-afx
-afx
-bsp
-bsp
-bsp
-bsp
+bsV
+bsV
+bsV
+bsV
+bsV
+bsV
+bsV
+bsV
+bsV
+bsV
+bsV
+bsV
+bsV
 afx
 afx
 agg
@@ -429716,7 +434259,7 @@ aEo
 aEo
 aEo
 aEo
-aEo
+afx
 aEo
 aEo
 aEo
@@ -430063,16 +434606,16 @@ afx
 afx
 afx
 afx
-aUe
-aUe
-aUe
-aUe
-afx
 bsp
 bsp
 bsp
 bsp
 bsp
+bsp
+bsp
+bsp
+bsp
+btq
 agg
 agg
 agg
@@ -430116,7 +434659,7 @@ aEo
 aEo
 aEo
 aEo
-aEo
+afx
 aEo
 aEo
 aEo
@@ -430463,16 +435006,16 @@ aUe
 aUe
 aUe
 afx
-aUe
-aUe
-aUe
-aUe
-afx
+bsV
+bsV
+bsV
+bsV
+bsV
+bsV
+bsU
 bsp
 bsp
-bsp
-bsp
-bsp
+btq
 agg
 agg
 agg
@@ -430516,7 +435059,7 @@ aEo
 aEo
 aEo
 aLY
-aEo
+afx
 aEo
 aEo
 aEo
@@ -430863,16 +435406,16 @@ aUe
 aUe
 aUe
 afx
-aUe
-aUe
-aUe
-aUe
-afx
 bsp
 bsp
 bsp
 bsp
 bsp
+bsp
+btq
+bsp
+bsp
+btq
 agg
 agg
 agg
@@ -431263,13 +435806,13 @@ afx
 aUe
 afx
 afx
-aUe
-aUe
-aUe
 afx
 afx
 afx
 afx
+axs
+axs
+axs
 afx
 afx
 afx
@@ -432075,7 +436618,7 @@ bvQ
 agg
 agg
 agg
-afx
+bbi
 agg
 agg
 agg
@@ -432475,7 +437018,7 @@ bvQ
 agg
 agg
 agg
-afx
+bbi
 agg
 agg
 agg
@@ -433260,11 +437803,11 @@ agg
 afx
 afx
 afx
+axs
 afx
+axs
 afx
-afx
-afx
-afx
+axs
 afx
 afx
 afx
@@ -433316,7 +437859,7 @@ aEo
 aEo
 aEo
 aEo
-aEo
+afx
 aEo
 aEo
 aEo
@@ -433716,7 +438259,7 @@ aEo
 aEo
 aEo
 aEo
-aEo
+afx
 aEo
 aEo
 aEo
@@ -434116,7 +438659,7 @@ aEo
 aEo
 aEo
 aEo
-aEo
+afx
 aEo
 aEo
 aEo
@@ -434516,7 +439059,7 @@ aEo
 aKs
 aEo
 aEo
-aEo
+afx
 aEo
 aEo
 aEo
@@ -434914,7 +439457,7 @@ aEo
 aEo
 aEo
 aEo
-aEo
+afx
 afx
 afx
 afx
@@ -435298,9 +439841,9 @@ afx
 afx
 afx
 afx
-aEo
-aEo
-aEo
+afx
+afx
+afx
 aEo
 aEo
 aMP
@@ -435314,7 +439857,7 @@ aEo
 aNH
 aEo
 aEo
-aEo
+afx
 acy
 acy
 acy
@@ -435699,8 +440242,8 @@ aPD
 aef
 aef
 aef
+aef
 afx
-aHj
 aEo
 aEo
 aEo
@@ -436099,8 +440642,8 @@ agg
 aNE
 bAU
 aKT
+aef
 afx
-aEo
 aEo
 aEo
 aEo
@@ -436499,8 +441042,8 @@ agg
 aLf
 aMN
 aKT
+aef
 aLW
-aEo
 aEo
 aEo
 aEo
@@ -436896,11 +441439,11 @@ afx
 afx
 agg
 agg
-aLf
-aMN
+mFY
+aef
 aKT
+aef
 afx
-aEo
 aEo
 aEo
 aEo
@@ -437294,13 +441837,13 @@ agg
 agg
 aKx
 afx
-aMt
-aMt
+aef
+aef
+aef
 aef
 aef
 aef
 afx
-aEo
 aEo
 aEo
 aEo
@@ -441265,9 +445808,9 @@ afx
 afx
 afx
 afx
-afx
+axs
 bcp
-afx
+axs
 afx
 afx
 afx
@@ -584501,7 +589044,7 @@ afx
 afx
 afx
 afx
-aEo
+afx
 aEo
 aEo
 aEo
@@ -584897,11 +589440,11 @@ afx
 afx
 aef
 aef
-aSI
-aSI
+aef
+aef
+aef
 aef
 afx
-aEo
 aEo
 aEo
 aEo
@@ -585300,8 +589843,8 @@ aTz
 agg
 agg
 aKT
+aef
 afx
-aEo
 aEo
 aEo
 aEo
@@ -585700,8 +590243,8 @@ aTz
 agg
 agg
 aKT
+aef
 aLW
-aEo
 aEo
 aEo
 aEo
@@ -586100,7 +590643,7 @@ aTB
 agg
 agg
 aKT
-afx
+aef
 afx
 aEo
 aMP
@@ -586500,7 +591043,7 @@ aef
 aSg
 aSg
 aef
-afx
+aef
 afx
 afx
 afx
@@ -586901,7 +591444,7 @@ afx
 afx
 afx
 afx
-bxV
+afx
 bxV
 bxV
 afx
@@ -734498,7 +739041,7 @@ bCJ
 aKx
 agg
 agg
-aKT
+aLV
 aef
 aef
 aKx
@@ -734898,7 +739441,7 @@ bCJ
 aKx
 agg
 agg
-aKT
+aLV
 aef
 aef
 aLW
@@ -735298,7 +739841,7 @@ bCk
 aKx
 agg
 agg
-aKT
+aLV
 aef
 aef
 aKx
@@ -735696,8 +740239,8 @@ agg
 agg
 bCz
 aKx
-aMt
-aMt
+aef
+aef
 aef
 aef
 aef
