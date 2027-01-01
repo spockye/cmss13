@@ -20,6 +20,7 @@
 #include "megabuilding_lift.dm"
 #include "meridian_car.dm"
 #include "meridian_limo.dm"
+#include "sewer.dm"
 #include "snow_lining_decals.dm"
 #include "snow_lining_floors.dm"
 #include "squabbling_duck_containers.dm"
